@@ -1,0 +1,1283 @@
+model_id,provider,tag,quantization,context_length,prompt_per_m,completion_per_m,blended_per_m,uptime_1d,status
+openai/gpt-6.2-sol-pro,OpenAI,openai,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.2-sol-pro,Azure,azure,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.2-sol-pro,OpenAI,openai/fast,unknown,1050000,4.0,20.0,8.0,,0
+openai/gpt-6.2-sol-pro,OpenAI,openai/ultrafast,unknown,1050000,6.0,30.0,12.0,,0
+xiaomi/mimo-v2.6-flash-mopd,Featherless,featherless/fp8,fp8,1048576,0.5,1.0,0.625,56.09756097560976,0
+upstage/solar-mini-4-5,Upstage,upstage/zdr,unknown,524288,0.01,0.04,0.0175,100,0
+upstage/solar-pro-4-contributor,Upstage,upstage,unknown,524288,0.09,0.36,0.1575,100,0
+thinkingmachines/inkling-2-mini,Darkbloom,darkbloom/nvfp4,nvfp4,1048576,0.02625,0.105,0.0459375,99.83739837398375,0
+thinkingmachines/inkling-2-mini,PrimeIntellect,primeintellect/flex,fp4,1048576,0.0375,0.15,0.06562499999999999,100,0
+thinkingmachines/inkling-2-mini,PrimeIntellect,primeintellect/fp4,fp4,1048576,0.06,0.24,0.105,100,0
+thinkingmachines/inkling-2-mini,DeepInfra,deepinfra/fp4,fp4,1048576,0.075,0.3,0.13124999999999998,100,0
+thinkingmachines/inkling-2-mini,Io Net,io-net/nvfp4,nvfp4,262144,0.08,0.35,0.1475,100,0
+thinkingmachines/inkling-2-mini,PrimeIntellect,primeintellect/fast,fp4,1048576,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-6.2-astra-pro,OpenAI,openai,unknown,1050000,8.0,40.0,16.0,100,0
+openai/gpt-6.2-astra-pro,Azure,azure,unknown,1050000,8.0,40.0,16.0,100,0
+openai/gpt-6.2-astra-pro,OpenAI,openai/fast,unknown,1050000,16.0,80.0,32.0,,0
+openai/gpt-6.2-astra-pro,OpenAI,openai/ultrafast,unknown,1050000,24.0,120.0,48.0,,0
+radixark/daisyrose-27b,DeepInfra,deepinfra/fp8,fp8,262144,0.15,1.875,0.58125,100,0
+google/gemini-4-neon,Google AI Studio,google-ai-studio/flex,unknown,1048576,1.5,7.5,3.0,99.85805535841023,0
+google/gemini-4-neon,Google AI Studio,google-ai-studio,unknown,1048576,3.0,15.0,6.0,100,0
+google/gemini-4-neon,Google,google-vertex/global,unknown,1048576,3.0,15.0,6.0,98.26388888888889,0
+google/gemini-4-neon,Google,google-vertex/global/priority,unknown,1048576,5.4,27.0,10.8,100,0
+google/gemini-4-neon,Google AI Studio,google-ai-studio/priority,unknown,1048576,5.4,27.0,10.8,100,0
+openai/gpt-6.2-sol,Google,google-vertex/global,unknown,1050000,2.0,10.0,4.0,99.91680532445923,0
+openai/gpt-6.2-sol,OpenAI,openai,unknown,1050000,2.0,10.0,4.0,99.93055555555556,0
+openai/gpt-6.2-sol,Azure,azure,unknown,1050000,2.0,10.0,4.0,94.79166666666666,-5
+openai/gpt-6.2-sol,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.2-sol,OpenAI,openai/fast,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-6.2-sol,OpenAI,openai/ultrafast,unknown,1050000,6.0,30.0,12.0,100,0
+inclusionai/lingsante-3.1-air-vl,DeepInfra,deepinfra/fp4,fp4,131072,0.06,0.18,0.09,100,0
+openai/gpt-6.2-astra,Google,google-vertex/global,unknown,1050000,8.0,40.0,16.0,100,0
+openai/gpt-6.2-astra,OpenAI,openai,unknown,1050000,8.0,40.0,16.0,100,0
+openai/gpt-6.2-astra,Azure,azure,unknown,1050000,8.0,40.0,16.0,100,0
+openai/gpt-6.2-astra,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,8.0,40.0,16.0,73.45132743362832,0
+openai/gpt-6.2-astra,OpenAI,openai/fast,unknown,1050000,16.0,80.0,32.0,100,0
+openai/gpt-6.2-astra,OpenAI,openai/ultrafast,unknown,1050000,24.0,120.0,48.0,100,0
+mistralai/pixtral-large-2502,Amazon Bedrock,amazon-bedrock,unknown,128000,2.0,6.0,3.0,100,0
+qwen/qwen4-max,Alibaba,alibaba,unknown,1000000,1.4249999999999998,4.2749999999999995,2.1374999999999997,100,0
+baidu/ernie-light-dt-1.0-intl,Baidu,baidu,unknown,1024000,1.13,3.9400000000000004,1.8325,100,0
+google/gemini-4-hydrogen,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-4-hydrogen,Google,google-vertex/global,unknown,1048576,1.5,7.5,3.0,99.65277777777779,0
+google/gemini-4-hydrogen,Google AI Studio,google-ai-studio,unknown,1048576,1.5,7.5,3.0,99.72222222222223,-2
+google/gemini-4-hydrogen,Google,google-vertex/global/priority,unknown,1048576,2.7,13.5,5.4,100,0
+google/gemini-4-hydrogen,Google AI Studio,google-ai-studio/priority,unknown,1048576,2.7,13.5,5.4,100,0
+google/gemini-4-carbon,Google AI Studio,google-ai-studio/flex,unknown,1048576,1.0,5.0,2.0,100,0
+google/gemini-4-carbon,Google,google-vertex/global,unknown,1048576,2.0,10.0,4.0,91.25,-2
+google/gemini-4-carbon,Google AI Studio,google-ai-studio,unknown,1048576,2.0,10.0,4.0,100,0
+google/gemini-4-carbon,Google,google-vertex/global/priority,unknown,1048576,3.5999999999999996,18.0,7.199999999999999,100,0
+google/gemini-4-carbon,Google AI Studio,google-ai-studio/priority,unknown,1048576,3.5999999999999996,18.0,7.199999999999999,,0
+inclusionai/ling-3.2-flash,Ant Digital,antdigital/fp8,fp8,1048576,0.3,0.8999999999999999,0.44999999999999996,100,0
+anthropic/claude-fable-5.2,Google,google-vertex/global,unknown,1000000,8.0,40.0,16.0,100,0
+anthropic/claude-fable-5.2,Azure,azure,unknown,1000000,8.0,40.0,16.0,100,0
+anthropic/claude-fable-5.2,Anthropic,anthropic,unknown,1000000,8.0,40.0,16.0,100,0
+anthropic/claude-fable-5.2,Anthropic,anthropic/fast,unknown,1000000,16.0,80.0,32.0,100,0
+liquid/lfm-3-1.7b,Liquid,liquid,unknown,262144,0.08,0.19999999999999998,0.10999999999999999,100,0
+meta/muse-ember,Google,google-vertex/global,unknown,1048576,0.09999999999999999,0.5,0.2,100,0
+meta/muse-ember,Meta,meta,unknown,1048576,0.09999999999999999,0.5,0.2,100,0
+tencent/hy4-flash,Tencent,tencent/fp8,fp8,1048576,0.035,0.14049999999999999,0.061375,100,0
+tencent/hy4-flash,Fireworks,fireworks,unknown,524288,0.07,0.28099999999999997,0.12275,99.93055555555556,0
+tencent/hy4-flash,DeepInfra,deepinfra/fp4,fp4,1048576,0.07,0.28099999999999997,0.12275,99.78798586572438,0
+nex-agi/nex-n2.6,Nex AGI,nex-agi/fp8,fp8,262144,0.12,0.39999999999999997,0.19,100,0
+google/gemini-omni-1.2-flash,Google AI Studio,google-ai-studio,unknown,131072,1.5,9.0,3.375,64.28571428571429,0
+thinkingmachines/inkling-2-small,PrimeIntellect,primeintellect/flex,fp4,1048576,0.075,0.25,0.11875,99.84709480122325,0
+thinkingmachines/inkling-2-small,PrimeIntellect,primeintellect/fp4,fp4,1048576,0.15,0.5,0.2375,100,0
+thinkingmachines/inkling-2-small,DeepInfra,deepinfra/fp4,fp4,1048576,0.28500000000000003,0.95,0.45125000000000004,100,0
+thinkingmachines/inkling-2-small,PrimeIntellect,primeintellect/fast,fp4,1048576,0.3,1.0,0.475,100,0
+thinkingmachines/inkling-2-small,Modal,modal/nvfp4,nvfp4,1048576,0.3,1.0,0.475,99.8533724340176,0
+thinkingmachines/inkling-2-small,Nebius,nebius/fp4,fp4,1048576,0.3,1.0,0.475,59.7911227154047,0
+thinkingmachines/inkling-2-small,Together,together,unknown,1048576,0.3,1.0,0.475,100,0
+thinkingmachines/inkling-2-small,Cloudflare,cloudflare,unknown,1048576,0.3,1.0,0.475,100,0
+kt/midm-k-3.0-pro,KT,kt,unknown,261795,0.19999999999999998,0.7999999999999999,0.35,100,0
+google/gemini-omni-1.1-flash,Google AI Studio,google-ai-studio,unknown,131072,1.5,9.0,3.375,,0
+tencent/hy4,Tencent,tencent/fp4,fp4,1048576,0.417,1.2505,0.625375,100,0
+tencent/hy4,DeepInfra,deepinfra/fp4,fp4,1048576,0.7089,2.1258500000000002,1.0631375,99.86023759608665,0
+tencent/hy4,Together,together,unknown,1048576,0.834,2.501,1.25075,100,0
+openai/gpt-6.1-terra-pro,OpenAI,openai/flex,unknown,1050000,0.5,2.5,1.0,100,0
+openai/gpt-6.1-terra-pro,Azure,azure,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6.1-terra-pro,OpenAI,openai,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6.1-terra-pro,OpenAI,openai/fast,unknown,1050000,2.0,10.0,4.0,,0
+motif-technologies/motif-3,KT,kt,unknown,262144,0.3,1.2,0.5249999999999999,100,0
+ricursiveai/ripple-65b-preview,PrimeIntellect,primeintellect/bf16,bf16,1048576,0.09999999999999999,0.3,0.15,99.25373134328358,0
+ricursiveai/ripple-65b-preview,Together,together,unknown,131072,0.19999999999999998,0.6,0.3,100,0
+openai/gpt-6.1-terra,OpenAI,openai/flex,unknown,1050000,0.5,2.5,1.0,100,0
+openai/gpt-6.1-terra,Google,google-vertex/global,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6.1-terra,Azure,azure,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6.1-terra,OpenAI,openai,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6.1-terra,OpenAI,openai/fast,unknown,1050000,2.0,10.0,4.0,100,0
+minimax/minimax-m3.1-flash,Inferact vLLM,inferact-vllm/nvfp4,nvfp4,1048576,0.075,0.3,0.13124999999999998,100,0
+minimax/minimax-m3.1-flash,Wafer,wafer/nvfp4,nvfp4,1048576,0.135,0.54,0.23625000000000002,100,0
+minimax/minimax-m3.1-flash,Fireworks,fireworks,unknown,1048576,0.15,0.6,0.26249999999999996,93.01675977653632,-5
+minimax/minimax-m3.1-flash,InferenceNet,inference-net/fp4,fp4,1000000,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,DigitalOcean,digitalocean,unknown,1048576,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,Nebius,nebius/fp4,fp4,1048576,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,SambaNova,sambanova,unknown,1048576,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,ModelRun,modelrun/fp4,fp4,1048576,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,Parasail,parasail/fp8,fp8,1048576,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,InferenceNet,inference-net/fp4/us,fp4,1000000,0.15,0.6,0.26249999999999996,100,0
+minimax/minimax-m3.1-flash,Together,together,unknown,1048576,0.15,0.6,0.26249999999999996,97.96776454099509,0
+z-ai/glm-5.3-flashx-legal,Z.AI,z-ai/fp8,fp8,1048576,0.37,1.25,0.59,100,0
+particle-ai/particle-1,Particle AI,particle-ai/us,unknown,1048576,0.07,0.5,0.1775,100,0
+moonshotai/kimi-k3.1-pro,Relace,relace/fp4,fp4,1048576,0.2403,8.402299999999999,2.2807999999999997,100,0
+moonshotai/kimi-k3.1-pro,Wafer,wafer/us,mxfp4,1048576,0.253,8.8,2.3897500000000003,100,0
+moonshotai/kimi-k3.1-pro,Sail Research,sail-research/fp4/us,fp4,1048576,1.0425,9.35,3.119375,99.37106918238993,0
+moonshotai/kimi-k3.1-pro,Decart,decart/mxfp4,mxfp4,1048576,1.24,6.2,2.48,99.91266375545852,0
+moonshotai/kimi-k3.1-pro,Morph,morph/fp8,fp8,1048576,1.306,8.549999999999999,3.117,100,0
+moonshotai/kimi-k3.1-pro,Pareto Inference,pareto-inference/mxfp4,mxfp4,1048576,1.4,7.0,2.8,100,0
+moonshotai/kimi-k3.1-pro,Sail Research,sail-research/fp4,fp4,1048576,1.4024999999999999,9.35,3.389375,99.1869918699187,0
+moonshotai/kimi-k3.1-pro,Io Net,io-net/fp4,fp4,400000,1.54,8.399999999999999,3.255,99.87608426270135,0
+moonshotai/kimi-k3.1-pro,AkashML,akashml/fp4,fp4,1048576,1.75,10.0,3.8125,100,0
+moonshotai/kimi-k3.1-pro,Wafer,wafer/mxfp4,mxfp4,1048576,1.7999999999999998,9.0,3.5999999999999996,100,0
+moonshotai/kimi-k3.1-pro,InferenceNet,inference-net/mxfp4,mxfp4,1048576,1.7999999999999998,9.0,3.5999999999999996,100,0
+moonshotai/kimi-k3.1-pro,InferenceNet,inference-net/mxfp4/us,mxfp4,1048576,1.7999999999999998,9.0,3.5999999999999996,100,0
+moonshotai/kimi-k3.1-pro,DeepInfra,deepinfra/bf16,bf16,1048576,1.9,9.5,3.8,100,0
+moonshotai/kimi-k3.1-pro,DigitalOcean,digitalocean,unknown,1048576,1.9,9.5,3.8,100,0
+moonshotai/kimi-k3.1-pro,Makora,makora,unknown,1048576,2.0,9.49,3.8725,98.96713615023475,0
+moonshotai/kimi-k3.1-pro,Reka,reka,unknown,1048576,2.0,10.0,4.0,100,0
+moonshotai/kimi-k3.1-pro,Nebius,nebius/fp4,fp4,1048576,2.0,10.0,4.0,100,0
+moonshotai/kimi-k3.1-pro,Doubleword,doubleword/mxfp4,mxfp4,1048576,2.0,10.0,4.0,99.77203647416414,0
+moonshotai/kimi-k3.1-pro,River,river,unknown,1048576,2.0,10.0,4.0,99.18276374442794,0
+moonshotai/kimi-k3.1-pro,Fireworks,fireworks,unknown,1048576,2.0,10.0,4.0,99.65010496850944,0
+moonshotai/kimi-k3.1-pro,PrimaLabs,primalabs/mxfp4,mxfp4,1048576,2.0,10.0,4.0,100,0
+moonshotai/kimi-k3.1-pro,Parasail,parasail/fp4,fp4,1048576,2.0,10.0,4.0,100,0
+moonshotai/kimi-k3.1-pro,Modal,modal/mxfp4,mxfp4,1048576,2.0,10.0,4.0,100,0
+moonshotai/kimi-k3.1-pro,Together,together,unknown,1048576,2.0,10.0,4.0,98.33333333333333,0
+moonshotai/kimi-k3.1-pro,Moonshot AI,moonshotai/mxfp4,mxfp4,1048576,2.0,10.0,4.0,100,0
+moonshotai/kimi-k3.1-pro,Alibaba,alibaba,unknown,1048576,2.3,11.5,4.6,100,0
+moonshotai/kimi-k3.1-pro,Fireworks,fireworks/us,unknown,1048576,2.5,12.5,5.0,99.42996742671009,0
+moonshotai/kimi-k3.1-pro,InferenceNet,inference-net/us/fast,mxfp4,1048576,2.7,13.5,5.4,100,0
+moonshotai/kimi-k3.1-pro,InferenceNet,inference-net/fast,mxfp4,1048576,2.7,13.5,5.4,100,0
+moonshotai/kimi-k3.1-pro,Amazon Bedrock,amazon-bedrock/us-east-2,unknown,1048576,4.0,20.0,8.0,100,0
+moonshotai/kimi-k3.1-pro,Moonshot AI,moonshotai/highspeed,mxfp4,1048576,4.0,20.0,8.0,100,0
+moonshotai/kimi-k3.1-pro,Amazon Bedrock,amazon-bedrock/us-east-1,unknown,1048576,4.4,22.0,8.8,100,0
+moonshotai/kimi-k3.1-pro,Alibaba,alibaba/prime,unknown,1048576,4.6,23.0,9.2,100,0
+deepseek/deepseek-v4.1-flash-1017,Wafer,wafer/us,mxfp4,1048576,0.036,0.5,0.152,100,0
+deepseek/deepseek-v4.1-flash-1017,Sail Research,sail-research/fp4/us,fp4,1048576,0.04,0.09999999999999999,0.05499999999999999,19.327731092436977,0
+deepseek/deepseek-v4.1-flash-1017,Sail Research,sail-research/fp4,fp4,1048576,0.04,0.09999999999999999,0.05499999999999999,62.82051282051282,0
+deepseek/deepseek-v4.1-flash-1017,Particle AI,particle-ai/us/flex,unknown,1048576,0.04,0.75,0.2175,100,0
+deepseek/deepseek-v4.1-flash-1017,Ambient,ambient/fp4,fp4,1048576,0.045,0.25,0.09625,100,0
+deepseek/deepseek-v4.1-flash-1017,OpenInference,open-inference/fp4,fp4,1048576,0.048,0.6,0.186,100,0
+deepseek/deepseek-v4.1-flash-1017,Pearl Research,pearl-research/fp8,fp8,1048576,0.049999999999999996,0.3,0.11249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Particle AI,particle-ai/us,unknown,1048576,0.049999999999999996,0.8999999999999999,0.26249999999999996,100,0
+deepseek/deepseek-v4.1-flash-1017,Tenstorrent,tenstorrent/fp8,fp8,1048576,0.054,0.3,0.11549999999999999,99.58333333333333,0
+deepseek/deepseek-v4.1-flash-1017,Morph,morph/fp8,fp8,1048576,0.059,0.52,0.17425000000000002,100,0
+deepseek/deepseek-v4.1-flash-1017,Wafer,wafer/mxfp4,mxfp4,1048576,0.06599999999999999,0.5,0.1745,100,0
+deepseek/deepseek-v4.1-flash-1017,Pareto Inference,pareto-inference/fp8,fp8,1048576,0.075,0.3,0.13124999999999998,100,0
+deepseek/deepseek-v4.1-flash-1017,Cloudflare,cloudflare,unknown,1048576,0.075,0.3,0.13124999999999998,100,0
+deepseek/deepseek-v4.1-flash-1017,DeepInfra,deepinfra/fp8/flex,fp8,1048576,0.0784,0.2352,0.1176,100,0
+deepseek/deepseek-v4.1-flash-1017,InferenceNet,inference-net/us,fp8,1040000,0.08,0.6659999999999999,0.22649999999999998,100,0
+deepseek/deepseek-v4.1-flash-1017,InferenceNet,inference-net/fp8,fp8,1040000,0.08,0.6659999999999999,0.22649999999999998,100,0
+deepseek/deepseek-v4.1-flash-1017,StreamLake,streamlake/fp8,fp8,1024000,0.09,0.36,0.1575,100,0
+deepseek/deepseek-v4.1-flash-1017,Alibaba,alibaba,unknown,1000000,0.09,0.36,0.1575,99.86111111111111,0
+deepseek/deepseek-v4.1-flash-1017,DeepInfra,deepinfra/fp8,fp8,1048576,0.098,0.29400000000000004,0.14700000000000002,100,0
+deepseek/deepseek-v4.1-flash-1017,ModelRun,modelrun/fp4,fp4,1048576,0.09999999999999999,0.5,0.2,100,0
+deepseek/deepseek-v4.1-flash-1017,Inceptron,inceptron/fp4,fp4,1048576,0.09999999999999999,0.6,0.22499999999999998,99.79123173277662,0
+deepseek/deepseek-v4.1-flash-1017,Cohere,cohere/fp8,fp8,1048576,0.11499999999999999,0.39999999999999997,0.18624999999999997,100,0
+deepseek/deepseek-v4.1-flash-1017,River,river,unknown,1048576,0.12,0.48,0.21,100,0
+deepseek/deepseek-v4.1-flash-1017,Relace,relace/fp4,fp4,1048576,0.12,0.5,0.215,100,0
+deepseek/deepseek-v4.1-flash-1017,DeepInfra,deepinfra/fp8/priority,fp8,1048576,0.14700000000000002,0.441,0.22050000000000003,100,0
+deepseek/deepseek-v4.1-flash-1017,Baidu,baidu/fp8,fp8,1048576,0.14980000000000002,0.60455,0.2634875,100,0
+deepseek/deepseek-v4.1-flash-1017,Fireworks,fireworks/flex,unknown,1048576,0.15,0.6,0.26249999999999996,100,0
+deepseek/deepseek-v4.1-flash-1017,Fireworks,fireworks/spot,unknown,1048576,0.15,0.6,0.26249999999999996,81.66089965397923,0
+deepseek/deepseek-v4.1-flash-1017,SiliconFlow,siliconflow/fp8,fp8,1048576,0.15,0.6,0.26249999999999996,99.92748368382887,0
+deepseek/deepseek-v4.1-flash-1017,DeepSeek,deepseek,unknown,1048576,0.15,0.6,0.26249999999999996,100,0
+deepseek/deepseek-v4.1-flash-1017,Makora,makora/fp8,fp8,1048576,0.15,0.7999999999999999,0.3125,100,0
+deepseek/deepseek-v4.1-flash-1017,Novita,novita/fp8,fp8,1048576,0.165,0.66,0.28875,100,0
+deepseek/deepseek-v4.1-flash-1017,Nebius,nebius/fp4,fp4,1048576,0.18,0.72,0.315,100,0
+deepseek/deepseek-v4.1-flash-1017,Crusoe,crusoe/fp8,fp8,1048576,0.1885,0.78,0.336375,100,0
+deepseek/deepseek-v4.1-flash-1017,PrimeIntellect,primeintellect,unknown,1048576,0.19399999999999998,0.7,0.3205,100,0
+deepseek/deepseek-v4.1-flash-1017,DigitalOcean,digitalocean,unknown,1048576,0.195,0.78,0.34125,100,0
+deepseek/deepseek-v4.1-flash-1017,Ionstream,ionstream,unknown,1048576,0.21,0.62,0.3125,100,0
+deepseek/deepseek-v4.1-flash-1017,Featherless,featherless/fp8,fp8,262144,0.22499999999999998,0.8999999999999999,0.39374999999999993,100,0
+deepseek/deepseek-v4.1-flash-1017,PrimaLabs,primalabs,unknown,1048576,0.24,0.96,0.42,98.3132530120482,0
+deepseek/deepseek-v4.1-flash-1017,Modal,modal,unknown,1048576,0.25,1.0,0.4375,100,0
+deepseek/deepseek-v4.1-flash-1017,Krea,krea/fp8,fp8,1048576,0.29,1.16,0.5075,97.87610619469027,0
+deepseek/deepseek-v4.1-flash-1017,Google,google-vertex/global,unknown,1048576,0.3,1.2,0.5249999999999999,98.81035689293212,0
+deepseek/deepseek-v4.1-flash-1017,CoreWeave,coreweave/fp8,fp8,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Near AI,near-ai,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Venice,venice/fp8,fp8,1000000,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Mistral,mistral/fp8,fp8,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Reka,reka,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Together,together,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Fireworks,fireworks,unknown,1048576,0.3,1.2,0.5249999999999999,99.70909090909092,0
+deepseek/deepseek-v4.1-flash-1017,BaseTen,baseten,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Parasail,parasail/fp8,fp8,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Together,together/us,unknown,1048576,0.375,1.5,0.65625,99.51388888888889,0
+deepseek/deepseek-v4.1-flash-1017,Fireworks,fireworks/us,unknown,1048576,0.44999999999999996,1.7999999999999998,0.7874999999999999,100,0
+deepseek/deepseek-v4.1-flash-1017,Together,together/fast,unknown,1048576,0.6,2.4,1.0499999999999998,99.05933429811867,0
+deepseek/deepseek-v4.1-flash-1017,Morph,morph/fast,fp8,1048576,0.6,2.4,1.0499999999999998,100,0
+deepseek/deepseek-v4.1-flash-1017,BaseTen,baseten/fast,unknown,1048576,0.6,2.4,1.0499999999999998,100,0
+deepseek/deepseek-v4.1-flash-1017,Venice,venice/ultrafast,fp8,1000000,1.5,6.0,2.625,100,0
+elorian/glimpse,Together,together,unknown,262144,0.6,3.0,1.2,100,0
+prism-ml/ternary-bonsai-2-9b,Darkbloom,darkbloom/int4,int4,262144,0.08,0.13,0.0925,100,0
+reflection/beam-1.0-501b-a23b,Nebius,nebius/fp4,fp4,1048576,0.25,1.0,0.4375,100,0
+reflection/beam-1.0-501b-a23b,CoreWeave,coreweave/nvfp4,nvfp4,1048576,0.3,1.0,0.475,100,0
+reflection/beam-1.0-501b-a23b,DigitalOcean,digitalocean,unknown,1048576,0.39999999999999997,1.2,0.6,100,0
+reflection/beam-1.0-501b-a23b,BaseTen,baseten/fp4,fp4,1048576,0.39999999999999997,1.2,0.6,100,0
+reflection/beam-1.0-501b-a23b,Together,together,unknown,1048576,0.39999999999999997,1.2,0.6,100,0
+moondream/moondream3-preview,PrimeIntellect,primeintellect/fp8,fp8,32000,0.3,2.5,0.85,95,0
+moondream/moondream3.1-9b-a2b,PrimeIntellect,primeintellect/fp8,fp8,32000,0.3,2.5,0.85,99.1869918699187,0
+nvidia/nemotron-3.5-super-vl,Darkbloom,darkbloom/nvfp4,nvfp4,262144,0.06,0.35,0.1325,99.64601769911503,0
+nvidia/nemotron-3.5-super-vl,Crusoe,crusoe/bf16,bf16,1048576,0.09999999999999999,0.39999999999999997,0.175,99.9302649930265,0
+nvidia/nemotron-3.5-super-vl,PrimeIntellect,primeintellect/nvfp4,nvfp4,1048576,0.15,0.44999999999999996,0.22499999999999998,99.75389663658737,0
+nvidia/nemotron-3.5-super-vl,CoreWeave,coreweave/nvfp4,nvfp4,1048576,0.15,0.47,0.22999999999999998,99.6694214876033,0
+nvidia/nemotron-3.5-super-vl,PrimaLabs,primalabs/nvfp4,nvfp4,1048576,0.15,0.5,0.2375,94.54545454545455,0
+nvidia/nemotron-3.5-super-vl,Together,together,unknown,262144,0.15,0.5,0.2375,99.90262901655306,0
+nvidia/nemotron-3.5-super-vl,DeepInfra,deepinfra/fp4,fp4,262144,0.15,0.5,0.2375,99.84362783424551,0
+nvidia/nemotron-3.5-super-vl,Venice,venice/fp4,fp4,262144,0.19999999999999998,0.5,0.275,100,0
+nvidia/nemotron-3.5-super-vl,BaseTen,baseten/fp4,fp4,1048576,0.19999999999999998,0.5,0.275,100,0
+nvidia/nemotron-3.5-super-vl,Nebius,nebius/fp4,fp4,1048576,0.3,0.8999999999999999,0.44999999999999996,100,0
+nvidia/nemotron-3.5-super-vl,Io Net,io-net/nvfp4,nvfp4,262144,1.25,3.0,1.6875,100,0
+meta/muse-spark-open,Modal,modal,unknown,1000000,1.25,4.25,2.0,100,0
+meta/muse-spark-open,Together,together,unknown,1048576,1.25,4.25,2.0,100,0
+meta/muse-spark-open,Nebius,nebius/fp4,fp4,1048576,1.25,4.25,2.0,99.69558599695586,0
+meta/muse-spark-open,Fireworks,fireworks,unknown,1048576,1.25,4.25,2.0,100,0
+meta/muse-spark-open,BaseTen,baseten/fp4,fp4,1048576,1.25,4.25,2.0,100,0
+liquid/lfm-2.5-24b-a2b,Liquid,liquid,unknown,128000,0.049999999999999996,0.7,0.2125,100,0
+google/gemini-4-argon,Google AI Studio,google-ai-studio/flex,unknown,1048576,1.0,5.0,2.0,100,0
+google/gemini-4-argon,Google,google-vertex/global,unknown,1048576,2.0,10.0,4.0,99.23611111111111,0
+google/gemini-4-argon,Google AI Studio,google-ai-studio,unknown,1048576,2.0,10.0,4.0,87.91666666666667,0
+google/gemini-4-argon,Google,google-vertex/global/priority,unknown,1048576,3.5999999999999996,18.0,7.199999999999999,100,0
+google/gemini-4-argon,Google AI Studio,google-ai-studio/priority,unknown,1048576,3.5999999999999996,18.0,7.199999999999999,100,0
+scaledown/extract,ScaleDown,scaledown,unknown,1000000,0.04,0.0,0.03,99.25062447960033,0
+scaledown/summarize,ScaleDown,scaledown,unknown,1000000,0.04,0.0,0.03,99.375,0
+meta/muse-wonder,Google,google-vertex/global,unknown,1048576,4.0,20.0,8.0,100,0
+meta/muse-wonder,Meta,meta,unknown,1048576,4.0,20.0,8.0,100,0
+stepfun/step-5-preview,Featherless,featherless/fp8,fp8,262144,1.0,2.7,1.425,94.06392694063926,0
+stepfun/step-5-preview,StepFun,stepfun/fp8,fp8,1000000,1.0,2.7,1.425,91.66666666666666,0
+anthropic/claude-haiku-5.5,Google,google-vertex/global,unknown,1000000,0.09999999999999999,0.5,0.2,100,0
+anthropic/claude-haiku-5.5,Claude Platform on AWS,claude-on-aws,unknown,1000000,0.09999999999999999,0.5,0.2,100,0
+anthropic/claude-haiku-5.5,Azure,azure/global,unknown,1000000,0.09999999999999999,0.5,0.2,100,0
+anthropic/claude-haiku-5.5,Anthropic,anthropic,unknown,1000000,0.09999999999999999,0.5,0.2,100,0
+anthropic/claude-haiku-5.5,Amazon Bedrock,amazon-bedrock,unknown,1000000,0.09999999999999999,0.5,0.2,100,0
+inclusionai/ling-3.1-flash,Ant Digital,antdigital/fp8,fp8,1048576,0.075,0.22499999999999998,0.11249999999999999,100,0
+google/gemini-nano-banana-2.1,Google,google-vertex/global,unknown,65536,1.5,7.5,3.0,95.1219512195122,0
+google/gemini-nano-banana-2.1,Google AI Studio,google-ai-studio,unknown,65536,1.5,7.5,3.0,100,0
+mistralai/mistral-large-4-0,Mistral,mistral/zdr,unknown,1048576,0.7,2.0999999999999996,1.0499999999999998,100,0
+mistralai/mistral-large-4-0,Mistral,mistral/eu,unknown,524288,0.77,2.31,1.155,99.93041057759221,0
+openai/gpt-6.1-sol,OpenAI,openai/flex,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6.1-sol,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.1-sol,Azure,azure,unknown,1050000,2.0,10.0,4.0,67.43055555555556,0
+openai/gpt-6.1-sol,OpenAI,openai,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.1-sol,OpenAI,openai/fast,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-6.1-sol,OpenAI,openai/ultrafast,unknown,1050000,12.0,60.0,24.0,100,0
+openai/gpt-6.1-sol-pro,OpenAI,openai/flex,unknown,1050000,1.0,5.0,2.0,,0
+openai/gpt-6.1-sol-pro,Azure,azure,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.1-sol-pro,OpenAI,openai,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6.1-sol-pro,OpenAI,openai/fast,unknown,1050000,4.0,20.0,8.0,,0
+openai/gpt-6.1-sol-pro,OpenAI,openai/ultrafast,unknown,1050000,12.0,60.0,24.0,,0
+perceptron/perceptron-mk1.5,Perceptron,perceptron,unknown,36864,0.15,1.5,0.4875,100,0
+fireworks/ember-1,Fireworks,fireworks,unknown,1048576,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-5.5,Google,google-vertex/global,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5.5,Amazon Bedrock,amazon-bedrock,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5.5,Azure,azure/global,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5.5,Claude Platform on AWS,claude-on-aws,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5.5,Anthropic,anthropic,unknown,1000000,2.0,10.0,4.0,100,0
+z-ai/glm-5.3-prime,Alibaba,alibaba,unknown,1000000,1.68,5.28,2.58,100,0
+qwen/qwen3.8-max-prime,Alibaba,alibaba,unknown,1000000,4.0,12.0,6.0,100,0
+aion-labs/aion-3.5-mini,AionLabs,aion-labs,unknown,262144,0.7,1.4,0.8749999999999999,100,0
+upstage/solar-mini4,Upstage,upstage/zdr,unknown,524288,0.049999999999999996,0.19999999999999998,0.0875,100,0
+upstage/solar-mini4,Upstage,upstage,unknown,524288,0.049999999999999996,0.19999999999999998,0.0875,100,0
+aion-labs/aion-3.5,AionLabs,aion-labs,unknown,262144,3.0,6.0,3.75,100,0
+openai/gpt-6-luna-pro,OpenAI,openai/flex,unknown,1050000,0.049999999999999996,0.25,0.1,99.77375565610859,0
+openai/gpt-6-luna-pro,OpenAI,openai,unknown,1050000,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-6-luna-pro,Azure,azure,unknown,1050000,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-6-luna-pro,OpenAI,openai/fast,unknown,1050000,0.19999999999999998,1.0,0.4,100,0
+openai/gpt-6-luna,OpenAI,openai/flex,unknown,1050000,0.049999999999999996,0.25,0.1,100,0
+openai/gpt-6-luna,Google,google-vertex/global,unknown,1050000,0.09999999999999999,0.5,0.2,99.30555555555556,0
+openai/gpt-6-luna,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-6-luna,OpenAI,openai,unknown,1050000,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-6-luna,Azure,azure,unknown,1050000,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-6-luna,OpenAI,openai/fast,unknown,1050000,0.19999999999999998,1.0,0.4,100,0
+cohere/command-a-plus,Cohere,cohere/fp8,fp8,192000,0.3,1.5,0.6,100,0
+openai/gpt-6-sol-pro,OpenAI,openai/flex,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6-sol-pro,OpenAI,openai,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6-sol-pro,Azure,azure,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6-sol-pro,OpenAI,openai/fast,unknown,1050000,4.0,20.0,8.0,,0
+anthropic/claude-opus-5.5,Amazon Bedrock,amazon-bedrock,unknown,1000000,4.0,20.0,8.0,100,0
+anthropic/claude-opus-5.5,Azure,azure/global,unknown,1000000,4.0,20.0,8.0,100,0
+anthropic/claude-opus-5.5,Google,google-vertex/global,unknown,1000000,4.0,20.0,8.0,100,0
+anthropic/claude-opus-5.5,Claude Platform on AWS,claude-on-aws,unknown,1000000,4.0,20.0,8.0,100,0
+anthropic/claude-opus-5.5,Anthropic,anthropic,unknown,1000000,4.0,20.0,8.0,100,0
+anthropic/claude-opus-5.5,Anthropic,anthropic/fast,unknown,1000000,8.0,40.0,16.0,100,0
+xiaomi/mimo-v2.6-pro-ultraspeed,Xiaomi,xiaomi/fp8,fp8,1048576,4.35,8.7,5.4375,100,0
+openai/gpt-6-sol,OpenAI,openai/flex,unknown,1050000,1.0,5.0,2.0,100,0
+openai/gpt-6-sol,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,2.0,10.0,4.0,99.76689976689977,0
+openai/gpt-6-sol,OpenAI,openai,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6-sol,Azure,azure,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-6-sol,OpenAI,openai/fast,unknown,1050000,4.0,20.0,8.0,100,0
+xiaomi/mimo-v2.6-flash,Darkbloom,darkbloom/fp4,fp4,65536,0.09999999999999999,0.28,0.14500000000000002,100,0
+xiaomi/mimo-v2.6-flash,Cohere,cohere/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,100,0
+xiaomi/mimo-v2.6-flash,Makora,makora/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,99.93055555555556,0
+xiaomi/mimo-v2.6-flash,Venice,venice/fp8,fp8,1000000,0.14,0.28,0.17500000000000002,96.00371747211895,-2
+xiaomi/mimo-v2.6-flash,DeepInfra,deepinfra/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,92.91666666666667,-2
+xiaomi/mimo-v2.6-flash,Xiaomi,xiaomi/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,100,0
+xiaomi/mimo-v2.6-flash,Featherless,featherless/fp8,fp8,1048576,0.15,0.48,0.23249999999999998,75.71428571428571,0
+xiaomi/mimo-v2.6-flash,Tenstorrent,tenstorrent/fp8,fp8,1048576,0.165,0.33,0.20625,99.80806142034548,0
+xiaomi/mimo-v2.6-pro,DeepInfra,deepinfra/fp8,fp8,1048576,0.387,0.7829999999999999,0.486,100,0
+xiaomi/mimo-v2.6-pro,Xiaomi,xiaomi/fp8,fp8,1048576,0.435,0.87,0.54375,100,0
+xiaomi/mimo-v2.6-pro,PrimaLabs,primalabs/fp8,fp8,1048576,2.64,5.28,3.3,99.86062717770035,0
+x-ai/grok-4.7,Amazon Bedrock,amazon-bedrock/global,unknown,500000,2.0,6.0,3.0,69.38775510204081,0
+x-ai/grok-4.7,xAI,xai/zdr,unknown,500000,2.0,6.0,3.0,100,0
+x-ai/grok-4.7,xAI,xai,unknown,500000,2.0,6.0,3.0,100,0
+x-ai/grok-4.7,xAI,xai/zdr/priority,unknown,500000,4.0,12.0,6.0,100,0
+x-ai/grok-4.7,xAI,xai/priority,unknown,500000,4.0,12.0,6.0,100,0
+prism-ml/ternary-bonsai-2-27b,Darkbloom,darkbloom/int4,int4,262144,0.075,0.5,0.18125,100,0
+qwen/qwen3.8-omni-flash,Alibaba,alibaba,unknown,1000000,0.15,0.47,0.22999999999999998,100,0
+z-ai/glm-5.3-flashx,Z.AI,z-ai/fp8,fp8,1048576,0.37,1.25,0.59,100,0
+inference-net/schematron-v2-turbo,InferenceNet,inference-net/us,bf16,128000,0.03,0.15,0.06,100,0
+inference-net/schematron-v2-turbo,InferenceNet,inference-net/bf16,bf16,128000,0.03,0.15,0.06,100,0
+inference-net/schematron-v2-small,InferenceNet,inference-net/us,bf16,128000,0.049999999999999996,0.22999999999999998,0.095,100,0
+inference-net/schematron-v2-small,InferenceNet,inference-net/bf16,bf16,128000,0.049999999999999996,0.22999999999999998,0.095,100,0
+sakana/fugu-max,Sakana AI,sakana,unknown,1000000,2.0,6.0,3.0,100,0
+sakana/fugu-ultra-v2,Sakana AI,sakana,unknown,1000000,5.0,30.0,11.25,100,0
+nex-agi/nex-n2.5-mini,Nex AGI,nex-agi/bf16,bf16,262144,0.024999999999999998,0.09999999999999999,0.04375,93.75,-2
+inclusionai/ling-3.0-flash-vl,DeepInfra,deepinfra/fp4,fp4,131072,0.06,0.18,0.09,100,0
+deepseek/deepseek-v4.1-flash,Baidu,baidu/fp8,fp8,1048576,0.050699999999999995,0.20279999999999998,0.088725,100,0
+deepseek/deepseek-v4.1-flash,Wafer,wafer/us,mxfp4,1048576,0.051,0.5670000000000001,0.18000000000000002,100,0
+deepseek/deepseek-v4.1-flash,OpenInference,open-inference/fp4,fp4,1048576,0.06,0.6,0.195,100,0
+deepseek/deepseek-v4.1-flash,Alibaba,alibaba,unknown,1000000,0.09,0.36,0.1575,100,0
+deepseek/deepseek-v4.1-flash,Cloudflare,cloudflare,unknown,1048576,0.09999999999999999,0.8999999999999999,0.3,100,0
+deepseek/deepseek-v4.1-flash,InferenceNet,inference-net/us,fp8,1040000,0.103,0.6,0.22725,100,0
+deepseek/deepseek-v4.1-flash,InferenceNet,inference-net/fp8,fp8,1040000,0.103,0.6,0.22725,100,0
+deepseek/deepseek-v4.1-flash,DeepInfra,deepinfra/fp8/flex,fp8,1048576,0.112,0.33599999999999997,0.16799999999999998,100,0
+deepseek/deepseek-v4.1-flash,River,river,unknown,1048576,0.12,0.48,0.21,100,0
+deepseek/deepseek-v4.1-flash,Relace,relace/fp4,fp4,1048576,0.12,0.5,0.215,100,0
+deepseek/deepseek-v4.1-flash,Reka,reka,unknown,1048576,0.12,0.64,0.25,100,0
+deepseek/deepseek-v4.1-flash,CoreWeave,coreweave/fp8,fp8,1048576,0.13,0.59,0.245,100,0
+deepseek/deepseek-v4.1-flash,DeepInfra,deepinfra/fp8,fp8,1048576,0.14,0.42,0.21000000000000002,100,0
+deepseek/deepseek-v4.1-flash,StreamLake,streamlake/fp8,fp8,1024000,0.14700000000000002,0.5880000000000001,0.25725000000000003,100,0
+deepseek/deepseek-v4.1-flash,Fireworks,fireworks/spot,unknown,1048576,0.15,0.6,0.26249999999999996,99.79166666666667,0
+deepseek/deepseek-v4.1-flash,Novita,novita/fp8,fp8,1048576,0.15,0.6,0.26249999999999996,100,0
+deepseek/deepseek-v4.1-flash,Crusoe,crusoe/fp8,fp8,1048576,0.1885,0.78,0.336375,100,0
+deepseek/deepseek-v4.1-flash,Wafer,wafer/mxfp4,mxfp4,1048576,0.19,0.65,0.30500000000000005,100,0
+deepseek/deepseek-v4.1-flash,Cohere,cohere/fp8,fp8,1048576,0.195,0.66,0.31125,100,0
+deepseek/deepseek-v4.1-flash,Ionstream,ionstream,unknown,1048576,0.19999999999999998,0.7,0.32499999999999996,100,0
+deepseek/deepseek-v4.1-flash,DeepInfra,deepinfra/fp8/priority,fp8,1048576,0.21,0.63,0.315,100,0
+deepseek/deepseek-v4.1-flash,Mancer 2,mancer/fp8,fp8,1048576,0.2125,0.75,0.346875,100,0
+deepseek/deepseek-v4.1-flash,DigitalOcean,digitalocean,unknown,1048576,0.22499999999999998,0.8999999999999999,0.39374999999999993,100,0
+deepseek/deepseek-v4.1-flash,Nebius,nebius/fp8,fp8,1048576,0.24,0.96,0.42,100,0
+deepseek/deepseek-v4.1-flash,Makora,makora/fp8,fp8,1048576,0.26,1.17,0.4875,100,0
+deepseek/deepseek-v4.1-flash,Featherless,featherless/fp8,fp8,262144,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,Google,google-vertex/global,unknown,1048576,0.3,1.2,0.5249999999999999,99.91776315789474,0
+deepseek/deepseek-v4.1-flash,BaseTen,baseten/us,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,Together,together,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,SiliconFlow,siliconflow/fp8,fp8,1048576,0.3,1.2,0.5249999999999999,99.72164231036882,0
+deepseek/deepseek-v4.1-flash,Modal,modal,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,BaseTen,baseten,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,Parasail,parasail/fp8,fp8,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,Fireworks,fireworks,unknown,1048576,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,Venice,venice/fp8,fp8,1000000,0.3,1.2,0.5249999999999999,100,0
+deepseek/deepseek-v4.1-flash,Together,together/us,unknown,1048576,0.375,1.5,0.65625,100,0
+deepseek/deepseek-v4.1-flash,Parasail,parasail/fast,fp8,1048576,0.44999999999999996,1.7999999999999998,0.7874999999999999,100,0
+deepseek/deepseek-v4.1-flash,Fireworks,fireworks/us,unknown,1048576,0.44999999999999996,1.7999999999999998,0.7874999999999999,100,0
+nex-agi/nex-n2.5-pro,Nex AGI,nex-agi/fp8,fp8,262144,0.075,0.25,0.11875,100,0
+openai/gpt-6-astra-pro,OpenAI,openai/flex,unknown,1050000,5.0,25.0,10.0,,0
+openai/gpt-6-astra-pro,Azure,azure,unknown,1050000,10.0,50.0,20.0,96.875,0
+openai/gpt-6-astra-pro,OpenAI,openai,unknown,1050000,10.0,50.0,20.0,100,0
+openai/gpt-6-astra-pro,OpenAI,openai/fast,unknown,1050000,20.0,100.0,40.0,100,0
+openai/gpt-6-astra-pro,OpenAI,openai/ultrafast,unknown,1050000,60.0,300.0,120.0,,0
+qwen/qwen3.8-max-0902,Alibaba,alibaba/us-east-1,unknown,1000000,2.0,6.0,3.0,98.88811674774148,0
+qwen/qwen3.8-max-0902,Alibaba,alibaba,unknown,1000000,2.0,6.0,3.0,98.96449704142012,0
+meta/muse-spark-1.3-contributor,Meta,meta,unknown,1048576,0.09999999999999999,0.19999999999999998,0.125,100,0
+openai/gpt-6-astra,OpenAI,openai/flex,unknown,1050000,5.0,25.0,10.0,100,0
+openai/gpt-6-astra,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,10.0,50.0,20.0,100,0
+openai/gpt-6-astra,Azure,azure,unknown,1050000,10.0,50.0,20.0,97.77777777777777,0
+openai/gpt-6-astra,OpenAI,openai,unknown,1050000,10.0,50.0,20.0,100,0
+openai/gpt-6-astra,OpenAI,openai/fast,unknown,1050000,20.0,100.0,40.0,100,0
+openai/gpt-6-astra,OpenAI,openai/ultrafast,unknown,1050000,60.0,300.0,120.0,100,0
+meta/muse-spark-1.3,Google,google-vertex/global,unknown,1048576,1.25,4.25,2.0,100,0
+meta/muse-spark-1.3,Meta,meta,unknown,1048576,1.25,4.25,2.0,99.92619926199262,0
+google/gemini-3.8-flash,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.375,1.875,0.75,100,0
+google/gemini-3.8-flash,Google,google-vertex/global/flex,unknown,1048576,0.375,1.875,0.75,88.06366047745358,0
+google/gemini-3.8-flash,Google AI Studio,google-ai-studio,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-3.8-flash,Google,google-vertex/global,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-3.8-flash,Google AI Studio,google-ai-studio/priority,unknown,1048576,1.35,6.75,2.7,100,0
+google/gemini-3.8-flash,Google,google-vertex/global/priority,unknown,1048576,1.35,6.75,2.7,100,0
+ibm-granite/granite-4.2-8b,CoreWeave,coreweave/bf16,bf16,131072,0.06,0.15,0.08249999999999999,94.79166666666666,0
+ibm-granite/granite-4.2-8b,DeepInfra,deepinfra/bf16,bf16,131072,0.06,0.25,0.1075,99.86130374479889,0
+anthropic/claude-fable-5.1,Azure,azure,unknown,1000000,10.0,50.0,20.0,100,0
+anthropic/claude-fable-5.1,Anthropic,anthropic,unknown,1000000,10.0,50.0,20.0,100,0
+anthropic/claude-fable-5.1,Google,google-vertex/global,unknown,1000000,10.0,50.0,20.0,100,0
+meta/muse-spark-1.2-contributor,Meta,meta,unknown,1048576,0.09999999999999999,0.19999999999999998,0.125,100,0
+z-ai/glm-5.3-flash,Relace,relace/fp4,fp4,1048576,0.0356,0.08149999999999999,0.047075,98.35007173601149,0
+z-ai/glm-5.3-flash,Pareto Inference,pareto-inference/nvfp4,nvfp4,1048576,0.0375,0.125,0.059375,100,0
+z-ai/glm-5.3-flash,OpenInference,open-inference/fp4,fp4,1048576,0.04,0.39999999999999997,0.13,99.93055555555556,-2
+z-ai/glm-5.3-flash,Wafer,wafer/us,nvfp4,1048576,0.041999999999999996,0.184,0.0775,100,0
+z-ai/glm-5.3-flash,Darkbloom,darkbloom/fp4,fp4,32768,0.065,0.18,0.09375,97.95221843003414,0
+z-ai/glm-5.3-flash,Wafer,wafer/nvfp4,nvfp4,1048576,0.065,0.24,0.10875,100,0
+z-ai/glm-5.3-flash,Fireworks,fireworks/flex,unknown,1048576,0.075,0.25,0.11875,100,0
+z-ai/glm-5.3-flash,Near AI,near-ai/fp8,fp8,1048576,0.08,0.5,0.185,99.79166666666667,0
+z-ai/glm-5.3-flash,Novita,novita/fp8,fp8,1048576,0.08399999999999999,0.28,0.133,92.40418118466899,0
+z-ai/glm-5.3-flash,StreamLake,streamlake/fp8,fp8,1024000,0.08850000000000001,0.295,0.140125,98.61111111111111,0
+z-ai/glm-5.3-flash,DeepInfra,deepinfra/fp4,fp4,1048576,0.09,0.3,0.14250000000000002,100,0
+z-ai/glm-5.3-flash,SiliconFlow,siliconflow/fp8,fp8,1048576,0.09999999999999999,0.39999999999999997,0.175,99.625468164794,0
+z-ai/glm-5.3-flash,Cohere,cohere/nvfp4,nvfp4,1048576,0.105,0.33999999999999997,0.16375,99.79137691237831,0
+z-ai/glm-5.3-flash,InferenceNet,inference-net/us,fp4,1048576,0.108,0.35,0.16849999999999998,100,0
+z-ai/glm-5.3-flash,InferenceNet,inference-net/fp4,fp4,1048576,0.108,0.35,0.16849999999999998,100,0
+z-ai/glm-5.3-flash,DigitalOcean,digitalocean,unknown,1048576,0.11249999999999999,0.375,0.17812499999999998,100,0
+z-ai/glm-5.3-flash,Morph,morph/fp8,fp8,1048576,0.113,0.327,0.1665,100,0
+z-ai/glm-5.3-flash,Reka,reka,unknown,1048576,0.12,0.3,0.16499999999999998,100,0
+z-ai/glm-5.3-flash,CoreWeave,coreweave/nvfp4,nvfp4,1048576,0.12,0.38,0.185,99.93055555555556,0
+z-ai/glm-5.3-flash,River,river,unknown,1048576,0.12,0.39999999999999997,0.19,100,0
+z-ai/glm-5.3-flash,Crusoe,crusoe/fp4,fp4,1048576,0.12,0.39999999999999997,0.19,100,0
+z-ai/glm-5.3-flash,Particle AI,particle-ai/nvfp4,nvfp4,1048576,0.13,0.65,0.26,100,0
+z-ai/glm-5.3-flash,Makora,makora/fp4,fp4,1048576,0.14,0.29,0.1775,100,0
+z-ai/glm-5.3-flash,Inceptron,inceptron/fp8,fp8,1048576,0.15,0.3,0.1875,100,0
+z-ai/glm-5.3-flash,Baidu,baidu/fp8,fp8,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Mistral,mistral,unknown,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,KT,kt,unknown,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Nebius,nebius/fp4,fp4,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Modal,modal/fp4,fp4,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Fireworks,fireworks,unknown,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Friendli,friendli,unknown,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Together,together,unknown,1048575,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Parasail,parasail/fp8,fp8,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,BaseTen,baseten/fp8,fp8,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Venice,venice,unknown,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Z.AI,z-ai/fp8,fp8,1048576,0.15,0.5,0.2375,100,0
+z-ai/glm-5.3-flash,Sail Research,sail-research/us,fp4,1048576,0.175,0.625,0.2875,100,0
+z-ai/glm-5.3-flash,Sail Research,sail-research/fp4,fp4,1048576,0.175,0.625,0.2875,100,0
+z-ai/glm-5.3-flash,Together,together/us,unknown,1048575,0.1875,0.625,0.296875,100,0
+z-ai/glm-5.3-flash,Parasail,parasail/fast,fp4,1048576,0.1875,0.625,0.296875,100,0
+z-ai/glm-5.3-flash,Fireworks,fireworks/us,unknown,1048576,0.22499999999999998,0.75,0.35624999999999996,100,0
+qwen/qwen3.8-flash,Alibaba,alibaba/us-east-1,unknown,1000000,0.15,0.47,0.22999999999999998,100,0
+qwen/qwen3.8-flash,Alibaba,alibaba,unknown,1000000,0.15,0.47,0.22999999999999998,100,0
+qwen/qwen3.8-flash,Featherless,featherless/fp8,fp8,262144,0.15,0.5,0.2375,98.3983286908078,0
+tencent/hy4-preview,Tencent,tencent/fp8,fp8,1048576,0.7505999999999999,2.2509,1.125675,100,0
+tencent/hy4-preview,SiliconFlow,siliconflow/fp8,fp8,1048576,0.834,2.501,1.25075,100,0
+tencent/hy4-preview,Venice,venice/fp4,fp4,1048576,1.0425,3.1262499999999998,1.5634375,100,0
+tencent/hy-mt2-1.8b,Tencent,tencent/fp8,fp8,8192,0.044,0.17700000000000002,0.07725000000000001,100,0
+deepseek/deepseek-v4-flash-vision-exp,DeepInfra,deepinfra/fp8/flex,fp8,1048576,0.17248,0.5174399999999999,0.25871999999999995,0,0
+deepseek/deepseek-v4-flash-vision-exp,DeepInfra,deepinfra/fp8,fp8,1048576,0.21559999999999999,0.6468,0.3234,96.97396199859254,0
+deepseek/deepseek-v4-flash-vision-exp,DeepInfra,deepinfra/fp8/priority,fp8,1048576,0.3234,0.9702000000000001,0.48510000000000003,96.328125,0
+tencent/hy-mt2-7b,Tencent,tencent/fp8,fp8,8192,0.074,0.295,0.12924999999999998,100,0
+tencent/hy-mt2-30b-a3b,Tencent,tencent/fp8,fp8,8192,0.074,0.295,0.12924999999999998,100,0
+qwen/qwen3.8-27b,Darkbloom,darkbloom/fp4,fp4,262144,0.035,1.5,0.40125,99.51287404314544,0
+qwen/qwen3.8-27b,Chutes,chutes/fp8,fp8,262144,0.039,1.25,0.34175,99.92997198879551,0
+qwen/qwen3.8-27b,Near AI,near-ai/fp8,fp8,262144,0.04,1.35,0.36750000000000005,99.86033519553072,0
+qwen/qwen3.8-27b,Ionstream,ionstream/fp8,fp8,262144,0.04,1.95,0.5175,98.68055555555556,0
+qwen/qwen3.8-27b,Modal,modal,unknown,262144,0.04,2.3,0.605,100,0
+qwen/qwen3.8-27b,PrimeIntellect,primeintellect/flex,fp8,262144,0.054,1.7650000000000001,0.48175,100,0
+qwen/qwen3.8-27b,Wafer,wafer/fp8,fp8,262144,0.06,1.96,0.535,100,0
+qwen/qwen3.8-27b,Pearl Research,pearl-research/fp8,fp8,262144,0.09999999999999999,2.0,0.575,100,0
+qwen/qwen3.8-27b,Mancer 2,mancer/fp8,fp8,262144,0.125,1.5,0.46875,100,0
+qwen/qwen3.8-27b,Tenstorrent,tenstorrent/fp8,fp8,262144,0.13,1.4,0.4475,99.63741841914431,0
+qwen/qwen3.8-27b,DeepInfra,deepinfra/fp8,fp8,262144,0.15,1.875,0.58125,100,0
+qwen/qwen3.8-27b,StreamLake,streamlake,unknown,1024000,0.175,1.0499999999999998,0.39374999999999993,99.90215264187867,0
+qwen/qwen3.8-27b,ModelRun,modelrun/fp4,fp4,262144,0.19999999999999998,2.5,0.775,91.39865370231863,0
+qwen/qwen3.8-27b,AkashML,akashml/fp8,fp8,262144,0.22499999999999998,1.9800000000000002,0.6637500000000001,100,0
+qwen/qwen3.8-27b,PrimeIntellect,primeintellect/fp8,fp8,262144,0.229,2.101,0.6970000000000001,100,0
+qwen/qwen3.8-27b,Parasail,parasail/fp8,fp8,262144,0.24,2.2,0.73,100,0
+qwen/qwen3.8-27b,CoreWeave,coreweave/fp8,fp8,262144,0.39999999999999997,3.0,1.05,99.44341372912801,0
+qwen/qwen3.8-27b,SiliconFlow,siliconflow/fp8,fp8,262144,0.425,2.5500000000000003,0.95625,83.33333333333334,0
+qwen/qwen3.8-27b,Alibaba,alibaba,unknown,1000000,0.425,2.5500000000000003,0.95625,100,0
+qwen/qwen3.8-27b,Nebius,nebius/fp4,fp4,1000000,0.44999999999999996,3.0,1.0875,100,0
+qwen/qwen3.8-27b,PrimeIntellect,primeintellect/fast,fp8,262144,0.44999999999999996,3.1999999999999997,1.1375,100,0
+qwen/qwen3.8-27b,Cloudflare,cloudflare,unknown,262144,0.44999999999999996,3.1999999999999997,1.1375,100,0
+qwen/qwen3.8-27b,Reka,reka/fp8,fp8,262144,0.44999999999999996,3.1999999999999997,1.1375,100,0
+qwen/qwen3.8-27b,Cerebras,cerebras/fp16,fp16,65536,0.9900000000000001,1.49,1.115,100,0
+google/gemini-3.7-flash,Google,google-vertex/global/flex,unknown,1048576,0.375,1.875,0.75,53.51506456241033,0
+google/gemini-3.7-flash,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.375,1.875,0.75,100,0
+google/gemini-3.7-flash,Google AI Studio,google-ai-studio,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-3.7-flash,Google,google-vertex/global,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-3.7-flash,Google,google-vertex/global/priority,unknown,1048576,1.35,6.75,2.7,100,0
+google/gemini-3.7-flash,Google AI Studio,google-ai-studio/priority,unknown,1048576,1.35,6.75,2.7,100,0
+qwen/qwen3.8-2.4t-a95b,Fireworks,fireworks,unknown,1000000,2.0,6.0,3.0,99.86111111111111,0
+qwen/qwen3.8-2.4t-a95b,Alibaba,alibaba,unknown,1000000,2.0,6.0,3.0,100,0
+qwen/qwen3.8-2.4t-a95b,Venice,venice,unknown,262144,2.0,6.0,3.0,99.28952042628775,0
+bytedance-seed/seed-2-1-turbo,Seed,seed/fp8,fp8,262144,0.5,2.5,1.0,100,0
+x-ai/grok-4.6,xAI,xai/zdr,unknown,500000,2.0,6.0,3.0,100,0
+x-ai/grok-4.6,xAI,xai,unknown,500000,2.0,6.0,3.0,99.93055555555556,0
+x-ai/grok-4.6,xAI,xai/zdr/priority,unknown,500000,4.0,12.0,6.0,,0
+x-ai/grok-4.6,xAI,xai/priority,unknown,500000,4.0,12.0,6.0,,0
+deepseek/deepseek-v4-pro-0813,Relace,relace/fp4,fp4,1048576,0.0999,5.0,1.324925,100,0
+deepseek/deepseek-v4-pro-0813,Wafer,wafer/us,mxfp4,1048576,0.111,4.4399999999999995,1.19325,100,0
+deepseek/deepseek-v4-pro-0813,Wafer,wafer/mxfp4,mxfp4,1048576,0.28500000000000003,4.300000000000001,1.2887500000000003,100,0
+deepseek/deepseek-v4-pro-0813,Alibaba,alibaba,unknown,1000000,0.5808,1.7424,0.8712,100,0
+deepseek/deepseek-v4-pro-0813,Baidu,baidu/fp8,fp8,1048576,0.65868,1.97604,0.9880200000000001,99.85422740524781,0
+deepseek/deepseek-v4-pro-0813,Alibaba,alibaba/us-east-1,unknown,1000000,0.66,1.9800000000000002,0.99,100,0
+deepseek/deepseek-v4-pro-0813,StreamLake,streamlake,unknown,1024000,0.66,1.9800000000000002,0.99,100,0
+deepseek/deepseek-v4-pro-0813,DeepSeek,deepseek,unknown,1048576,0.66,1.9800000000000002,0.99,100,0
+deepseek/deepseek-v4-pro-0813,DeepInfra,deepinfra/fp8/flex,fp8,1048576,1.04,2.08,1.3,83.71134020618557,0
+deepseek/deepseek-v4-pro-0813,Pearl Research,pearl-research/fp8,fp8,1048576,1.1,3.3000000000000003,1.6500000000000001,98.49906191369607,0
+deepseek/deepseek-v4-pro-0813,Novita,novita/fp8,fp8,1048576,1.254,3.762,1.881,99.27927927927928,0
+deepseek/deepseek-v4-pro-0813,DeepInfra,deepinfra/fp8,fp8,1048576,1.3,2.6,1.625,99.6669442131557,0
+deepseek/deepseek-v4-pro-0813,CoreWeave,coreweave/fp8,fp8,1048576,1.31,3.9600000000000004,1.9725000000000001,99.44328462073764,0
+deepseek/deepseek-v4-pro-0813,BaseTen,baseten/fp4,fp4,1048576,1.32,3.9600000000000004,1.98,100,0
+deepseek/deepseek-v4-pro-0813,Nebius,nebius/fp8,fp8,1048576,1.32,3.9600000000000004,1.98,99.4991652754591,0
+deepseek/deepseek-v4-pro-0813,Parasail,parasail/fp8,fp8,1048576,1.32,3.9600000000000004,1.98,99.86052998605301,0
+deepseek/deepseek-v4-pro-0813,Together,together,unknown,1048576,1.32,3.9600000000000004,1.98,100,0
+deepseek/deepseek-v4-pro-0813,DigitalOcean,digitalocean,unknown,1048576,1.32,3.9600000000000004,1.98,100,0
+deepseek/deepseek-v4-pro-0813,SiliconFlow,siliconflow/fp8,fp8,1048576,1.32,3.9600000000000004,1.98,99.67320261437908,0
+deepseek/deepseek-v4-pro-0813,Venice,venice,unknown,1000000,1.6500000000000001,4.95,2.475,91.8918918918919,0
+deepseek/deepseek-v4-pro-0813,DeepInfra,deepinfra/fp8/priority,fp8,1048576,1.95,3.9,2.4375,55.666003976143145,0
+deepseek/deepseek-v4-pro-0813,Parasail,parasail/fast,fp8,1048576,1.9800000000000002,5.9399999999999995,2.9699999999999998,100,0
+z-ai/glm-5.3,Wafer,wafer/us,fp4,1048576,0.0699,1.4,0.402425,100,0
+z-ai/glm-5.3,Relace,relace/fp4,fp4,1048576,0.0703,4.3843,1.1487999999999998,100,0
+z-ai/glm-5.3,InferenceNet,inference-net/us,fp4,1048576,0.08399999999999999,3.5999999999999996,0.9629999999999999,100,0
+z-ai/glm-5.3,InferenceNet,inference-net/fp4,fp4,1048576,0.08399999999999999,3.5999999999999996,0.9629999999999999,100,0
+z-ai/glm-5.3,Wafer,wafer/fp4,fp4,1048576,0.179,1.4,0.48424999999999996,100,0
+z-ai/glm-5.3,AkashML,akashml/fp4,fp4,1048576,0.19,4.4,1.2425000000000002,100,0
+z-ai/glm-5.3,DeepInfra,deepinfra/fp4/flex,fp4,1048576,0.44999999999999996,2.0,0.8374999999999999,100,0
+z-ai/glm-5.3,Cohere,cohere/nvfp4,nvfp4,1048576,0.5,3.5,1.25,100,0
+z-ai/glm-5.3,Cloudflare,cloudflare,unknown,1048576,0.56,1.76,0.8600000000000001,100,0
+z-ai/glm-5.3,Decart,decart/fp4,fp4,1048576,0.56,1.81,0.8725,100,0
+z-ai/glm-5.3,DeepInfra,deepinfra/fp4,fp4,1048576,0.5625,2.5,1.046875,99.62235649546828,0
+z-ai/glm-5.3,Doubleword,doubleword/nvfp4,nvfp4,1048576,0.6,2.4,1.0499999999999998,100,0
+z-ai/glm-5.3,Tenstorrent,tenstorrent/fp8,fp8,1044480,0.6,2.5,1.075,99.85855728429985,0
+z-ai/glm-5.3,Novita,novita/fp8,fp8,1048576,0.63,1.9800000000000002,0.9675,98.75,0
+z-ai/glm-5.3,SiliconFlow,siliconflow/fp8,fp8,1048576,0.7,1.9,0.9999999999999999,99.39965694682675,0
+z-ai/glm-5.3,Fireworks,fireworks/flex,unknown,1048576,0.7,2.2,1.075,100,0
+z-ai/glm-5.3,Fireworks,fireworks/spot,unknown,1048576,0.7,2.2,1.075,99.40047961630695,-2
+z-ai/glm-5.3,CoreWeave,coreweave/nvfp4,nvfp4,1048576,0.75,3.0,1.3125,100,0
+z-ai/glm-5.3,Sail Research,sail-research/us,fp8,1048576,0.75,3.0,1.3125,,0
+z-ai/glm-5.3,DigitalOcean,digitalocean,unknown,1048576,0.9099999999999999,2.8600000000000003,1.3975,100,0
+z-ai/glm-5.3,Inceptron,inceptron/fp4,fp4,1048576,1.0,3.5,1.625,99.86101459346769,0
+z-ai/glm-5.3,Sail Research,sail-research/fp8,fp8,1048576,1.0499999999999998,4.199999999999999,1.8374999999999997,,0
+z-ai/glm-5.3,Morph,morph/fp8,fp8,1048576,1.079,5.033,2.0675,100,0
+z-ai/glm-5.3,River,river,unknown,1048576,1.12,3.52,1.7200000000000002,94.8051948051948,0
+z-ai/glm-5.3,Reka,reka,unknown,1048576,1.15,4.0,1.8624999999999998,100,0
+z-ai/glm-5.3,Alibaba,alibaba,unknown,1000000,1.19,3.74,1.8275000000000001,100,0
+z-ai/glm-5.3,Crusoe,crusoe/fp4,fp4,786432,1.19,3.74,1.8275000000000001,100,0
+z-ai/glm-5.3,Friendli,friendli,unknown,1048576,1.26,3.9600000000000004,1.935,100,0
+z-ai/glm-5.3,Nebius,nebius/fp4,fp4,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Featherless,featherless,unknown,262144,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,SambaNova,sambanova,unknown,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Mistral,mistral/zdr,nvfp4,1048576,1.4,4.4,2.15,99.75369458128078,0
+z-ai/glm-5.3,BaseTen,baseten/fp4/us,fp4,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Venice,venice,unknown,1000000,1.4,4.4,2.15,98.94736842105263,0
+z-ai/glm-5.3,Together,together,unknown,1048575,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Parasail,parasail/fp4,fp4,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Modal,modal,unknown,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,BaseTen,baseten/fp4,fp4,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Fireworks,fireworks,unknown,1048576,1.4,4.4,2.15,99.86737400530504,-5
+z-ai/glm-5.3,Z.AI,z-ai/fp8,fp8,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.3,Makora,makora/fp4,fp4,1048576,1.5,4.4,2.225,99.92774566473989,0
+z-ai/glm-5.3,Mistral,mistral/nvfp4/eu,nvfp4,1048576,1.54,4.84,2.365,99.92846924177397,0
+z-ai/glm-5.3,Amazon Bedrock,amazon-bedrock/us-east-1,unknown,1048576,1.68,5.28,2.58,100,0
+z-ai/glm-5.3,Alibaba,alibaba/prime,unknown,1000000,1.68,5.28,2.58,100,0
+z-ai/glm-5.3,Together,together/us,unknown,1048575,1.75,5.5,2.6875,100,0
+z-ai/glm-5.3,Parasail,parasail/fast,fp4,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+z-ai/glm-5.3,ModelRun,modelrun/fp4,fp4,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+z-ai/glm-5.3,Fireworks,fireworks/fast,unknown,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+z-ai/glm-5.3,BaseTen,baseten/us/fast,fp8,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+z-ai/glm-5.3,BaseTen,baseten/fast,fp8,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+nvidia/nemotron-3.5-lightning,Darkbloom,darkbloom/int4,int4,262144,0.02,0.096,0.039,100,0
+nvidia/nemotron-3.5-lightning,Fireworks,fireworks,unknown,262144,0.049999999999999996,0.19999999999999998,0.0875,100,0
+nvidia/nemotron-3.5-lightning,DeepInfra,deepinfra/bf16,bf16,262144,0.06,0.16,0.08499999999999999,99.73992197659298,0
+nvidia/nemotron-3.5-lightning,ModelRun,modelrun/fp4,fp4,1048576,0.07,0.19999999999999998,0.10250000000000001,100,0
+nvidia/nemotron-3.5-lightning,CoreWeave,coreweave/bf16,bf16,262144,0.07,0.19999999999999998,0.10250000000000001,100,0
+sakana/sakana-namazu,Sakana AI,sakana,unknown,262144,0.95,4.0,1.7125,100,0
+inclusionai/ling-3.0-tiny,Ant Digital,antdigital/fp8,fp8,262144,0.015,0.045,0.0225,100,0
+upstage/solar-pro4,Upstage,upstage/zdr,unknown,524288,0.15,0.6,0.26249999999999996,100,0
+upstage/solar-pro4,KT,kt,unknown,524288,0.3,1.2,0.5249999999999999,100,0
+meta/muse-spark-1.2,Meta,meta,unknown,1048576,1.25,4.25,2.0,100,0
+meta/muse-glimmer-30b,ModelRun,modelrun/bf16,bf16,131072,0.3,1.2,0.5249999999999999,100,0
+meta/muse-glimmer-30b,DeepInfra,deepinfra/bf16,bf16,131072,0.3,1.2,0.5249999999999999,100,0
+meta/muse-glimmer-30b,Together,together,unknown,131072,0.35,1.5,0.6375,100,0
+meta/muse-glimmer-30b,Together,together/us,unknown,131072,0.4375,1.875,0.796875,100,0
+deepseek/deepseek-v4-flash-0731,Baidu,baidu/fp8,fp8,1048576,0.04532,0.13596,0.06798,100,0
+deepseek/deepseek-v4-flash-0731,Wafer,wafer/us,nvfp4,1048576,0.045599999999999995,0.3,0.10919999999999999,100,0
+deepseek/deepseek-v4-flash-0731,DeepInfra,deepinfra/fp8/flex,fp8,1048576,0.048,0.144,0.07200000000000001,54.54545454545454,0
+deepseek/deepseek-v4-flash-0731,DeepInfra,deepinfra/fp8,fp8,1048576,0.06,0.18,0.09,98.6413043478261,0
+deepseek/deepseek-v4-flash-0731,Relace,relace/fp4,fp4,1048576,0.07,0.14,0.08750000000000001,100,0
+deepseek/deepseek-v4-flash-0731,StreamLake,streamlake/fp8,fp8,1024000,0.088,0.26399999999999996,0.132,100,0
+deepseek/deepseek-v4-flash-0731,DeepInfra,deepinfra/fp8/priority,fp8,1048576,0.09,0.27,0.135,99.375,0
+deepseek/deepseek-v4-flash-0731,Cohere,cohere/fp8,fp8,1048576,0.11,0.22,0.1375,100,0
+deepseek/deepseek-v4-flash-0731,DigitalOcean,digitalocean,unknown,1048576,0.119,0.238,0.14875,100,0
+deepseek/deepseek-v4-flash-0731,Wafer,wafer/fast,nvfp4,1048576,0.13,0.22999999999999998,0.155,100,0
+deepseek/deepseek-v4-flash-0731,BaseTen,baseten/fp8,fp8,1048576,0.13,0.26,0.1625,100,0
+deepseek/deepseek-v4-flash-0731,BaseTen,baseten/fp32,fp32,1048576,0.13,0.26,0.1625,100,0
+deepseek/deepseek-v4-flash-0731,Venice,venice,unknown,1000000,0.13,0.26,0.1625,100,0
+deepseek/deepseek-v4-flash-0731,CoreWeave,coreweave/fp8,fp8,262144,0.13,0.27,0.165,98.33333333333333,0
+deepseek/deepseek-v4-flash-0731,Inceptron,inceptron/fp4,fp4,1048576,0.13,0.49500000000000005,0.22125,100,0
+deepseek/deepseek-v4-flash-0731,Nebius,nebius/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,100,0
+deepseek/deepseek-v4-flash-0731,Parasail,parasail/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,100,0
+deepseek/deepseek-v4-flash-0731,Sail Research,sail-research/us,fp4,1048576,0.15,0.3,0.1875,99.30313588850174,0
+deepseek/deepseek-v4-flash-0731,Sail Research,sail-research/fp4,fp4,1048576,0.15,0.3,0.1875,99.33422103861518,0
+deepseek/deepseek-v4-flash-0731,Mancer 2,mancer/fp8,fp8,1048576,0.15,0.5,0.2375,99.65034965034964,0
+deepseek/deepseek-v4-flash-0731,Alibaba,alibaba,unknown,1000000,0.176,0.5279999999999999,0.264,100,0
+deepseek/deepseek-v4-flash-0731,Alibaba,alibaba/us-east-1,unknown,1000000,0.187,0.561,0.28049999999999997,100,0
+deepseek/deepseek-v4-flash-0731,SiliconFlow,siliconflow/fp8,fp8,1048576,0.22,0.66,0.33,95.06944444444444,0
+deepseek/deepseek-v4-flash-0731,Novita,novita/fp8,fp8,1048576,0.41800000000000004,1.254,0.627,98.59882005899705,0
+deepseek/deepseek-v4-flash-0731,Chutes,chutes/fp8,fp8,1048576,0.44,1.32,0.66,40,0
+thinkingmachines/inkling-small,DeepInfra,deepinfra/fp4,fp4,524288,0.44999999999999996,1.2,0.6375,100,0
+qwen/qwen3.7-flash,Alibaba,alibaba,unknown,1000000,0.03,0.13,0.055,100,0
+anthropic/claude-opus-5,Claude Platform on AWS,claude-on-aws,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-5,Google,google-vertex/global,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-5,Amazon Bedrock,amazon-bedrock,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-5,Azure,azure/global,unknown,1000000,5.0,25.0,10.0,,0
+anthropic/claude-opus-5,Anthropic,anthropic,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-5,Anthropic,anthropic/fast,unknown,1000000,10.0,50.0,20.0,100,0
+google/gemini-3.6-flash,Google,google-vertex/global/flex,unknown,1048576,0.375,1.875,0.75,83.96501457725948,0
+google/gemini-3.6-flash,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.375,1.875,0.75,100,0
+google/gemini-3.6-flash,Google AI Studio,google-ai-studio,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-3.6-flash,Google,google-vertex/global,unknown,1048576,0.75,3.75,1.5,100,0
+google/gemini-3.6-flash,Google,google-vertex/global/priority,unknown,1048576,1.35,6.75,2.7,100,0
+google/gemini-3.6-flash,Google AI Studio,google-ai-studio/priority,unknown,1048576,1.35,6.75,2.7,100,0
+inclusionai/ling-3.0-flash,Ant Digital,antdigital/fp8,fp8,262144,0.020999999999999998,0.063,0.0315,100,0
+inclusionai/ling-3.0-flash,DeepInfra,deepinfra/fp4,fp4,131072,0.06,0.18,0.09,99.93055555555556,0
+moonshotai/kimi-k3,Wafer,wafer/fast,mxfp4,1048576,0.153,16.0,4.11475,100,0
+moonshotai/kimi-k3,Relace,relace/fp4,fp4,1048576,0.18239999999999998,11.0055,2.888175,99.76798143851508,0
+moonshotai/kimi-k3,Wafer,wafer,mxfp4,1048576,0.192,16.0,4.144,100,0
+moonshotai/kimi-k3,InferenceNet,inference-net/us,fp4,1048576,0.245,15.75,4.12125,100,0
+moonshotai/kimi-k3,InferenceNet,inference-net/fp4,fp4,1048576,0.245,15.75,4.12125,100,0
+moonshotai/kimi-k3,KT,kt,unknown,1048576,0.25,9.0,2.4375,99.9250936329588,0
+moonshotai/kimi-k3,Wafer,wafer/us,mxfp4,1048576,0.27599999999999997,9.6,2.6069999999999998,100,0
+moonshotai/kimi-k3,Sail Research,sail-research/fp4,fp4,1048576,0.345,16.580000000000002,4.4037500000000005,,0
+moonshotai/kimi-k3,InferenceNet,inference-net/us/fast,fp4,1048576,0.44999999999999996,18.0,4.8375,100,0
+moonshotai/kimi-k3,InferenceNet,inference-net/fast,fp4,1048576,0.44999999999999996,18.0,4.8375,100,0
+moonshotai/kimi-k3,Makora,makora/fp4,fp4,1048576,1.0,18.0,5.25,100,0
+moonshotai/kimi-k3,Chutes,chutes/mxfp4,mxfp4,1048576,1.85,9.5,3.7625,96.19047619047619,0
+moonshotai/kimi-k3,DigitalOcean,digitalocean,unknown,1048576,2.5500000000000003,12.95,5.15,100,0
+moonshotai/kimi-k3,DeepInfra,deepinfra/mxfp4,mxfp4,1048576,2.8499999999999996,14.25,5.699999999999999,100,0
+moonshotai/kimi-k3,Nebius,nebius/fp4,fp4,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,River,river,unknown,1048576,3.0,15.0,6.0,99.40405244338498,0
+moonshotai/kimi-k3,Amazon Bedrock,amazon-bedrock/us-east-2,unknown,1048576,3.0,15.0,6.0,96.19520264681555,0
+moonshotai/kimi-k3,Parasail,parasail/fp4,fp4,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,Modal,modal/mxfp4,mxfp4,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,Together,together,unknown,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,Fireworks,fireworks,unknown,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,BaseTen,baseten/fp8,fp8,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,Moonshot AI,moonshotai,unknown,1048576,3.0,15.0,6.0,100,0
+moonshotai/kimi-k3,Amazon Bedrock,amazon-bedrock/us-east-1,unknown,1048576,3.3000000000000003,16.5,6.6,99.82638888888889,0
+moonshotai/kimi-k3,Alibaba,alibaba,unknown,1000000,3.45,17.25,6.9,100,0
+moonshotai/kimi-k3,Parasail,parasail/fast,fp4,1048576,4.5,22.5,9.0,100,0
+moonshotai/kimi-k3,Fireworks,fireworks/us,unknown,1048576,4.5,22.5,9.0,98.98989898989899,0
+moonshotai/kimi-k3,Fireworks,fireworks/fast,unknown,1048576,4.5,22.5,9.0,98.60724233983287,0
+google/gemini-3.5-flash-lite,Google,google-vertex/global/flex,unknown,1048576,0.15,1.25,0.425,99.86111111111111,0
+google/gemini-3.5-flash-lite,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.15,1.25,0.425,100,0
+google/gemini-3.5-flash-lite,Google AI Studio,google-ai-studio,unknown,1048576,0.3,2.5,0.85,100,0
+google/gemini-3.5-flash-lite,Google,google-vertex/global,unknown,1048576,0.3,2.5,0.85,100,0
+google/gemini-3.5-flash-lite,Google,google-vertex/global/priority,unknown,1048576,0.54,4.5,1.53,100,0
+google/gemini-3.5-flash-lite,Google AI Studio,google-ai-studio/priority,unknown,1048576,0.54,4.5,1.53,100,0
+thinkingmachines/inkling,Together,together,unknown,524288,1.0,4.05,1.7625,98.78048780487805,0
+thinkingmachines/inkling,Modal,modal/nvfp4,nvfp4,1048576,1.2,5.0,2.15,100,0
+thinkingmachines/inkling,Together,together/us,unknown,524288,1.25,5.0625,2.203125,99.49748743718592,0
+meta/muse-spark-1.1,Meta,meta,unknown,1048576,1.25,4.25,2.0,100,0
+openai/gpt-5.6-luna,OpenAI,openai/flex,unknown,1050000,0.09999999999999999,0.6,0.22499999999999998,100,0
+openai/gpt-5.6-luna,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,0.19999999999999998,1.2,0.44999999999999996,100,0
+openai/gpt-5.6-luna,Azure,azure,unknown,1050000,0.19999999999999998,1.2,0.44999999999999996,100,0
+openai/gpt-5.6-luna,OpenAI,openai,unknown,1050000,0.19999999999999998,1.2,0.44999999999999996,100,0
+openai/gpt-5.6-luna,OpenAI,openai/fast,unknown,1050000,0.39999999999999997,2.4,0.8999999999999999,100,0
+openai/gpt-5.6-luna-pro,OpenAI,openai/flex,unknown,1050000,0.09999999999999999,0.6,0.22499999999999998,100,0
+openai/gpt-5.6-luna-pro,Azure,azure,unknown,1050000,0.19999999999999998,1.2,0.44999999999999996,100,0
+openai/gpt-5.6-luna-pro,OpenAI,openai,unknown,1050000,0.19999999999999998,1.2,0.44999999999999996,100,0
+openai/gpt-5.6-luna-pro,OpenAI,openai/fast,unknown,1050000,0.39999999999999997,2.4,0.8999999999999999,,0
+openai/gpt-5.6-terra-pro,OpenAI,openai/flex,unknown,1050000,1.0,6.0,2.25,,0
+openai/gpt-5.6-terra-pro,Azure,azure,unknown,1050000,2.0,12.0,4.5,100,0
+openai/gpt-5.6-terra-pro,OpenAI,openai,unknown,1050000,2.0,12.0,4.5,100,0
+openai/gpt-5.6-terra-pro,OpenAI,openai/fast,unknown,1050000,4.0,24.0,9.0,,0
+openai/gpt-5.6-sol-pro,OpenAI,openai/flex,unknown,1050000,2.0,10.0,4.0,,0
+openai/gpt-5.6-sol-pro,Azure,azure,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-5.6-sol-pro,OpenAI,openai,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-5.6-sol-pro,OpenAI,openai/fast,unknown,1050000,8.0,40.0,16.0,,0
+openai/gpt-5.6-sol,OpenAI,openai/flex,unknown,1050000,2.0,10.0,4.0,100,0
+openai/gpt-5.6-sol,Amazon Bedrock,amazon-bedrock/global,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-5.6-sol,Azure,azure,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-5.6-sol,OpenAI,openai,unknown,1050000,4.0,20.0,8.0,100,0
+openai/gpt-5.6-sol,OpenAI,openai/fast,unknown,1050000,8.0,40.0,16.0,100,0
+x-ai/grok-4.5,xAI,xai/zdr,unknown,500000,2.0,6.0,3.0,100,0
+x-ai/grok-4.5,xAI,xai,unknown,500000,2.0,6.0,3.0,99.51388888888889,0
+x-ai/grok-4.5,xAI,xai/zdr/priority,unknown,500000,4.0,12.0,6.0,,0
+x-ai/grok-4.5,xAI,xai/priority,unknown,500000,4.0,12.0,6.0,,0
+openai/gpt-5.6-terra,OpenAI,openai/flex,unknown,1050000,1.0,6.0,2.25,100,0
+openai/gpt-5.6-terra,Azure,azure,unknown,1050000,2.0,12.0,4.5,100,0
+openai/gpt-5.6-terra,OpenAI,openai,unknown,1050000,2.0,12.0,4.5,100,0
+openai/gpt-5.6-terra,OpenAI,openai/fast,unknown,1050000,4.0,24.0,9.0,100,0
+aion-labs/aion-3.0-mini,AionLabs,aion-labs,unknown,131072,0.7,1.4,0.8749999999999999,100,0
+aion-labs/aion-3.0,AionLabs,aion-labs,unknown,131072,3.0,6.0,3.75,100,0
+anthropic/claude-sonnet-5,Claude Platform on AWS,claude-on-aws,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5,Azure,azure/global,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5,Google,google-vertex/global,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5,Amazon Bedrock,amazon-bedrock/global,unknown,1000000,2.0,10.0,4.0,100,0
+anthropic/claude-sonnet-5,Anthropic,anthropic,unknown,1000000,2.0,10.0,4.0,100,0
+tencent/hy3,Tencent,tencent/fp8,fp8,262144,0.0825,0.33,0.144375,100,0
+google/gemini-3.1-flash-lite-image,Google,google-vertex/global,unknown,65536,0.25,1.5,0.5625,100,0
+google/gemini-3.1-flash-lite-image,Google AI Studio,google-ai-studio,unknown,65536,0.25,1.5,0.5625,96.66666666666667,0
+google/gemini-3.1-flash-image,Google AI Studio,google-ai-studio,unknown,65536,0.5,3.0,1.125,100,0
+google/gemini-3.1-flash-image,Google,google-vertex/global,unknown,131072,0.5,3.0,1.125,100,0
+google/gemini-3-pro-image,Google AI Studio,google-ai-studio/global,unknown,131072,2.0,12.0,4.5,61.702127659574465,0
+google/gemini-3-pro-image,Google,google-vertex/global,unknown,65536,2.0,12.0,4.5,99.92927864214994,0
+sakana/fugu-ultra,Sakana AI,sakana,unknown,1000000,5.0,30.0,11.25,,0
+moonshotai/kimi-k2.7-code,CoreWeave,coreweave/int4,int4,262144,0.6,3.0,1.2,99.93002099370189,0
+moonshotai/kimi-k2.7-code,Inceptron,inceptron/int4,int4,262144,0.65,3.55,1.375,100,0
+moonshotai/kimi-k2.7-code,StreamLake,streamlake,unknown,256000,0.7124999999999999,3.0,1.2843749999999998,100,0
+moonshotai/kimi-k2.7-code,SiliconFlow,siliconflow/fp8,fp8,262144,0.85916,3.8,1.59437,99.36507936507937,0
+moonshotai/kimi-k2.7-code,Alibaba,alibaba/fp8,fp8,262144,0.95,4.0,1.7125,100,0
+moonshotai/kimi-k2.7-code,Moonshot AI,moonshotai,unknown,262144,0.95,4.0,1.7125,100,0
+moonshotai/kimi-k2.7-code,Moonshot AI,moonshotai/highspeed,unknown,262144,1.9,8.0,3.425,100,0
+z-ai/glm-5.2,Relace,relace/fp4,fp4,1048576,0.0069,2.61,0.657675,100,0
+z-ai/glm-5.2,Wafer,wafer/us,fp4,1048576,0.007,6.8,1.70525,100,0
+z-ai/glm-5.2,Baidu,baidu/fp8,fp8,1048576,0.189,0.5940000000000001,0.29025,100,0
+z-ai/glm-5.2,Wafer,wafer,fp4,1048576,0.19,8.0,2.1425,100,0
+z-ai/glm-5.2,StreamLake,streamlake/fp8,fp8,1024000,0.28,0.88,0.43000000000000005,100,0
+z-ai/glm-5.2,DeepInfra,deepinfra/fp4/flex,fp4,1048576,0.44999999999999996,1.44,0.6975,100,0
+z-ai/glm-5.2,DeepInfra,deepinfra/fp4,fp4,1048576,0.5625,1.7999999999999998,0.871875,98.30985915492958,0
+z-ai/glm-5.2,CoreWeave,coreweave/fp4,fp4,1048576,0.62,2.42,1.0699999999999998,100,0
+z-ai/glm-5.2,Morph,morph/fp8,fp8,1048576,0.643,1.978,0.97675,100,0
+z-ai/glm-5.2,SiliconFlow,siliconflow/fp8,fp8,1048576,0.651,2.046,0.9997499999999999,99.72222222222223,0
+z-ai/glm-5.2,DigitalOcean,digitalocean,unknown,1048576,0.7,2.2,1.075,99.85315712187959,0
+z-ai/glm-5.2,Novita,novita/fp8,fp8,1048576,0.77,2.42,1.1825,99.91460290350128,0
+z-ai/glm-5.2,Featherless,featherless,unknown,262144,0.84,2.64,1.29,100,0
+z-ai/glm-5.2,DeepInfra,deepinfra/fp4/priority,fp4,1048576,0.84375,2.7,1.3078125,98.61431870669746,0
+z-ai/glm-5.2,Alibaba,alibaba/fp8,fp8,1000000,0.966,3.036,1.4834999999999998,100,0
+z-ai/glm-5.2,Alibaba,alibaba/fp8/us-east-1,fp8,1000000,1.12,3.52,1.7200000000000002,100,0
+z-ai/glm-5.2,Nebius,nebius/fp4,fp4,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Mistral,mistral/zdr,unknown,1048576,1.4,4.4,2.15,98.81154499151104,0
+z-ai/glm-5.2,BaseTen,baseten/fp8/us,fp8,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Together,together,unknown,1048575,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,BaseTen,baseten/fp8,fp8,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Venice,venice/fp8,fp8,1000000,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Parasail,parasail/fp4,fp4,262144,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Friendli,friendli,unknown,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Z.AI,z-ai/fp8,fp8,1048576,1.4,4.4,2.15,100,0
+z-ai/glm-5.2,Mistral,mistral/eu,unknown,1048576,1.54,4.84,2.365,98.72068230277186,0
+z-ai/glm-5.2,BaseTen,baseten/us/fast,fp8,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+z-ai/glm-5.2,BaseTen,baseten/fast,fp8,1048576,2.0999999999999996,6.6000000000000005,3.2249999999999996,100,0
+z-ai/glm-5.2,Alibaba,alibaba/fast,fp8,1000000,2.31,7.26,3.5475,100,0
+nvidia/nemotron-3.5-content-safety,DeepInfra,deepinfra/bf16,bf16,131072,0.19999999999999998,0.19999999999999998,0.19999999999999998,100,0
+anthropic/claude-fable-5,Claude Platform on AWS,claude-on-aws,unknown,1000000,10.0,50.0,20.0,100,0
+anthropic/claude-fable-5,Azure,azure,unknown,1000000,10.0,50.0,20.0,100,0
+anthropic/claude-fable-5,Google,google-vertex/global,unknown,1000000,10.0,50.0,20.0,100,0
+anthropic/claude-fable-5,Anthropic,anthropic,unknown,1000000,10.0,50.0,20.0,100,0
+qwen/qwen3.7-plus,Alibaba,alibaba/us-east-1,unknown,1000000,0.32,1.28,0.56,100,0
+qwen/qwen3.7-plus,Alibaba,alibaba,unknown,1000000,0.32,1.28,0.56,100,0
+minimax/minimax-m3,DeepInfra,deepinfra/fp8/flex,fp8,524288,0.224,0.88,0.388,99.8936170212766,0
+minimax/minimax-m3,CoreWeave,coreweave/fp4,fp4,262144,0.22999999999999998,0.96,0.4125,100,0
+minimax/minimax-m3,DeepInfra,deepinfra/fp8,fp8,524288,0.28,1.1,0.48500000000000004,99.2867332382311,0
+minimax/minimax-m3,Venice,venice/fp8,fp8,524288,0.3,1.2,0.5249999999999999,99.71988795518207,-2
+minimax/minimax-m3,Parasail,parasail/fp8,fp8,1048576,0.3,1.2,0.5249999999999999,99.82440737489026,0
+minimax/minimax-m3,Parasail,parasail/fast,fp8,1048576,0.44999999999999996,1.7999999999999998,0.7874999999999999,99.64871194379391,0
+qwen/qwen3.7-max,Alibaba,alibaba,unknown,1000000,1.475,4.425,2.2125000000000004,100,0
+anthropic/claude-opus-4.8,Claude Platform on AWS,claude-on-aws,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.8,Azure,azure/global,unknown,1000000,5.0,25.0,10.0,,0
+anthropic/claude-opus-4.8,Amazon Bedrock,amazon-bedrock,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.8,Google,google-vertex/global,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.8,Anthropic,anthropic,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.8,Anthropic,anthropic/fast,unknown,1000000,10.0,50.0,20.0,100,0
+perceptron/perceptron-mk1,Perceptron,perceptron,unknown,32768,0.15,1.5,0.4875,100,0
+nvidia/nemotron-3-ultra-550b-a55b,KT,kt,unknown,262144,0.25,2.0,0.6875,100,0
+nvidia/nemotron-3-ultra-550b-a55b,DeepInfra,deepinfra/fp4/flex,fp4,262144,0.39999999999999997,1.76,0.74,,0
+nvidia/nemotron-3-ultra-550b-a55b,CoreWeave,coreweave/bf16,bf16,262144,0.5,2.1500000000000004,0.9125000000000001,100,0
+nvidia/nemotron-3-ultra-550b-a55b,Venice,venice/fp8,fp8,256000,0.5,2.2,0.925,100,0
+nvidia/nemotron-3-ultra-550b-a55b,DeepInfra,deepinfra/fp4,fp4,262144,0.5,2.2,0.925,100,0
+nvidia/nemotron-3-ultra-550b-a55b,Fireworks,fireworks,unknown,262144,0.6,2.4,1.0499999999999998,99.28825622775801,0
+nvidia/nemotron-3-ultra-550b-a55b,BaseTen,baseten/fp4/us,fp4,202800,0.6,2.4,1.0499999999999998,100,0
+nvidia/nemotron-3-ultra-550b-a55b,DeepInfra,deepinfra/fp4/priority,fp4,262144,0.75,3.3000000000000003,1.3875000000000002,97.86324786324786,0
+google/gemini-3.5-flash,Google,google-vertex/global/flex,unknown,1048576,0.75,4.5,1.6875,100,0
+google/gemini-3.5-flash,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.75,4.5,1.6875,100,0
+google/gemini-3.5-flash,Google,google-vertex/global,unknown,1048576,1.5,9.0,3.375,100,0
+google/gemini-3.5-flash,Google AI Studio,google-ai-studio,unknown,1048576,1.5,9.0,3.375,100,0
+google/gemini-3.5-flash,Google,google-vertex/global/priority,unknown,1048576,2.7,16.2,6.075,100,0
+google/gemini-3.5-flash,Google AI Studio,google-ai-studio/priority,unknown,1048576,2.7,16.2,6.075,100,0
+x-ai/grok-4.3,xAI,xai/zdr,unknown,1000000,1.25,2.5,1.5625,100,0
+x-ai/grok-4.3,xAI,xai,unknown,1000000,1.25,2.5,1.5625,99.93055555555556,0
+x-ai/grok-4.3,xAI,xai/zdr/priority,unknown,1000000,2.5,5.0,3.125,100,0
+x-ai/grok-4.3,xAI,xai/priority,unknown,1000000,2.5,5.0,3.125,100,0
+mistralai/mistral-medium-3-5,Mistral,mistral/zdr,unknown,262144,1.5,7.5,3.0,100,0
+mistralai/mistral-medium-3-5,Mistral,mistral/eu,unknown,262144,1.6500000000000001,8.25,3.3,100,0
+google/gemini-3.1-flash-lite,Google,google-vertex/global/flex,unknown,1048576,0.125,0.75,0.28125,91.59722222222221,0
+google/gemini-3.1-flash-lite,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.125,0.75,0.28125,100,0
+google/gemini-3.1-flash-lite,Google AI Studio,google-ai-studio,unknown,1048576,0.25,1.5,0.5625,100,0
+google/gemini-3.1-flash-lite,Google,google-vertex/global,unknown,1048576,0.25,1.5,0.5625,100,0
+google/gemini-3.1-flash-lite,Google,google-vertex/global/priority,unknown,1048576,0.44999999999999996,2.7,1.0125,100,0
+google/gemini-3.1-flash-lite,Google AI Studio,google-ai-studio/priority,unknown,1048576,0.44999999999999996,2.7,1.0125,100,0
+openai/gpt-chat-latest,OpenAI,openai,unknown,400000,5.0,30.0,11.25,100,0
+qwen/qwen3.5-plus-20260420,Alibaba,alibaba,unknown,1000000,0.3,1.7999999999999998,0.6749999999999999,100,0
+qwen/qwen3.6-flash,Alibaba,alibaba,unknown,1000000,0.1875,1.125,0.421875,100,0
+qwen/qwen3.6-35b-a3b,Darkbloom,darkbloom/fp4,fp4,262144,0.049999999999999996,0.7,0.2125,100,0
+qwen/qwen3.6-35b-a3b,PrimeIntellect,primeintellect/flex,fp8,262144,0.06,0.44999999999999996,0.15749999999999997,93.75,0
+qwen/qwen3.6-35b-a3b,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.08,0.76,0.25,100,0
+qwen/qwen3.6-35b-a3b,Ambient,ambient/fp8,fp8,262144,0.09999999999999999,0.88,0.295,99.9271137026239,0
+qwen/qwen3.6-35b-a3b,CoreWeave,coreweave/fp8,fp8,262144,0.09999999999999999,0.8899999999999999,0.2975,100,0
+qwen/qwen3.6-35b-a3b,AkashML,akashml/fp8,fp8,262144,0.09999999999999999,0.8999999999999999,0.3,100,0
+qwen/qwen3.6-35b-a3b,DeepInfra,deepinfra/fp8,fp8,262144,0.09999999999999999,0.95,0.3125,99.85380116959064,0
+qwen/qwen3.6-35b-a3b,Venice,venice/fp8,fp8,256000,0.09999999999999999,1.0,0.325,100,0
+qwen/qwen3.6-35b-a3b,PrimeIntellect,primeintellect/fp8,fp8,262144,0.12,0.8999999999999999,0.31499999999999995,97.7536231884058,0
+qwen/qwen3.6-35b-a3b,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.15,1.4249999999999998,0.46874999999999994,100,0
+qwen/qwen3.6-35b-a3b,SiliconFlow,siliconflow/fp8,fp8,262144,0.24,1.7999999999999998,0.6299999999999999,99.03846153846155,0
+openai/gpt-5.5-pro,OpenAI,openai,unknown,1050000,30.0,180.0,67.5,100,0
+openai/gpt-5.5,OpenAI,openai/flex,unknown,1050000,2.5,15.0,5.625,100,0
+openai/gpt-5.5,Azure,azure,unknown,1050000,5.0,30.0,11.25,100,0
+openai/gpt-5.5,OpenAI,openai,unknown,1050000,5.0,30.0,11.25,100,0
+openai/gpt-5.5,OpenAI,openai/fast,unknown,1050000,12.5,75.0,28.125,100,0
+qwen/qwen3.6-27b,Chutes,chutes/fp8,fp8,262144,0.25,2.0,0.6875,100,0
+qwen/qwen3.6-27b,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.256,2.56,0.8320000000000001,100,0
+qwen/qwen3.6-27b,SiliconFlow,siliconflow/fp8,fp8,262144,0.3,3.1999999999999997,1.025,80,0
+qwen/qwen3.6-27b,DeepInfra,deepinfra/fp8,fp8,262144,0.32,3.1999999999999997,1.04,100,0
+qwen/qwen3.6-27b,Venice,venice/fp8,fp8,256000,0.32,3.1999999999999997,1.04,99.78655282817502,0
+qwen/qwen3.6-27b,Alibaba,alibaba,unknown,262144,0.44999999999999996,2.7,1.0125,99.27536231884058,0
+qwen/qwen3.6-27b,Reka,reka,unknown,262144,0.44999999999999996,3.1999999999999997,1.1375,100,0
+qwen/qwen3.6-27b,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.48,4.8,1.56,100,0
+deepseek/deepseek-v4-pro,Relace,relace/fp4,fp4,1048576,0.56291,1.5439,0.8081575000000001,100,0
+deepseek/deepseek-v4-pro,Baidu,baidu/fp8,fp8,1048576,0.57291,1.14582,0.7161375000000001,99.78753541076487,0
+deepseek/deepseek-v4-pro,StreamLake,streamlake/fp8,fp8,1024000,0.584466,1.168932,0.7305825000000001,100,0
+deepseek/deepseek-v4-pro,SiliconFlow,siliconflow/fp8,fp8,1048576,0.8999999999999999,1.7,1.0999999999999999,100,0
+deepseek/deepseek-v4-pro,DeepInfra,deepinfra/fp8/flex,fp8,1048576,1.04,2.08,1.3,100,0
+deepseek/deepseek-v4-pro,Novita,novita/fp8,fp8,1048576,1.28,2.56,1.6,100,0
+deepseek/deepseek-v4-pro,DeepInfra,deepinfra/fp8,fp8,1048576,1.3,2.6,1.625,99.77544910179641,0
+deepseek/deepseek-v4-pro,Alibaba,alibaba/fp8,fp8,1000000,1.4160000000000001,2.8320000000000003,1.77,100,0
+deepseek/deepseek-v4-pro,Alibaba,alibaba/fp8/us-east-1,fp8,1000000,1.56,3.12,1.95,100,0
+deepseek/deepseek-v4-pro,Venice,venice,unknown,1000000,1.6500000000000001,3.3009999999999997,2.06275,95.86206896551724,0
+deepseek/deepseek-v4-pro,Azure,azure/us,unknown,1048576,1.91,3.8299999999999996,2.3899999999999997,100,0
+deepseek/deepseek-v4-pro,DeepInfra,deepinfra/fp8/priority,fp8,1048576,1.95,3.9,2.4375,97.734375,0
+openai/gpt-5.4-image-2,OpenAI,openai,unknown,272000,8.0,15.0,9.75,100,0
+moonshotai/kimi-k2.6,Chutes,chutes/int4,int4,262144,0.39,1.7999999999999998,0.7424999999999999,99.92418498862776,0
+moonshotai/kimi-k2.6,DigitalOcean,digitalocean,unknown,262144,0.5700000000000001,2.4,1.0275,100,0
+moonshotai/kimi-k2.6,StreamLake,streamlake/fp8,fp8,256000,0.5984999999999999,2.52,1.078875,100,0
+moonshotai/kimi-k2.6,DeepInfra,deepinfra/fp4/flex,fp4,262144,0.6,2.8,1.15,,0
+moonshotai/kimi-k2.6,Inceptron,inceptron/int4,int4,262144,0.6045,3.3840000000000003,1.2993750000000002,97.13855421686746,0
+moonshotai/kimi-k2.6,CoreWeave,coreweave/fp4,fp4,262144,0.65,3.41,1.34,99.93055555555556,0
+moonshotai/kimi-k2.6,Crusoe,crusoe/bf16,bf16,262144,0.7,3.5,1.4,97.29151817533857,0
+moonshotai/kimi-k2.6,DeepInfra,deepinfra/fp4,fp4,262144,0.75,3.5,1.4375,99.78213507625271,0
+moonshotai/kimi-k2.6,Venice,venice/int4,int4,256000,0.75,3.5,1.4375,100,0
+moonshotai/kimi-k2.6,Parasail,parasail/int4,int4,262144,0.75,3.5,1.4375,100,0
+moonshotai/kimi-k2.6,SiliconFlow,siliconflow/fp8,fp8,262144,0.77,3.4,1.4275,94.54545454545455,0
+moonshotai/kimi-k2.6,Moonshot AI,moonshotai,unknown,262144,0.95,4.0,1.7125,100,0
+moonshotai/kimi-k2.6,DeepInfra,deepinfra/fp4/priority,fp4,262144,1.125,5.25,2.15625,100,0
+deepseek/deepseek-v4-flash,Relace,relace/fp4,fp4,1048576,0.0356,0.44999999999999996,0.1392,100,0
+deepseek/deepseek-v4-flash,StreamLake,streamlake/fp8,fp8,1024000,0.03752,0.07504,0.0469,100,0
+deepseek/deepseek-v4-flash,Baidu,baidu/fp8,fp8,1048576,0.038220000000000004,0.07644000000000001,0.047775000000000005,100,0
+deepseek/deepseek-v4-flash,Fireworks,fireworks,unknown,1048576,0.07,0.14,0.08750000000000001,96.45833333333333,0
+deepseek/deepseek-v4-flash,DeepInfra,deepinfra/fp8/flex,fp8,1048576,0.072,0.144,0.09,99.56559513466551,0
+deepseek/deepseek-v4-flash,DeepInfra,deepinfra/fp8,fp8,1048576,0.09,0.18,0.1125,100,0
+deepseek/deepseek-v4-flash,Wafer,wafer/mxfp4,mxfp4,1048576,0.12,0.16999999999999998,0.1325,100,0
+deepseek/deepseek-v4-flash,SiliconFlow,siliconflow/fp8,fp8,1048576,0.13,0.28,0.1675,98.26415094339622,0
+deepseek/deepseek-v4-flash,DeepInfra,deepinfra/fp8/priority,fp8,1048576,0.135,0.27,0.16875,100,0
+deepseek/deepseek-v4-flash,Venice,venice,unknown,1000000,0.13799999999999998,0.275,0.17225,100,0
+deepseek/deepseek-v4-flash,Featherless,featherless/fp8,fp8,262144,0.14,0.28,0.17500000000000002,99.72602739726028,0
+deepseek/deepseek-v4-flash,Parasail,parasail/fp8,fp8,1048576,0.14,0.28,0.17500000000000002,100,0
+deepseek/deepseek-v4-flash,Mancer 2,mancer/fp8,fp8,1048576,0.18,0.5,0.26,100,0
+deepseek/deepseek-v4-flash,Azure,azure/us,unknown,1048576,0.21,0.56,0.2975,99.2313067784766,0
+anthropic/claude-opus-4.7,Claude Platform on AWS,claude-on-aws,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.7,Azure,azure/global,unknown,1000000,5.0,25.0,10.0,,0
+anthropic/claude-opus-4.7,Google,google-vertex/global,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.7,Amazon Bedrock,amazon-bedrock/global,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.7,Anthropic,anthropic,unknown,1000000,5.0,25.0,10.0,100,0
+z-ai/glm-5.1,Baidu,baidu/fp8,fp8,202752,0.8987999999999999,2.8248,1.3803,100,0
+z-ai/glm-5.1,Chutes,chutes/fp8,fp8,202752,0.8999999999999999,2.9000000000000004,1.4,100,0
+z-ai/glm-5.1,StreamLake,streamlake/fp8,fp8,200000,0.966,3.036,1.4834999999999998,100,0
+z-ai/glm-5.1,SiliconFlow,siliconflow/fp8,fp8,204800,1.19,3.74,1.8275000000000001,99.68379446640316,0
+z-ai/glm-5.1,Alibaba,alibaba/fp8,fp8,202745,1.33,4.18,2.0425,100,0
+z-ai/glm-5.1,Z.AI,z-ai/fp8,fp8,202752,1.4,4.4,2.15,100,0
+google/gemma-4-31b-it,KT,kt,unknown,262144,0.09999999999999999,0.33999999999999997,0.15999999999999998,100,0
+google/gemma-4-31b-it,CoreWeave,coreweave/fp4,fp4,262144,0.09999999999999999,0.33999999999999997,0.15999999999999998,100,0
+google/gemma-4-31b-it,Venice,venice/fp4,fp4,256000,0.12,0.36,0.18,100,0
+google/gemma-4-31b-it,Chutes,chutes/fp4,fp4,131072,0.12,0.37,0.1825,99.92753623188406,0
+google/gemma-4-31b-it,NextBit,nextbit/fp4,fp4,262144,0.125,0.33999999999999997,0.17875,99.93055555555556,0
+google/gemma-4-31b-it,DeepInfra,deepinfra/turbo,fp4,262144,0.135,0.51,0.22875,100,0
+google/gemma-4-31b-it,Crusoe,crusoe/bf16,bf16,259871,0.14,0.39999999999999997,0.20500000000000002,100,0
+google/gemma-4-31b-it,Friendli,friendli,unknown,262144,0.14,0.39999999999999997,0.20500000000000002,100,0
+google/gemma-4-31b-it,Parasail,parasail/fp8,fp8,262144,0.15,0.39999999999999997,0.21249999999999997,100,0
+google/gemma-4-31b-it,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.16,0.32,0.2,100,0
+google/gemma-4-31b-it,PrimeIntellect,primeintellect/fp8,fp8,262144,0.19999999999999998,0.335,0.23375,99.84951091045899,0
+google/gemma-4-31b-it,DeepInfra,deepinfra/fp8,fp8,262144,0.19999999999999998,0.39999999999999997,0.25,100,0
+google/gemma-4-31b-it,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.3,0.6,0.375,98.68228404099561,0
+google/gemma-4-31b-it,Modal,modal,unknown,131072,0.33999999999999997,0.09999999999999999,0.28,100,0
+google/gemma-4-31b-it,SambaNova,sambanova,unknown,131072,0.38,1.15,0.5725,87.69063180827887,0
+google/gemma-4-31b-it,ModelRun,modelrun/fp4,fp4,262144,0.75,1.0,0.8125,100,0
+google/gemma-4-31b-it,SiliconFlow,siliconflow/fp8,fp8,262144,0.75,1.0,0.8125,97.92284866468842,0
+google/gemma-4-26b-a4b-it,PrimeIntellect,primeintellect/flex,bf16,262144,0.049999999999999996,0.18,0.08249999999999999,100,0
+google/gemma-4-26b-a4b-it,Darkbloom,darkbloom/int4,int4,262144,0.049999999999999996,0.19,0.08499999999999999,100,0
+google/gemma-4-26b-a4b-it,Io Net,io-net/fp8,fp8,262142,0.067,0.29,0.12275,100,0
+google/gemma-4-26b-a4b-it,NextBit,nextbit/fp4,fp4,262144,0.0675,0.22499999999999998,0.106875,100,0
+google/gemma-4-26b-a4b-it,AkashML,akashml/fp4,fp4,131072,0.07,0.24,0.1125,100,0
+google/gemma-4-26b-a4b-it,DeepInfra,deepinfra/fp8,fp8,262144,0.07,0.33999999999999997,0.1375,100,0
+google/gemma-4-26b-a4b-it,Makora,makora,unknown,256000,0.09,0.28,0.1375,100,0
+google/gemma-4-26b-a4b-it,CoreWeave,coreweave/bf16,bf16,262144,0.09999999999999999,0.3,0.15,99.93055555555556,0
+google/gemma-4-26b-a4b-it,Cloudflare,cloudflare,unknown,256000,0.09999999999999999,0.3,0.15,100,0
+google/gemma-4-26b-a4b-it,PrimeIntellect,primeintellect/bf16,bf16,262144,0.09999999999999999,0.36,0.16499999999999998,100,0
+google/gemma-4-26b-a4b-it,Venice,venice/bf16,bf16,256000,0.13,0.39999999999999997,0.1975,100,0
+google/gemma-4-26b-a4b-it,Parasail,parasail/bf16,bf16,262144,0.13,0.39999999999999997,0.1975,100,0
+google/gemma-4-26b-a4b-it,SiliconFlow,siliconflow/fp8,fp8,262144,0.14,0.39999999999999997,0.20500000000000002,100,0
+google/gemma-4-26b-a4b-it,Google,google-vertex/global,unknown,262144,0.15,0.6,0.26249999999999996,100,0
+google/gemma-4-26b-a4b-it,PrimeIntellect,primeintellect/fast,bf16,262144,0.19999999999999998,0.72,0.32999999999999996,100,0
+qwen/qwen3.6-plus,Alibaba,alibaba,unknown,1000000,0.325,1.95,0.73125,100,0
+x-ai/grok-4.20-multi-agent,xAI,xai/zdr,unknown,2000000,1.25,2.5,1.5625,,0
+x-ai/grok-4.20-multi-agent,xAI,xai,unknown,2000000,1.25,2.5,1.5625,89.47368421052632,0
+x-ai/grok-4.20-multi-agent,xAI,xai/zdr/priority,unknown,2000000,2.5,5.0,3.125,,0
+x-ai/grok-4.20-multi-agent,xAI,xai/priority,unknown,2000000,2.5,5.0,3.125,,0
+x-ai/grok-4.20,xAI,xai/zdr,unknown,2000000,1.25,2.5,1.5625,100,0
+x-ai/grok-4.20,xAI,xai,unknown,2000000,1.25,2.5,1.5625,100,0
+x-ai/grok-4.20,xAI,xai/zdr/priority,unknown,2000000,2.5,5.0,3.125,100,0
+x-ai/grok-4.20,xAI,xai/priority,unknown,2000000,2.5,5.0,3.125,,0
+z-ai/glm-5v-turbo,Z.AI,z-ai/fp8,fp8,202752,1.2,4.0,1.9,100,0
+stepfun/step-3.7-flash,StepFun,stepfun/fp8,fp8,256000,0.19999999999999998,1.15,0.4375,100,0
+minimax/minimax-m2.7,Groq,groq,unknown,196608,0.6,1.7999999999999998,0.8999999999999999,95.93908629441624,-2
+rekaai/reka-edge,Reka,reka,unknown,16384,0.09999999999999999,0.09999999999999999,0.09999999999999999,100,0
+openai/gpt-5.4-nano,OpenAI,openai/flex,unknown,400000,0.09999999999999999,0.625,0.23125,100,0
+openai/gpt-5.4-nano,Azure,azure,unknown,400000,0.19999999999999998,1.25,0.4625,100,0
+openai/gpt-5.4-nano,OpenAI,openai,unknown,400000,0.19999999999999998,1.25,0.4625,100,0
+mistralai/mistral-small-2603,Mistral,mistral/zdr,unknown,262144,0.15,0.6,0.26249999999999996,100,0
+mistralai/mistral-small-2603,Mistral,mistral/eu,unknown,262144,0.165,0.66,0.28875,100,0
+mistralai/mistral-small-2603,Mistral,mistral/us,unknown,262144,0.165,0.66,0.28875,100,0
+openai/gpt-5.4-mini,OpenAI,openai/flex,unknown,400000,0.375,2.25,0.84375,100,0
+openai/gpt-5.4-mini,Azure,azure,unknown,400000,0.75,4.5,1.6875,100,0
+openai/gpt-5.4-mini,OpenAI,openai,unknown,400000,0.75,4.5,1.6875,100,0
+openai/gpt-5.4-mini,OpenAI,openai/fast,unknown,400000,1.5,9.0,3.375,100,0
+bytedance-seed/seed-2.0-lite,Seed,seed/fp8,fp8,262144,0.25,2.0,0.6875,100,0
+z-ai/glm-5-turbo,Z.AI,z-ai,unknown,202752,1.2,4.0,1.9,100,0
+nvidia/nemotron-3-super-120b-a12b,DeepInfra,deepinfra/bf16/flex,bf16,262144,0.06,0.32,0.125,0,0
+nvidia/nemotron-3-super-120b-a12b,DeepInfra,deepinfra/bf16,bf16,262144,0.075,0.39999999999999997,0.15625,99.85865724381625,0
+nvidia/nemotron-3-super-120b-a12b,DeepInfra,deepinfra/bf16/priority,bf16,262144,0.11249999999999999,0.6,0.234375,99.77728285077951,0
+openai/gpt-5.4-pro,Azure,azure,unknown,1050000,30.0,180.0,67.5,,0
+openai/gpt-5.4-pro,OpenAI,openai,unknown,1050000,30.0,180.0,67.5,100,0
+openai/gpt-5.4,OpenAI,openai/flex,unknown,1050000,1.25,7.5,2.8125,100,0
+openai/gpt-5.4,Azure,azure,unknown,1050000,2.5,15.0,5.625,96.21212121212122,0
+openai/gpt-5.4,OpenAI,openai,unknown,1050000,2.5,15.0,5.625,100,0
+openai/gpt-5.4,OpenAI,openai/fast,unknown,1050000,5.0,30.0,11.25,100,0
+qwen/qwen3.5-9b,PrimeIntellect,primeintellect/flex,bf16,262144,0.042499999999999996,0.0625,0.0475,,0
+qwen/qwen3.5-9b,DeepInfra,deepinfra/bf16/flex,bf16,262144,0.08,0.12,0.09,85.71428571428571,0
+qwen/qwen3.5-9b,Darkbloom,darkbloom/fp4,fp4,262144,0.08,0.13,0.0925,100,0
+qwen/qwen3.5-9b,PrimeIntellect,primeintellect/bf16,bf16,262144,0.08499999999999999,0.125,0.095,100,0
+qwen/qwen3.5-9b,SiliconFlow,siliconflow/fp8,fp8,262144,0.09999999999999999,0.15,0.11249999999999999,96.53045489591364,0
+qwen/qwen3.5-9b,DeepInfra,deepinfra/bf16,bf16,262144,0.09999999999999999,0.15,0.11249999999999999,99.92673992673993,0
+qwen/qwen3.5-9b,Parasail,parasail/bf16,bf16,262144,0.09999999999999999,0.25,0.1375,100,0
+qwen/qwen3.5-9b,DeepInfra,deepinfra/bf16/priority,bf16,262144,0.15,0.22499999999999998,0.16874999999999998,99.32659932659934,0
+qwen/qwen3.5-9b,PrimeIntellect,primeintellect/fast,bf16,262144,0.16999999999999998,0.25,0.19,100,0
+qwen/qwen3.5-9b,Together,together,unknown,262144,0.16999999999999998,0.25,0.19,97.10144927536231,0
+google/gemini-3.1-flash-lite-preview,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.125,0.75,0.28125,100,0
+google/gemini-3.1-flash-lite-preview,Google AI Studio,google-ai-studio,unknown,1048576,0.25,1.5,0.5625,100,0
+google/gemini-3.1-flash-lite-preview,Google AI Studio,google-ai-studio/priority,unknown,1048576,0.44999999999999996,2.7,1.0125,100,0
+bytedance-seed/seed-2.0-mini,Seed,seed/fp8,fp8,262144,0.09999999999999999,0.39999999999999997,0.175,100,0
+qwen/qwen3.5-35b-a3b,Darkbloom,darkbloom/fp4,fp4,262144,0.065,0.75,0.23625000000000002,100,0
+qwen/qwen3.5-35b-a3b,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.112,0.7999999999999999,0.284,85.71428571428571,0
+qwen/qwen3.5-35b-a3b,DeepInfra,deepinfra/fp8,fp8,262144,0.14,1.0,0.355,100,0
+qwen/qwen3.5-35b-a3b,Parasail,parasail/fp8,fp8,262144,0.15,1.0,0.3625,99.81916817359856,0
+qwen/qwen3.5-35b-a3b,Venice,venice,unknown,256000,0.15,1.0,0.3625,100,0
+qwen/qwen3.5-35b-a3b,Alibaba,alibaba,unknown,262144,0.1625,1.3,0.446875,100,0
+qwen/qwen3.5-35b-a3b,SiliconFlow,siliconflow/fp8,fp8,262144,0.24,1.7999999999999998,0.6299999999999999,100,0
+google/gemini-3.1-flash-image-preview,Google AI Studio,google-ai-studio,unknown,65536,0.5,3.0,1.125,99.59150326797386,0
+qwen/qwen3.5-27b,Alibaba,alibaba,unknown,262144,0.195,1.56,0.53625,99.91220368744513,0
+qwen/qwen3.5-27b,Chutes,chutes/fp8,fp8,262144,0.19999999999999998,1.75,0.5875,92.12481426448737,-2
+qwen/qwen3.5-27b,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.20800000000000002,2.08,0.676,100,0
+qwen/qwen3.5-27b,SiliconFlow,siliconflow/fp8,fp8,262144,0.25,2.0,0.6875,87.2340425531915,0
+qwen/qwen3.5-27b,DeepInfra,deepinfra/fp8,fp8,262144,0.26,2.6,0.845,99.5016611295681,0
+qwen/qwen3.5-27b,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.39,3.9,1.2675,100,0
+qwen/qwen3.5-122b-a10b,Alibaba,alibaba,unknown,262144,0.26,2.08,0.7150000000000001,100,0
+qwen/qwen3.5-flash-02-23,Alibaba,alibaba,unknown,1000000,0.065,0.26,0.11375,100,0
+google/gemini-3.1-pro-preview-customtools,Google AI Studio,google-ai-studio,unknown,1048576,2.0,12.0,4.5,100,0
+aion-labs/aion-2.0,AionLabs,aion-labs,unknown,131072,0.7999999999999999,1.5999999999999999,1.0,100,0
+anthropic/claude-sonnet-4.6,Claude Platform on AWS,claude-on-aws,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.6,Azure,azure/global,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.6,Anthropic,anthropic,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.6,Amazon Bedrock,amazon-bedrock/global,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.6,Google,google-vertex/global,unknown,1000000,3.0,15.0,6.0,100,0
+openai/gpt-5.3-codex,Azure,azure,unknown,400000,1.75,14.0,4.8125,100,0
+openai/gpt-5.3-codex,OpenAI,openai,unknown,400000,1.75,14.0,4.8125,100,0
+openai/gpt-5.3-codex,OpenAI,openai/fast,unknown,400000,3.5,28.0,9.625,,0
+google/gemini-3.1-pro-preview,Google,google-vertex/global/flex,unknown,1048576,1.0,6.0,2.25,74.01247401247402,-2
+google/gemini-3.1-pro-preview,Google AI Studio,google-ai-studio/flex,unknown,1048576,1.0,6.0,2.25,99.8468606431853,0
+google/gemini-3.1-pro-preview,Google,google-vertex/global,unknown,1048576,2.0,12.0,4.5,99.93055555555556,0
+google/gemini-3.1-pro-preview,Google AI Studio,google-ai-studio,unknown,1048576,2.0,12.0,4.5,100,0
+google/gemini-3.1-pro-preview,Google,google-vertex/global/priority,unknown,1048576,3.5999999999999996,21.6,8.1,100,0
+google/gemini-3.1-pro-preview,Google AI Studio,google-ai-studio/priority,unknown,1048576,3.5999999999999996,21.6,8.1,,0
+qwen/qwen3.5-397b-a17b,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.36,2.4,0.87,100,0
+qwen/qwen3.5-397b-a17b,Alibaba,alibaba,unknown,262144,0.39,2.34,0.8775,99.27007299270073,0
+qwen/qwen3.5-397b-a17b,DeepInfra,deepinfra/fp8,fp8,262144,0.44999999999999996,3.0,1.0875,99.70781592403213,0
+qwen/qwen3.5-397b-a17b,Parasail,parasail/fp8,fp8,262144,0.5,3.5999999999999996,1.275,100,0
+qwen/qwen3.5-397b-a17b,StreamLake,streamlake,unknown,256000,0.6,3.5999999999999996,1.3499999999999999,99.82046678635548,0
+qwen/qwen3.5-397b-a17b,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.675,4.5,1.63125,98.8646288209607,0
+qwen/qwen3.5-397b-a17b,Venice,venice,unknown,128000,0.75,4.5,1.6875,97.22222222222221,0
+qwen/qwen3.5-plus-02-15,Alibaba,alibaba,unknown,1000000,0.26,1.56,0.585,99.673735725938,0
+minimax/minimax-m2.5,DigitalOcean,digitalocean,unknown,65536,0.3,1.2,0.5249999999999999,100,0
+z-ai/glm-5,StreamLake,streamlake/fp8,fp8,198000,0.6,1.92,0.9299999999999999,99.79166666666667,0
+z-ai/glm-5,Baidu,baidu/fp8,fp8,202752,0.7,2.24,1.085,100,0
+z-ai/glm-5,SiliconFlow,siliconflow/fp8,fp8,204800,0.95,2.5500000000000003,1.35,99.57476966690291,0
+z-ai/glm-5,Amazon Bedrock,amazon-bedrock,unknown,202752,1.0,3.1999999999999997,1.5499999999999998,100,0
+z-ai/glm-5,Z.AI,z-ai/fp8,fp8,202752,1.0,3.1999999999999997,1.5499999999999998,99.65277777777779,0
+anthropic/claude-opus-4.6,Claude Platform on AWS,claude-on-aws,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.6,Azure,azure/global,unknown,1000000,5.0,25.0,10.0,,0
+anthropic/claude-opus-4.6,Google,google-vertex/global,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.6,Amazon Bedrock,amazon-bedrock,unknown,1000000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.6,Anthropic,anthropic,unknown,1000000,5.0,25.0,10.0,100,0
+writer/palmyra-x5,Amazon Bedrock,amazon-bedrock,unknown,1040000,0.6,6.0,1.95,100,0
+qwen/qwen3-coder-next,Parasail,parasail/bf16,bf16,262144,0.12,0.7999999999999999,0.29,100,0
+openai/gpt-audio-mini,OpenAI,openai,unknown,128000,0.6,2.4,1.0499999999999998,100,0
+moonshotai/kimi-k2.5,SiliconFlow,siliconflow/int4,int4,262144,0.5,2.5,1.0,99.93055555555556,0
+moonshotai/kimi-k2.5,Amazon Bedrock,amazon-bedrock/us-east-2,unknown,262144,0.6,3.0,1.2,99.93055555555556,0
+openai/gpt-audio,OpenAI,openai,unknown,128000,2.5,10.0,4.375,100,0
+openai/gpt-5.2-codex,Azure,azure,unknown,400000,1.75,14.0,4.8125,100,0
+z-ai/glm-4.7-flash,Cloudflare,cloudflare,unknown,131072,0.060500000000000005,0.39999999999999997,0.145375,97.75910364145658,0
+z-ai/glm-4.7,DeepInfra,deepinfra/fp4/flex,fp4,202752,0.32,1.4,0.59,,0
+z-ai/glm-4.7,Venice,venice/fp4,fp4,198000,0.39999999999999997,1.75,0.7375,98.82629107981221,0
+z-ai/glm-4.7,DeepInfra,deepinfra/fp4,fp4,202752,0.39999999999999997,1.75,0.7375,100,0
+z-ai/glm-4.7,Novita,novita/fp8,fp8,204800,0.6,2.2,1.0,98.76900796524257,0
+z-ai/glm-4.7,Z.AI,z-ai/fp4,fp4,202752,0.6,2.2,1.0,100,0
+z-ai/glm-4.7,Mancer 2,mancer/fp4,fp4,131072,0.7,2.5,1.15,99.92283950617285,0
+google/gemini-3-flash-preview,Google,google-vertex/global/flex,unknown,1048576,0.25,1.5,0.5625,99.93055555555556,0
+google/gemini-3-flash-preview,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.25,1.5,0.5625,99.86111111111111,0
+google/gemini-3-flash-preview,Google AI Studio,google-ai-studio,unknown,1048576,0.5,3.0,1.125,100,0
+google/gemini-3-flash-preview,Google,google-vertex/global,unknown,1048576,0.5,3.0,1.125,100,0
+google/gemini-3-flash-preview,Google,google-vertex/global/priority,unknown,1048576,0.8999999999999999,5.4,2.025,100,0
+google/gemini-3-flash-preview,Google AI Studio,google-ai-studio/priority,unknown,1048576,0.8999999999999999,5.4,2.025,100,0
+nvidia/nemotron-3-nano-30b-a3b,Nebius,nebius/fp8,fp8,262144,0.06,0.24,0.105,100,0
+openai/gpt-5.2-pro,OpenAI,openai,unknown,400000,21.0,168.0,57.75,100,0
+mistralai/devstral-2512,Mistral,mistral/eu,unknown,262144,0.39999999999999997,2.0,0.8,100,0
+openai/gpt-5.2,OpenAI,openai/flex,unknown,400000,0.875,7.0,2.40625,100,0
+openai/gpt-5.2,Azure,azure,unknown,400000,1.75,14.0,4.8125,100,0
+openai/gpt-5.2,OpenAI,openai,unknown,400000,1.75,14.0,4.8125,100,0
+openai/gpt-5.2,OpenAI,openai/fast,unknown,400000,3.5,28.0,9.625,,0
+relace/relace-search,Relace,relace/bf16,bf16,256000,1.0,3.0,1.5,100,0
+openai/gpt-5.1-codex-max,Azure,azure,unknown,400000,1.25,10.0,3.4375,100,0
+z-ai/glm-4.6v,Z.AI,z-ai/fp8,fp8,131072,0.3,0.8999999999999999,0.44999999999999996,100,0
+amazon/nova-2-lite-v1,Amazon Bedrock,amazon-bedrock/eu-west-1,unknown,1000000,0.3,2.5,0.85,99.90176817288801,0
+amazon/nova-2-lite-v1,Amazon Bedrock,amazon-bedrock,unknown,1000000,0.3,2.5,0.85,100,0
+mistralai/ministral-14b-2512,Mistral,mistral/zdr,unknown,262144,0.19999999999999998,0.19999999999999998,0.19999999999999998,100,0
+mistralai/ministral-14b-2512,Mistral,mistral/eu,unknown,262144,0.22,0.22,0.22,99.92006394884093,0
+mistralai/ministral-8b-2512,Mistral,mistral/zdr,unknown,262144,0.15,0.15,0.15,99.51388888888889,0
+mistralai/ministral-8b-2512,Mistral,mistral/eu,unknown,262144,0.165,0.165,0.165,99.7212543554007,0
+mistralai/ministral-3b-2512,Mistral,mistral/zdr,unknown,131072,0.09999999999999999,0.09999999999999999,0.09999999999999999,100,0
+mistralai/ministral-3b-2512,Mistral,mistral/eu,unknown,131072,0.11,0.11,0.11,100,0
+mistralai/mistral-large-2512,Mistral,mistral/zdr,unknown,262144,0.5,1.5,0.75,99.86111111111111,0
+mistralai/mistral-large-2512,Mistral,mistral/eu,unknown,262144,0.55,1.6500000000000001,0.8250000000000001,99.65277777777779,0
+anthropic/claude-opus-4.5,Claude Platform on AWS,claude-on-aws,unknown,200000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.5,Azure,azure/global,unknown,200000,5.0,25.0,10.0,,0
+anthropic/claude-opus-4.5,Google,google-vertex/global,unknown,200000,5.0,25.0,10.0,,0
+anthropic/claude-opus-4.5,Amazon Bedrock,amazon-bedrock,unknown,200000,5.0,25.0,10.0,100,0
+anthropic/claude-opus-4.5,Anthropic,anthropic,unknown,200000,5.0,25.0,10.0,100,0
+deepseek/deepseek-v3.2,SiliconFlow,siliconflow/fp8,fp8,163840,0.25899999999999995,0.7999999999999999,0.39425,100,0
+deepseek/deepseek-v3.2,Venice,venice,unknown,160000,0.26,0.38,0.29000000000000004,98.6159169550173,0
+deepseek/deepseek-v3.2,DeepInfra,deepinfra/fp4,fp4,163840,0.26,0.38,0.29000000000000004,99.30555555555556,0
+deepseek/deepseek-v3.2,Baidu,baidu/fp8,fp8,131072,0.28,0.42,0.315,99.8435054773083,0
+deepseek/deepseek-v3.2,Featherless,featherless/fp8,fp8,131072,0.8999999999999999,1.5999999999999999,1.075,98.68055555555556,0
+google/gemini-3-pro-image-preview,Google AI Studio,google-ai-studio/global/flex,unknown,65536,1.0,6.0,2.25,100,0
+google/gemini-3-pro-image-preview,Google AI Studio,google-ai-studio/global,unknown,65536,2.0,12.0,4.5,99.57482993197279,0
+openai/gpt-5.1-codex,Azure,azure,unknown,400000,1.25,10.0,3.4375,100,0
+amazon/nova-premier-v1,Amazon Bedrock,amazon-bedrock,unknown,1000000,2.5,12.5,5.0,0,-5
+openai/gpt-5.1-codex-mini,Azure,azure,unknown,400000,0.25,2.0,0.6875,100,0
+mistralai/voxtral-small-24b-2507,Mistral,mistral/zdr,unknown,32768,0.09999999999999999,0.3,0.15,99.867197875166,0
+mistralai/voxtral-small-24b-2507,Mistral,mistral/eu,unknown,32000,0.11,0.33,0.165,99.2,0
+perplexity/sonar-pro-search,Perplexity,perplexity,unknown,200000,3.0,15.0,6.0,100,0
+openai/gpt-5.1,OpenAI,openai/flex,unknown,400000,0.625,5.0,1.71875,100,0
+openai/gpt-5.1,Azure,azure,unknown,400000,1.25,10.0,3.4375,99.70149253731343,0
+openai/gpt-5.1,OpenAI,openai,unknown,400000,1.25,10.0,3.4375,100,0
+openai/gpt-5.1,OpenAI,openai/fast,unknown,400000,2.5,20.0,6.875,100,0
+openai/gpt-oss-safeguard-20b,Amazon Bedrock,amazon-bedrock/us-east-2,unknown,131072,0.07,0.19999999999999998,0.10250000000000001,100,0
+openai/gpt-oss-safeguard-20b,Groq,groq,unknown,131072,0.075,0.3,0.13124999999999998,87.36111111111111,-2
+openai/gpt-5-image-mini,OpenAI,openai,unknown,400000,2.5,2.0,2.375,100,0
+openai/gpt-5-image,OpenAI,openai,unknown,400000,10.0,10.0,10.0,100,0
+qwen/qwen3-vl-8b-instruct,Parasail,parasail/bf16,bf16,262144,0.25,0.75,0.375,100,0
+google/gemini-2.5-flash-image,Google,google-vertex/global,unknown,32768,0.3,2.5,0.85,99.72202918693537,0
+anthropic/claude-haiku-4.5,Azure,azure/global,unknown,200000,1.0,5.0,2.0,100,0
+anthropic/claude-haiku-4.5,Amazon Bedrock,amazon-bedrock/global,unknown,200000,1.0,5.0,2.0,100,0
+anthropic/claude-haiku-4.5,Google,google-vertex/global,unknown,200000,1.0,5.0,2.0,100,0
+anthropic/claude-haiku-4.5,Anthropic,anthropic,unknown,200000,1.0,5.0,2.0,100,0
+openai/gpt-5-pro,OpenAI,openai,unknown,400000,15.0,120.0,41.25,100,0
+deepseek/deepseek-v3.2-exp,SiliconFlow,siliconflow/fp8,fp8,163840,0.27,0.41,0.305,100,0
+z-ai/glm-4.6,DeepInfra,deepinfra/fp4/flex,fp4,202752,0.39999999999999997,1.5999999999999999,0.7,,0
+z-ai/glm-4.6,Venice,venice/fp4,fp4,198000,0.43,1.75,0.76,99.92882562277579,0
+z-ai/glm-4.6,DeepInfra,deepinfra/fp4,fp4,202752,0.5,2.0,0.875,100,0
+z-ai/glm-4.6,Z.AI,z-ai/fp4,fp4,202752,0.6,2.2,1.0,99.54586739327884,0
+anthropic/claude-sonnet-4.5,Claude Platform on AWS,claude-on-aws,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.5,Azure,azure/global,unknown,200000,3.0,15.0,6.0,,0
+anthropic/claude-sonnet-4.5,Amazon Bedrock,amazon-bedrock,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.5,Anthropic,anthropic,unknown,1000000,3.0,15.0,6.0,100,0
+anthropic/claude-sonnet-4.5,Google,google-vertex/global,unknown,1000000,3.0,15.0,6.0,100,0
+thedrummer/cydonia-24b-v4.1,Parasail,parasail/bf16,bf16,131072,0.3,0.5,0.35,98.88190076869321,0
+qwen/qwen3-vl-30b-a3b-instruct,DeepInfra,deepinfra/fp8,fp8,262144,0.15,0.6,0.26249999999999996,100,0
+qwen/qwen3-vl-30b-a3b-instruct,SiliconFlow,siliconflow/fp8,fp8,262144,0.29,1.0,0.46749999999999997,99.27536231884058,0
+relace/relace-apply-3,Relace,relace/fp8,fp8,256000,0.85,1.25,0.95,,0
+deepseek/deepseek-v3.1-terminus,SiliconFlow,siliconflow/fp8,fp8,163840,0.27,1.0,0.4525,100,0
+qwen/qwen3-vl-235b-a22b-instruct,DeepInfra,deepinfra/fp8,fp8,262144,0.19999999999999998,0.88,0.37,99.929676511955,0
+qwen/qwen3-vl-235b-a22b-instruct,Venice,venice/fp8,fp8,128000,0.21,1.9,0.6325,99.5028409090909,0
+qwen/qwen3-vl-235b-a22b-instruct,Parasail,parasail/fp8,fp8,131072,0.21,1.9,0.6325,100,0
+qwen/qwen3-coder-flash,Alibaba,alibaba,unknown,1000000,0.195,0.975,0.39,100,0
+qwen/qwen3-next-80b-a3b-instruct,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.072,0.88,0.274,100,0
+qwen/qwen3-next-80b-a3b-instruct,DeepInfra,deepinfra/fp8,fp8,262144,0.09,1.1,0.3425,99.20289855072464,0
+qwen/qwen3-next-80b-a3b-instruct,Parasail,parasail/fp8,fp8,262144,0.09999999999999999,1.1,0.35000000000000003,100,0
+qwen/qwen3-next-80b-a3b-instruct,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.135,1.6500000000000001,0.51375,99.31448157669237,0
+deepseek/deepseek-chat-v3.1,DeepInfra,deepinfra/fp4,fp4,163840,0.25,0.95,0.425,100,0
+deepseek/deepseek-chat-v3.1,SiliconFlow,siliconflow/fp8,fp8,163840,0.27,1.0,0.4525,99.53488372093024,0
+deepseek/deepseek-chat-v3.1,CoreWeave,coreweave/fp8,fp8,161000,0.5,1.5,0.75,100,0
+nousresearch/hermes-4-405b,Nebius,nebius/fp8,fp8,131072,1.0,3.0,1.5,100,0
+moonshotai/kimi-k2-0905,Novita,novita/fp8,fp8,262144,0.6,2.5,1.075,99.89572471324296,0
+z-ai/glm-4.5v,Z.AI,z-ai/fp8,fp8,65536,0.6,1.7999999999999998,0.8999999999999999,100,0
+openai/gpt-5,Azure,azure,unknown,400000,1.25,10.0,3.4375,100,0
+openai/gpt-5,OpenAI,openai/default,unknown,400000,1.25,10.0,3.4375,100,0
+openai/gpt-5-nano,OpenAI,openai/flex,unknown,400000,0.024999999999999998,0.19999999999999998,0.06874999999999999,100,0
+openai/gpt-5-nano,Azure,azure,unknown,400000,0.049999999999999996,0.39999999999999997,0.13749999999999998,100,0
+openai/gpt-5-nano,OpenAI,openai,unknown,400000,0.049999999999999996,0.39999999999999997,0.13749999999999998,100,0
+openai/gpt-5-mini,OpenAI,openai/flex,unknown,400000,0.125,1.0,0.34375,100,0
+openai/gpt-5-mini,Azure,azure,unknown,400000,0.25,2.0,0.6875,100,0
+openai/gpt-5-mini,OpenAI,openai,unknown,400000,0.25,2.0,0.6875,100,0
+openai/gpt-oss-20b,Darkbloom,darkbloom/fp4,fp4,131072,0.017,0.08499999999999999,0.034,100,0
+openai/gpt-oss-20b,AkashML,akashml/fp4,fp4,131072,0.018,0.09,0.036,99.92684711046086,0
+openai/gpt-oss-20b,DeepInfra,deepinfra/bf16/flex,bf16,131072,0.024,0.112,0.046,100,0
+openai/gpt-oss-20b,CoreWeave,coreweave/fp4,fp4,131072,0.03,0.13,0.055,100,0
+openai/gpt-oss-20b,DeepInfra,deepinfra/bf16,bf16,131072,0.03,0.14,0.0575,99.51876804619828,0
+openai/gpt-oss-20b,Parasail,parasail/fp4,fp4,131072,0.03,0.15,0.06,100,0
+openai/gpt-oss-20b,SiliconFlow,siliconflow/fp8,fp8,131072,0.04,0.18,0.075,94.62517680339462,0
+openai/gpt-oss-20b,Amazon Bedrock,amazon-bedrock/eu-west-1,unknown,131072,0.07,0.15,0.09,100,0
+openai/gpt-oss-20b,Amazon Bedrock,amazon-bedrock,unknown,131072,0.07,0.15,0.09,99.92992291520673,0
+openai/gpt-oss-20b,Groq,groq,unknown,131072,0.075,0.3,0.13124999999999998,100,0
+openai/gpt-oss-20b,PrimeIntellect,primeintellect/fp4,fp4,131072,0.19999999999999998,0.3,0.22499999999999998,99.57983193277312,0
+openai/gpt-oss-120b,Near AI,near-ai/fp4,fp4,131072,0.03,0.15,0.06,99.65205288796103,0
+openai/gpt-oss-120b,Venice,venice/int4,int4,128000,0.03,0.15,0.06,98.15225424981523,0
+openai/gpt-oss-120b,CoreWeave,coreweave/fp4,fp4,131072,0.03,0.16999999999999998,0.065,100,0
+openai/gpt-oss-120b,AkashML,akashml/fp4,fp4,131072,0.03,0.187,0.06925,100,0
+openai/gpt-oss-120b,DeepInfra,deepinfra/bf16,bf16,131072,0.037,0.16999999999999998,0.07024999999999999,99.72222222222223,0
+openai/gpt-oss-120b,Crusoe,crusoe/bf16,bf16,131072,0.049999999999999996,0.25,0.1,100,0
+openai/gpt-oss-120b,DigitalOcean,digitalocean,unknown,128000,0.06,0.42,0.15,100,0
+openai/gpt-oss-120b,Mancer 2,mancer/fp8,fp8,131072,0.08499999999999999,0.375,0.1575,100,0
+openai/gpt-oss-120b,Google,google-vertex/global,unknown,131072,0.09,0.36,0.1575,100,0
+openai/gpt-oss-120b,BaseTen,baseten/fp4/us,fp4,128072,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-oss-120b,BaseTen,baseten/fp4,fp4,128072,0.09999999999999999,0.5,0.2,100,0
+openai/gpt-oss-120b,Parasail,parasail/fp4,fp4,131072,0.09999999999999999,0.75,0.2625,100,0
+openai/gpt-oss-120b,SambaNova,sambanova,unknown,131072,0.14,0.95,0.3425,99.72850678733032,0
+openai/gpt-oss-120b,Fireworks,fireworks,unknown,131072,0.15,0.6,0.26249999999999996,0,0
+openai/gpt-oss-120b,Amazon Bedrock,amazon-bedrock/eu-west-1,unknown,131072,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-oss-120b,Nebius,nebius/fp4,fp4,131072,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-oss-120b,Amazon Bedrock,amazon-bedrock,unknown,131072,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-oss-120b,SiliconFlow,siliconflow/fp8,fp8,131072,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-oss-120b,Together,together,unknown,131072,0.15,0.6,0.26249999999999996,95.2054794520548,0
+openai/gpt-oss-120b,Groq,groq,unknown,131072,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-oss-120b,Parasail,parasail/fast,fp4,131072,0.15,0.75,0.3,100,0
+openai/gpt-oss-120b,PrimeIntellect,primeintellect/fp4,fp4,131072,0.35,0.75,0.44999999999999996,99.45155393053017,0
+openai/gpt-oss-120b,Cerebras,cerebras/fp16,fp16,131072,0.35,0.75,0.44999999999999996,100,0
+anthropic/claude-opus-4.1,Amazon Bedrock,amazon-bedrock,unknown,200000,15.0,75.0,30.0,100,0
+mistralai/codestral-2508,Mistral,mistral,unknown,256000,0.3,0.8999999999999999,0.44999999999999996,100,0
+qwen/qwen3-coder-30b-a3b-instruct,SiliconFlow,siliconflow/fp8,fp8,262144,0.07,0.28,0.12250000000000001,99.42279942279943,0
+qwen/qwen3-coder-30b-a3b-instruct,Amazon Bedrock,amazon-bedrock/us-west-2,unknown,262144,0.15,0.6,0.26249999999999996,100,0
+z-ai/glm-4.5,Z.AI,z-ai/fp8,fp8,131072,0.6,2.2,1.0,100,0
+qwen/qwen3-coder,DeepInfra,deepinfra/turbo,fp4,262144,0.3,1.0,0.475,96.37305699481865,0
+qwen/qwen3-coder,Venice,venice/fp8,fp8,256000,0.35,1.5,0.6375,80.5019305019305,0
+qwen/qwen3-30b-a3b-instruct-2507,SiliconFlow,siliconflow/fp8,fp8,262144,0.09,0.3,0.14250000000000002,99.30555555555556,0
+qwen/qwen3-30b-a3b-instruct-2507,Nebius,nebius/fp8,fp8,262144,0.09999999999999999,0.3,0.15,97.22222222222221,0
+z-ai/glm-4.5-air,SiliconFlow,siliconflow/fp8,fp8,131072,0.14,0.86,0.32,99.7780244173141,0
+z-ai/glm-4.5-air,Z.AI,z-ai/fp8,fp8,131072,0.19999999999999998,1.1,0.42500000000000004,99.73614775725594,0
+bytedance/ui-tars-1.5-7b,Parasail,parasail/bf16,bf16,128000,0.09999999999999999,0.19999999999999998,0.125,100,0
+qwen/qwen3-235b-a22b-2507,DeepInfra,deepinfra/fp8/flex,fp8,262144,0.072,0.44,0.16399999999999998,100,0
+qwen/qwen3-235b-a22b-2507,DeepInfra,deepinfra/fp8,fp8,262144,0.09,0.55,0.20500000000000002,91.07551487414187,0
+qwen/qwen3-235b-a22b-2507,DeepInfra,deepinfra/fp8/priority,fp8,262144,0.135,0.8250000000000001,0.3075,95.21435692921236,0
+qwen/qwen3-235b-a22b-2507,Parasail,parasail/fp8,fp8,131072,0.14,0.7999999999999999,0.305,100,0
+qwen/qwen3-235b-a22b-2507,Venice,venice/fp8,fp8,128000,0.15,0.75,0.3,98.8756148981026,0
+google/gemini-2.5-flash-lite,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.049999999999999996,0.19999999999999998,0.0875,100,0
+google/gemini-2.5-flash-lite,Google AI Studio,google-ai-studio,unknown,1048576,0.09999999999999999,0.39999999999999997,0.175,100,0
+google/gemini-2.5-flash-lite,Google AI Studio,google-ai-studio/priority,unknown,1048576,0.18,0.72,0.315,100,0
+moonshotai/kimi-k2,Novita,novita/fp8,fp8,131072,0.5700000000000001,2.3,1.0025,100,0
+cognitivecomputations/dolphin-mistral-24b-venice-edition,Venice,venice/fp16,fp16,128000,0.19999999999999998,0.8999999999999999,0.375,100,0
+tngtech/deepseek-r1t2-chimera,Featherless,featherless/fp4,fp4,131072,1.0,2.625,1.40625,100,0
+morph/morph-v3-large,Morph,morph/fp8,fp8,262144,0.8999999999999999,1.9,1.15,100,0
+morph/morph-v3-fast,Morph,morph/fp8,fp8,262144,0.7999999999999999,1.2,0.8999999999999999,100,0
+mistralai/mistral-small-3.2-24b-instruct,DeepInfra,deepinfra/fp8/flex,fp8,128000,0.06,0.16,0.08499999999999999,100,0
+mistralai/mistral-small-3.2-24b-instruct,Venice,venice/fp8,fp8,256000,0.075,0.19999999999999998,0.10624999999999998,87.56476683937824,0
+mistralai/mistral-small-3.2-24b-instruct,DeepInfra,deepinfra/fp8,fp8,128000,0.075,0.19999999999999998,0.10624999999999998,99.71550497866288,0
+mistralai/mistral-small-3.2-24b-instruct,Parasail,parasail/bf16,bf16,131072,0.09,0.3,0.14250000000000002,89.55223880597015,0
+mistralai/mistral-small-3.2-24b-instruct,DeepInfra,deepinfra/fp8/priority,fp8,128000,0.11249999999999999,0.3,0.159375,99.79166666666667,0
+google/gemini-2.5-flash,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.15,1.25,0.425,100,0
+google/gemini-2.5-flash,Google AI Studio,google-ai-studio,unknown,1048576,0.3,2.5,0.85,100,0
+google/gemini-2.5-flash,Google AI Studio,google-ai-studio/priority,unknown,1048576,0.54,4.5,1.53,99.84639016897081,0
+google/gemini-2.5-pro,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.625,5.0,1.71875,100,0
+google/gemini-2.5-pro,Google AI Studio,google-ai-studio,unknown,1048576,1.25,10.0,3.4375,100,0
+google/gemini-2.5-pro,Google AI Studio,google-ai-studio/priority,unknown,1048576,2.25,18.0,6.1875,100,0
+google/gemini-2.5-pro-preview,Google AI Studio,google-ai-studio/flex,unknown,1048576,0.625,5.0,1.71875,100,0
+google/gemini-2.5-pro-preview,Google AI Studio,google-ai-studio,unknown,1048576,1.25,10.0,3.4375,100,0
+google/gemini-2.5-pro-preview,Google AI Studio,google-ai-studio/priority,unknown,1048576,2.25,18.0,6.1875,100,0
+deepseek/deepseek-r1-0528,DeepInfra,deepinfra/fp4,fp4,163840,0.5,2.1500000000000004,0.9125000000000001,99.65132496513249,0
+deepseek/deepseek-r1-0528,SiliconFlow,siliconflow/fp8,fp8,163840,0.5,2.1799999999999997,0.9199999999999999,100,0
+deepseek/deepseek-r1-0528,StreamLake,streamlake,unknown,128000,0.5710000000000001,2.2859999999999996,0.9997499999999999,100,0
+openai/o3-pro,OpenAI,openai,unknown,200000,20.0,80.0,35.0,100,0
+meta-llama/llama-guard-4-12b,DeepInfra,deepinfra/bf16/flex,bf16,163840,0.144,0.144,0.144,,0
+meta-llama/llama-guard-4-12b,DeepInfra,deepinfra/bf16,bf16,163840,0.18,0.18,0.18,99.44444444444444,0
+meta-llama/llama-guard-4-12b,DeepInfra,deepinfra/bf16/priority,bf16,163840,0.27,0.27,0.27,99.79166666666667,0
+qwen/qwen3-30b-a3b,DeepInfra,deepinfra/fp8/flex,fp8,40960,0.096,0.39999999999999997,0.172,,0
+qwen/qwen3-30b-a3b,DeepInfra,deepinfra/fp8,fp8,40960,0.12,0.5,0.215,100,0
+qwen/qwen3-30b-a3b,DeepInfra,deepinfra/fp8/priority,fp8,40960,0.18,0.75,0.3225,99.15110356536503,0
+qwen/qwen3-14b,DeepInfra,deepinfra/fp8/flex,fp8,40960,0.096,0.192,0.12000000000000001,,0
+qwen/qwen3-14b,NextBit,nextbit/int4,int4,40960,0.09999999999999999,0.22,0.13,100,0
+qwen/qwen3-14b,DeepInfra,deepinfra/fp8,fp8,40960,0.12,0.24,0.15,96.6820987654321,0
+qwen/qwen3-14b,DeepInfra,deepinfra/fp8/priority,fp8,40960,0.18,0.36,0.225,99.86111111111111,0
+qwen/qwen3-32b,DeepInfra,deepinfra/fp8/flex,fp8,40960,0.064,0.224,0.10400000000000001,87.5,0
+qwen/qwen3-32b,DeepInfra,deepinfra/fp8,fp8,40960,0.08,0.28,0.13,99.65229485396384,0
+qwen/qwen3-32b,DeepInfra,deepinfra/fp8/priority,fp8,40960,0.12,0.42,0.195,100,0
+qwen/qwen3-32b,Tenstorrent,tenstorrent/fp8,fp8,20000,0.14,0.39999999999999997,0.20500000000000002,99.67051070840198,0
+qwen/qwen3-32b,SiliconFlow,siliconflow/fp8,fp8,131072,0.14,0.5700000000000001,0.24750000000000003,99.84790874524715,0
+openai/o3,OpenAI,openai,unknown,200000,2.0,8.0,3.5,100,0
+openai/gpt-4.1,Azure,azure,unknown,1047576,2.0,8.0,3.5,100,0
+openai/gpt-4.1,OpenAI,openai,unknown,1047576,2.0,8.0,3.5,100,0
+openai/gpt-4.1-mini,Azure,azure,unknown,1047576,0.39999999999999997,1.5999999999999999,0.7,100,0
+openai/gpt-4.1-mini,OpenAI,openai,unknown,1047576,0.39999999999999997,1.5999999999999999,0.7,100,0
+meta-llama/llama-4-maverick,Parasail,parasail/fp8,fp8,524288,0.35,1.0,0.5125,100,0
+openai/gpt-4.1-nano,Azure,azure,unknown,1047576,0.09999999999999999,0.39999999999999997,0.175,100,0
+deepseek/deepseek-chat-v3-0324,SiliconFlow,siliconflow/fp8,fp8,163840,0.25,1.0,0.4375,99.72222222222223,0
+deepseek/deepseek-chat-v3-0324,Featherless,featherless/fp4,fp4,131072,1.0,2.625,1.40625,94.34907010014307,0
+mistralai/mistral-small-3.1-24b-instruct,Cloudflare,cloudflare,unknown,128000,0.351,0.5549999999999999,0.40199999999999997,100,0
+meta-llama/llama-4-scout,DeepInfra,deepinfra/fp8/flex,fp8,327680,0.08,0.24,0.12,95.53571428571429,0
+meta-llama/llama-4-scout,DeepInfra,deepinfra/fp8,fp8,327680,0.09999999999999999,0.3,0.15,99.92684711046086,0
+meta-llama/llama-4-scout,DeepInfra,deepinfra/fp8/priority,fp8,327680,0.15,0.44999999999999996,0.22499999999999998,98.95615866388309,0
+google/gemma-3-4b-it,Parasail,parasail/bf16,bf16,131072,0.04,0.049999999999999996,0.042499999999999996,99.10913140311804,0
+google/gemma-3-4b-it,DeepInfra,deepinfra/bf16/flex,bf16,131072,0.04,0.08,0.05,100,0
+google/gemma-3-4b-it,DeepInfra,deepinfra/bf16,bf16,131072,0.049999999999999996,0.09999999999999999,0.0625,100,0
+google/gemma-3-4b-it,DeepInfra,deepinfra/bf16/priority,bf16,131072,0.075,0.15,0.09375,100,0
+google/gemma-3-12b-it,DeepInfra,deepinfra/bf16/flex,bf16,131072,0.04,0.12,0.06,,0
+google/gemma-3-12b-it,DeepInfra,deepinfra/bf16,bf16,131072,0.049999999999999996,0.15,0.075,100,0
+google/gemma-3-12b-it,DeepInfra,deepinfra/bf16/priority,bf16,131072,0.075,0.22499999999999998,0.11249999999999999,100,0
+google/gemma-3-12b-it,NextBit,nextbit/int4,int4,131072,0.35,0.44999999999999996,0.37499999999999994,100,0
+rekaai/reka-flash-3,Reka,reka,unknown,65536,0.09999999999999999,0.19999999999999998,0.125,100,0
+google/gemma-3-27b-it,DeepInfra,deepinfra/fp8/flex,fp8,131072,0.064,0.128,0.08,,0
+google/gemma-3-27b-it,DeepInfra,deepinfra/fp8,fp8,131072,0.08,0.16,0.1,99.92992291520673,0
+google/gemma-3-27b-it,NextBit,nextbit/fp8,fp8,131072,0.08,0.35,0.1475,98.88268156424581,0
+google/gemma-3-27b-it,Parasail,parasail/fp8,fp8,131072,0.08,0.44999999999999996,0.1725,100,0
+google/gemma-3-27b-it,Nebius,nebius/fp8,fp8,110000,0.09999999999999999,0.3,0.15,100,0
+google/gemma-3-27b-it,DeepInfra,deepinfra/fp8/priority,fp8,131072,0.12,0.24,0.15,99.92790194664744,0
+cohere/command-a,Cohere,cohere,unknown,256000,2.5,10.0,4.375,100,0
+thedrummer/skyfall-36b-v2,Parasail,parasail/fp8,fp8,32768,0.55,0.7999999999999999,0.6125,98.6870897155361,0
+perplexity/sonar-reasoning-pro,Perplexity,perplexity,unknown,128000,2.0,8.0,3.5,100,0
+perplexity/sonar-deep-research,Perplexity,perplexity,unknown,128000,2.0,8.0,3.5,100,0
+aion-labs/aion-rp-llama-3.1-8b,AionLabs,aion-labs,unknown,32768,0.7999999999999999,1.5999999999999999,1.0,100,0
+perplexity/sonar-pro,Perplexity,perplexity,unknown,200000,3.0,15.0,6.0,100,0
+mistralai/mistral-saba,Mistral,mistral/zdr,unknown,32768,0.19999999999999998,0.6,0.3,100,0
+qwen/qwen2.5-vl-72b-instruct,Parasail,parasail/fp8,fp8,128000,0.7999999999999999,1.0,0.85,99.93055555555556,0
+mistralai/mistral-small-24b-instruct-2501,DeepInfra,deepinfra/fp8/flex,fp8,32768,0.04,0.064,0.046,,0
+mistralai/mistral-small-24b-instruct-2501,DeepInfra,deepinfra/fp8,fp8,32768,0.049999999999999996,0.08,0.057499999999999996,99.85915492957747,0
+qwen/qwen-plus,Alibaba,alibaba,unknown,1000000,0.26,0.78,0.39,99.24924924924925,0
+perplexity/sonar,Perplexity,perplexity,unknown,127072,1.0,1.0,1.0,100,0
+microsoft/phi-4,DeepInfra,deepinfra/bf16/flex,bf16,16384,0.056,0.112,0.07,,0
+microsoft/phi-4,DeepInfra,deepinfra/bf16,bf16,16384,0.07,0.14,0.08750000000000001,100,0
+deepseek/deepseek-chat,DeepInfra,deepinfra/fp4/flex,fp4,163840,0.256,0.7120000000000001,0.37,100,0
+deepseek/deepseek-chat,StreamLake,streamlake,unknown,128000,0.2574,1.0287,0.450225,100,0
+deepseek/deepseek-chat,DeepInfra,deepinfra/fp4,fp4,163840,0.32,0.8899999999999999,0.46249999999999997,97.5,0
+cohere/command-r7b-12-2024,Cohere,cohere,unknown,128000,0.0375,0.15,0.06562499999999999,100,0
+meta-llama/llama-3.3-70b-instruct,DeepInfra,deepinfra/turbo,fp8,131072,0.09999999999999999,0.32,0.155,87.81549173194082,0
+meta-llama/llama-3.3-70b-instruct,AkashML,akashml/fp8,fp8,131072,0.19999999999999998,0.52,0.28,98.77521613832853,0
+meta-llama/llama-3.3-70b-instruct,Parasail,parasail/fp8,fp8,131072,0.22,0.5,0.29000000000000004,100,0
+meta-llama/llama-3.3-70b-instruct,Cloudflare,cloudflare/fp8,fp8,24000,0.293,2.2529999999999997,0.7829999999999999,100,0
+meta-llama/llama-3.3-70b-instruct,Groq,groq,unknown,131072,0.59,0.7899999999999999,0.64,100,0
+meta-llama/llama-3.3-70b-instruct,CoreWeave,coreweave/fp16,fp16,128000,0.71,0.71,0.71,100,0
+meta-llama/llama-3.3-70b-instruct,Amazon Bedrock,amazon-bedrock/us-east-1,unknown,131072,0.72,0.72,0.72,99.35251798561151,0
+openai/gpt-4o-2024-11-20,OpenAI,openai,unknown,128000,2.5,10.0,4.375,100,0
+amazon/nova-micro-v1,Amazon Bedrock,amazon-bedrock/eu-west-1,unknown,128000,0.035,0.14,0.061250000000000006,100,0
+amazon/nova-micro-v1,Amazon Bedrock,amazon-bedrock,unknown,128000,0.035,0.14,0.061250000000000006,100,0
+amazon/nova-pro-v1,Amazon Bedrock,amazon-bedrock/eu-west-1,unknown,300000,0.7999999999999999,3.1999999999999997,1.4,100,0
+amazon/nova-pro-v1,Amazon Bedrock,amazon-bedrock,unknown,300000,0.7999999999999999,3.1999999999999997,1.4,100,0
+amazon/nova-lite-v1,Amazon Bedrock,amazon-bedrock/eu-west-1,unknown,300000,0.06,0.24,0.105,100,0
+amazon/nova-lite-v1,Amazon Bedrock,amazon-bedrock,unknown,300000,0.06,0.24,0.105,100,0
+qwen/qwen-2.5-coder-32b-instruct,Cloudflare,cloudflare,unknown,32768,0.66,1.0,0.745,100,0
+mistralai/mistral-large-2407,Mistral,mistral/zdr,unknown,131072,2.0,6.0,3.0,100,0
+mistralai/mistral-large-2407,Mistral,mistral,unknown,131072,2.0,6.0,3.0,100,0
+mistralai/mistral-large-2407,Mistral,mistral/eu,unknown,131072,2.2,6.6000000000000005,3.3000000000000003,95,0
+thedrummer/unslopnemo-12b,Parasail,parasail/bf16,bf16,1024000,0.39999999999999997,0.39999999999999997,0.39999999999999997,100,0
+anthracite-org/magnum-v4-72b,Mancer 2,mancer/fp8,fp8,32768,2.5,5.0,3.125,100,0
+qwen/qwen-2.5-72b-instruct,DeepInfra,deepinfra/fp8/flex,fp8,32768,0.288,0.32,0.296,100,0
+qwen/qwen-2.5-72b-instruct,DeepInfra,deepinfra/fp8,fp8,32768,0.36,0.39999999999999997,0.37,99.21652421652422,0
+meta-llama/llama-3.2-3b-instruct,Parasail,parasail/bf16,bf16,131072,0.049999999999999996,0.33,0.12,100,0
+cohere/command-r-08-2024,Cohere,cohere,unknown,128000,0.15,0.6,0.26249999999999996,98.05825242718447,-2
+cohere/command-r-plus-08-2024,Cohere,cohere,unknown,128000,2.5,10.0,4.375,100,0
+sao10k/l3-lunaris-8b,Parasail,parasail/bf16,bf16,8192,0.04,0.049999999999999996,0.042499999999999996,99.78738483345145,0
+sao10k/l3-lunaris-8b,DeepInfra,deepinfra/turbo,fp8,8192,0.04,0.049999999999999996,0.042499999999999996,100,0
+mistralai/mistral-nemo,Io Net,io-net/fp8,fp8,128000,0.016560000000000002,0.0216,0.017820000000000003,99.79137691237831,0
+mistralai/mistral-nemo,DeepInfra,deepinfra/fp8/flex,fp8,131072,0.0232,0.024,0.023399999999999997,100,0
+mistralai/mistral-nemo,DeepInfra,deepinfra/fp8,fp8,131072,0.029,0.03,0.02925,100,0
+mistralai/mistral-nemo,NextBit,nextbit/int4,int4,131072,0.03,0.03,0.03,100,0
+mistralai/mistral-nemo,Parasail,parasail/fp8,fp8,131072,0.03,0.03,0.03,87.56756756756758,0
+mistralai/mistral-nemo,Mistral,mistral/eu,unknown,131072,0.15,0.15,0.15,100,0
+meta-llama/llama-3.1-70b-instruct,Amazon Bedrock,amazon-bedrock,unknown,131072,0.72,0.72,0.72,100,0
+meta-llama/llama-3.1-8b-instruct,DeepInfra,deepinfra/fp8,fp8,131072,0.02,0.04,0.025,100,0
+meta-llama/llama-3.1-8b-instruct,Groq,groq,unknown,131072,0.049999999999999996,0.08,0.057499999999999996,100,0
+meta-llama/llama-3.1-8b-instruct,Amazon Bedrock,amazon-bedrock/us-east-1,unknown,131072,0.22,0.22,0.22,98.65871833084948,0
+meta-llama/llama-3.1-8b-instruct,CoreWeave,coreweave/bf16,bf16,131072,0.22,0.22,0.22,100,0
+openai/gpt-4o-mini-2024-07-18,OpenAI,openai,unknown,128000,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-4o-2024-08-06,Azure,azure,unknown,128000,2.5,10.0,4.375,100,0
+openai/gpt-4o-2024-08-06,OpenAI,openai,unknown,128000,2.5,10.0,4.375,100,0
+openai/gpt-4o-mini,Azure,azure,unknown,128000,0.15,0.6,0.26249999999999996,100,0
+openai/gpt-4o-mini,OpenAI,openai,unknown,128000,0.15,0.6,0.26249999999999996,100,0
+google/gemma-2-27b-it,NextBit,nextbit/int4,int4,8192,0.65,0.65,0.65,100,0
+sao10k/l3.1-euryale-70b,DeepInfra,deepinfra/fp8/flex,fp8,131072,0.6799999999999999,0.6799999999999999,0.6799999999999999,100,0
+sao10k/l3.1-euryale-70b,DeepInfra,deepinfra/fp8,fp8,131072,0.85,0.85,0.85,100,0
+openai/gpt-4o,Azure,azure,unknown,128000,2.5,10.0,4.375,100,0
+openai/gpt-4o,OpenAI,openai,unknown,128000,2.5,10.0,4.375,99.86111111111111,0
+openai/gpt-4o-2024-05-13,Azure,azure,unknown,128000,5.0,15.0,7.5,100,0
+mistralai/mixtral-8x22b-instruct,Mistral,mistral/zdr,unknown,65536,2.0,6.0,3.0,100,0
+mistralai/mixtral-8x22b-instruct,Mistral,mistral/eu,unknown,65536,2.2,6.6000000000000005,3.3000000000000003,100,0
+openai/gpt-3.5-turbo-0613,Azure,azure,unknown,4095,1.0,2.0,1.25,100,0
+mancer/weaver,Mancer 2,mancer/fp8,fp8,8000,0.3,0.5,0.35,100,0
+mistralai/mistral-large,Mistral,mistral,unknown,128000,2.0,6.0,3.0,100,0
+openai/gpt-3.5-turbo-16k,Azure,azure,unknown,16385,3.0,4.0,3.25,100,0
+openai/gpt-4,Azure,azure,unknown,8191,30.0,60.0,37.5,100,0
+gryphe/mythomax-l2-13b,Parasail,parasail/fp16,fp16,4096,0.08,0.11,0.0875,100,0
+gryphe/mythomax-l2-13b,Mancer 2,mancer/fp8,fp8,8192,0.3,0.5,0.35,99.77168949771689,0
+undi95/remm-slerp-l2-13b,Mancer 2,mancer/fp8,fp8,6144,0.3,0.5,0.35,100,0

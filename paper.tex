@@ -1,0 +1,264 @@
+\PassOptionsToPackage{expansion=false,protrusion=false,tracking=false,kerning=false,spacing=false}{microtype}
+\documentclass[sigconf,screen,nonacm]{acmart}
+
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{placeins}
+\let\Bbbk\relax
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{xcolor}
+
+\setlist{nosep}
+\setlist[itemize]{leftmargin=1.2em}
+\setlist[enumerate]{leftmargin=1.6em,labelsep=0.4em,itemindent=0pt}
+
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\sloppy
+\setlength{\emergencystretch}{3.5em}
+\tolerance=2500
+\hbadness=10000
+\newcommand{\secref}[1]{Sec.~\ref{#1}}
+
+\AtBeginDocument{\microtypesetup{activate=false}}
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{4pt plus 1pt minus 1pt}%
+  \setlength{\belowdisplayskip}{4pt plus 1pt minus 1pt}%
+}
+
+\title{Tokens as a Utility:\\
+Price Dispersion, Metering, and Where the Kilowatt-Hour Analogy Breaks}
+
+\author{Parag Paul}
+\email{parag@rigai.co}
+\affiliation{%
+  \institution{RigAi / Token Economics}
+  \city{Seattle}
+  \country{USA}
+}
+
+\author{Saurabh Sarkar}
+\email{sarkar@chicory.ai}
+\affiliation{%
+  \institution{Chicory AI / Token Economics}
+  \city{Seattle}
+  \country{USA}
+}
+
+\renewcommand{\shortauthors}{Paul and Sarkar}
+
+\acmConference[Working Paper]{Token Economics}{November 2026}{Seattle, USA}
+\acmYear{2026}
+\setcopyright{none}
+\acmISBN{}
+\acmDOI{}
+
+\input{generated/stats.tex}
+
+\begin{abstract}
+Legal scholars and a small set of economists argue that frontier AI tends toward natural monopoly and could be regulated like a public utility. We take that claim at the unit of account. Utility rate-making needs a homogeneous, third-party-metered good whose cost declines slowly enough for a rate case to track. A token fails all three tests. Tokens are not comparable across models; each provider chooses its own tokenizer, so the meter is a choice variable; and list prices for the \emph{same} open-weight model already vary by multiples on a public marketplace. We document the last fact with a snapshot of OpenRouter pulled on \SnapHuman. Among \NOpenThree{} open-weight models with at least three paid endpoints, the median ratio of highest to lowest blended list price (three parts input, one part output) is \MedSpread$\times$. For \MaxSpreadName{} the raw spread is \MaxSpread$\times$ across \MaxSpreadN{} endpoints; holding quantization at fp8 and dropping speed-tier tags cuts that model's spread to \FlashFpEightSpread$\times$ (\FlashFpEightN{} endpoints). The median across models barely moves under those cuts (\MedSpreadFpEight$\times$ on \NFpEight{} models). Llama~3.3~70B input still runs from \$$\LlamaPromptLo{} per million tokens (\LlamaPromptLoProv) to \$$\LlamaPromptHi{} (\LlamaPromptHiProv). This is raw list-price dispersion, not a markup or a search-friction estimate: endpoints differ in quantization, context, and advertised speed, and OpenRouter skews toward developers. The measurement is still enough to show that ``one regulated price per token'' has no meaning until the unit is defined. We map the market-structure, pricing, and metering literatures, list the loopholes that break the utility analogy, and set out nine paper-sized questions---starting with a same-model IO decomposition that this snapshot does not attempt.
+\end{abstract}
+
+\keywords{AI inference, tokens, natural monopoly, public utility regulation, price dispersion, tokenization, OpenRouter, industrial organization}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+
+A public utility sells a homogeneous unit---a kilowatt-hour, a therm, a minute of switched telephone time---on a certified meter, at a posted tariff that a commission can audit against cost~\cite{kahn1970regulation,joskow2007regulation}. Several recent papers ask whether frontier AI belongs in that box. Vipra and Korinek argue that leading foundation models tend toward natural monopoly or oligopoly and may need utility-style rules on pricing, access, and disclosure~\cite{vipra2023concentration,korinek2025concentrating}. Narechania, and Narechania and Sitaraman, put the same cost structure in the railway and telephone tradition and prefer ex ante tools over case-by-case antitrust~\cite{narechania2022natural,narechania2024antimonopoly}. Goldstein and Salib reply that fast followers match the frontier cheaply and that network effects are weak~\cite{goldstein2025notmonopoly}. Public-option proposals and ``universal basic compute'' sit in the same family~\cite{publicai2024,vanderbilt2024public,altman2024ubc}.
+
+The analogy is a claim about a \emph{good}. Electricity regulation does not start from ``compute'' or ``intelligence.'' It starts from a unit a meter can count. The unit the industry actually bills is the \emph{token}. Economists so far have one strong pricing-theory paper that takes the token as given~\cite{bergemann2025tokens} and one strong descriptive market paper that takes posted and transacted token prices as given~\cite{demirer2025emerging,demirer2026jep}. Almost nobody has asked whether the token is a unit that rate-making, commodity trading, or a public option could use.
+
+This paper does three things. First, we read the legal and economic literature as a claim about market structure \emph{and} as a claim about a unit of account, and we separate those claims (\secref{sec:lit}). Second, we list the places the kilowatt-hour analogy breaks, each of which is a paper rather than a footnote (\secref{sec:breaks}). Third, we measure one of those breaks with public data: the same open-weight model, sold by many inference providers, at list prices that are not close to each other (\secref{sec:data}--\secref{sec:facts}).
+
+\paragraph{Claim in one line.}
+Open-weight inference already looks like a multi-seller market in a non-homogeneous unit. On \SnapHuman, \NOpenThree{} open-weight models have at least three paid OpenRouter endpoints; the median high-to-low blended list-price ratio is \MedSpread$\times$, and \NSpreadGeFive{} of those models exceed $5\times$. A single regulated price per token cannot be defined until someone says which model's token, which tokenizer, which quantization, and which service tier.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item A compact map of what economists and legal scholars have actually written about AI as a commodity or utility, as opposed to what the op-ed literature asserts (\secref{sec:lit}).
+\item A checklist of where the utility analogy fails as rate-making, metering, and incidence---not as a metaphor (\secref{sec:breaks}).
+\item A reproducible OpenRouter snapshot: per-provider list prices, a 3:1 blended unit, and robustness cuts that hold quantization and speed-tier tags fixed (\secref{sec:facts}). Every number in the text is a macro written by \texttt{experiments/analyze.py}.
+\item Nine paper ideas with a method, a data source, and a reason each is still open (\secref{sec:agenda}). The snapshot is the first table of idea~1, not the paper.
+\end{enumerate}
+
+We do not estimate demand, recover markups, or take a position on whether frontier \emph{training} is a natural monopoly. Serving an open-weight checkpoint and training a closed frontier model are different layers of the stack. Confusing them is how the analogy gets over-applied.
+
+\section{What the literature actually says}
+\label{sec:lit}
+
+The field is young. The papers cluster in five drawers. We summarize each drawer only as far as it bears on the unit-of-account question.
+
+\subsection{Market structure}
+
+Vipra and Korinek~\cite{vipra2023concentration} and the later \emph{Economic Policy} paper~\cite{korinek2025concentrating} are the main economics treatments of concentration. The cost structure is textbook natural monopoly at the \emph{training} layer: large fixed cost, small marginal cost of an extra inference, economies of scope across downstream uses, and possible tipping from data feedback and user inertia~\cite{baumol1977weak,panzar1977free}. Remedies in that paper are lower switching costs, open models, and scrutiny of vertical deals---standard contestability tools, not a rate case. Narechania~\cite{narechania2022natural} is the legal statement of the same cost structure, with rate and service regulation as the historical response. Narechania and Sitaraman~\cite{narechania2024antimonopoly} broaden the target to the whole stack (chips, cloud, models, distribution) and prefer ex ante utility, platform, and public-option tools. Goldstein and Salib~\cite{goldstein2025notmonopoly} are the published counterpoint: distillation and fast followers compress quality gaps, RL rather than user data drives gains, and network effects are therefore weak. The UK CMA's foundation-model studies~\cite{cma2023foundation,cma2024update} treat access to compute and data, and vertical partnerships, as the competition risks. Nagle and Yue~\cite{nagle2025open} add a back-of-envelope: closed models take most tokens while costing a large multiple of open models, so switching would save tens of billions a year if quality were interchangeable. That last clause is the whole empirical problem.
+
+None of these papers prices a token, certifies a meter, or tests whether serving an already-trained open-weight model is competitive. They are papers about training-layer cost structure and about legal tools. Treating them as evidence that \emph{inference} is a utility is a category error.
+
+\subsection{Pricing}
+
+Bergemann, Bonatti, and Smolin~\cite{bergemann2025tokens} give the theory: a monopolist screens heterogeneous users with menus of two-part tariffs over tokens and fine-tuning, with higher per-token markups for more intensive users. The token is an input to a precision production function; it is assumed contractible and homogeneous. Mahmood~\cite{mahmood2024pricing} is sequential duopoly on price-performance per task, with an extension to per-token prices. Demirer, Fradkin, Tadelis, and Peng~\cite{demirer2025emerging} are the empirical counterpart: OpenRouter and Azure usage, persistent price heterogeneity, open models about 90\% cheaper at similar benchmark intelligence, short-run elasticity just above one. The \emph{JEP} version~\cite{demirer2026jep} adds the 1{,}000$\times$ fall in the price of a given intelligence level and frequent leader turnover. Appenzeller~\cite{appenzeller2024llmflation}, Epoch AI~\cite{epoch2025prices}, and Gundlach et al.~\cite{gundlach2025progress} document the same deflation from the cost side: constant-quality inference prices fall several-fold per year, a large part of it algorithmic once hardware is netted out. Sen, Wu, and Ziani~\cite{sen2026distillation} show how distillation lets entrants copy quality and distorts the incumbent's pricing and investment.
+
+Two gaps sit in plain view. First, the theory treats the billed quantity as observed by both sides. Hidden reasoning tokens, tokenizer choice, and tokenization multiplicity violate that~\cite{sun2025invisible,velasco2025overcharging,chatzi2025multiplicity}. Second, the empirics describe a market that is already multi-seller for open weights. That is the opposite of a natural monopoly in serving. Whether markups over engineering cost are large, and whether they shrink with entry, is unmeasured. Idea~1 and idea~3 in \secref{sec:agenda} are those papers.
+
+\subsection{Token measurement}
+
+A separate computer-science literature has already broken the unit. Petrov et al.~\cite{petrov2023tokenizers} and Ahia et al.~\cite{ahia2023languages} show that the same sentence can cost up to about $15\times$ more tokens in some languages than in English, so list prices in dollars per million tokens are de facto third-degree discrimination by language and, often, by income. Velasco et al.~\cite{velasco2025overcharging} show that pay-per-token gives the seller an incentive to misreport tokenization, and that pay-per-character is incentive-compatible. Chatzi et al.~\cite{chatzi2025multiplicity} show that one string has many valid tokenizations, so the billed price of a given output is arbitrary under byte-pair encodings. Velasco, Tsirtsis, and Gomez-Rodriguez~\cite{velasco2025audit} propose a statistical audit of reported counts. Sun et al.~\cite{sun2025coin,sun2025invisible} document hidden reasoning tokens that the buyer never sees and cannot verify, sometimes more than 90\% of the bill. Erol et al.~\cite{erol2025costofpass} change the unit of value to expected cost per correct answer.
+
+Economists have not absorbed this. A Ramsey or two-part-tariff model built on a seller-reported token is a model of a contractible quantity that the contract does not in fact contain~\cite{holmstrom1979moral,grossman1983unobservable}. Idea~4 is that paper.
+
+\subsection{Compute, power, and public provision}
+
+Zhu~\cite{zhu2026spot} writes peak-load logic for a shared accelerator fleet: size for interactive peak, sell spare as batch. Pyltsov and Zeng~\cite{pyltsov2026lmp} co-optimize compute and grid prices so data-center flexibility is priced like electricity. Martin and Peskoe~\cite{martin2025ratepayers} document how special contracts can shift data-center power costs onto ordinary ratepayers, so the social cost of a token is not the list price. Silicon Data's GPU-hour index and CME's announced compute futures~\cite{silicondata2026,cme2026gpu} price a different unit---hours on a named chip---while buyers consume tokens. Public AI proposals~\cite{publicai2024,vanderbilt2024public}, NSF's NAIRR operations center~\cite{nsf2026nairr}, EuroHPC gigafactories~\cite{eurohpc2026giga}, and Altman's resellable compute endowment~\cite{altman2024ubc} are supply-side public options. They still need a unit. A GPU-hour is closer to a kWh than a token is. The basis between GPU-hours and tokens widens whenever models get more efficient (idea~7).
+
+\section{Where the utility analogy breaks}
+\label{sec:breaks}
+
+We keep the historical definition. A natural monopoly is a cost structure on a defined good~\cite{posner1969natural,baumol1977weak}. Rate-of-return and price-cap regulation assume that good can be metered by someone other than the seller, that quality is either homogeneous or separately regulated, and that cost does not fall an order of magnitude during a rate case~\cite{laffont1993book,joskow2007regulation}. Table~\ref{tab:loopholes} is the punch list.
+
+\begin{table*}[t]
+\caption{Where treating a token like a kilowatt-hour fails. Each row is a paper, not a caveat.}
+\label{tab:loopholes}
+\small
+\begin{tabular}{p{0.22\textwidth}p{0.38\textwidth}p{0.32\textwidth}}
+\toprule
+Loophole & Why the analogy fails & Paper opening \\
+\midrule
+A token is not a kWh &
+Utility rate-making assumes a homogeneous unit. Tokens differ in quality across models, so one regulated price per token has no meaning. &
+Quality-adjusted (hedonic) price index; cost per correct answer~\cite{griliches1961hedonic,erol2025costofpass}. \\
+The meter is set by the seller &
+Each provider picks a tokenizer. Electricity meters are certified by third parties. &
+Weights-and-measures design; per-character or per-byte pricing~\cite{velasco2025overcharging}. \\
+Language price discrimination &
+The same meaning costs many times more tokens in some languages~\cite{petrov2023tokenizers,ahia2023languages}. &
+Incidence: tokens per FLORES sentence $\times$ list prices, against GDP per capita (idea~2). \\
+Hidden reasoning tokens &
+Buyers pay for tokens they never see. Hidden tokens can dominate the bill~\cite{sun2025invisible}. &
+Contract theory with unverifiable quantity (idea~4). \\
+Costs fall several-fold a year &
+Rate-of-return recovers capital over decades. GPUs depreciate in a few years; list prices fall faster than any rate case~\cite{epoch2025prices,gundlach2025progress}. &
+Dynamic regulation under fast cost decline (idea~6). \\
+Monopoly sits at training, not serving &
+Dozens of providers sell the same open weights. Today's snapshot: median \MedSpread$\times$ list-price spread. &
+Find the bottleneck layer: chips, cloud, frontier weights (idea~1). \\
+Persistent same-good dispersion &
+Spreads of \MedSpread$\times$ to \MaxSpread$\times$ for one checkpoint. Quantization, latency, and reliability are not yet decomposed. &
+Dispersion decomposition~\cite{sorensen2000dispersion,baye2006dispersion}. \\
+Externalities priced elsewhere &
+Grid costs can land on household ratepayers~\cite{martin2025ratepayers}. Token prices understate social cost. &
+Pass-through and incidence; link to electricity rate cases. \\
+Compute is not tokens &
+Futures would price GPU-hours; buyers consume tokens. Efficiency gains open a basis~\cite{cme2026gpu}. &
+Hedge-ratio and event study once the contract trades (idea~7). \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The rest of this draft measures one row: same open-weight model, many sellers, posted prices. That is the cheapest empirical test of the serving-layer monopoly claim, and the data are public.
+
+\section{Data}
+\label{sec:data}
+
+OpenRouter is a router over inference providers. Its public catalog (\texttt{/api/v1/models}) lists models; \texttt{/api/v1/models/\{id\}/endpoints} lists per-provider list prices, quantization tags, context windows, and coarse uptime~\cite{openrouter2026}. We pulled both on \SnapUTC. The catalog had \NCatalog{} models. We skipped aliases (ids starting with \texttt{\textasciitilde}), \texttt{:batch} products, and \texttt{:free} ids, leaving \NFetched{} models, and retrieved endpoints for all of them (zero HTTP errors).
+
+\paragraph{Unit.}
+Let $p^{\text{in}}_{jm}$ and $p^{\text{out}}_{jm}$ be provider $j$'s list prices for model $m$, in dollars per million tokens. The blended price is
+\begin{equation}
+  p_{jm} \;=\; \tfrac{3}{4}\,p^{\text{in}}_{jm} + \tfrac{1}{4}\,p^{\text{out}}_{jm},
+\end{equation}
+the 3:1 mix used in industry scoreboards. The spread of model $m$ is $p^{\max}_m / p^{\min}_m$ over paid endpoints (strictly positive blended price). Free endpoints are dropped because they send the ratio to infinity and are not a commercial tariff.
+
+\paragraph{Open-weight.}
+A model is coded open-weight if it has a Hugging Face id in the catalog, or if its id is in a known open family (\texttt{deepseek/}, \texttt{qwen/}, \texttt{meta-llama/}, \texttt{mistralai/}, \texttt{z-ai/}, \texttt{moonshotai/}, \texttt{openai/gpt-oss*}). Closed-only families such as \texttt{x-ai/} are not. This is a catalog heuristic, not a legal classification of licenses.
+
+\paragraph{What this is not.}
+List prices are not transacted prices. OpenRouter is not the enterprise contract market. Endpoints with the same checkpoint are not the same good if they differ in quantization, context, geography, or promised speed; we report raw spreads and then cut on those tags. Demirer et al.~\cite{demirer2025emerging} have usage and therefore demand. We have a cross-section of menus. Scripts and the compact endpoint table are in the accompanying repository; \texttt{make snapshot \&\& make analyze} rebuilds every macro.
+
+\section{Same model, many prices}
+\label{sec:facts}
+
+\NOpenThree{} open-weight models have at least three paid endpoints. The median spread is \MedSpread$\times$; the 90th percentile is \PNinetySpread$\times$. \NSpreadGeTwo{} models are at least $2\times$, \NSpreadGeFive{} at least $5\times$, \NSpreadGeTen{} at least $10\times$. Restricting to models with 20 or more endpoints, the right tail is Table~\ref{tab:top}.
+
+\begin{table}[t]
+\caption{Highest blended list-price spreads among open-weight models with 20 or more paid OpenRouter endpoints. Snapshot \SnapHuman. Blended price is three parts input to one part output, dollars per million tokens. Raw dispersion: endpoints are not quality-adjusted.}
+\label{tab:top}
+\centering
+\small
+\input{generated/table_top_spread.tex}
+\end{table}
+
+Three comments, in decreasing order of how much they should move a regulator.
+
+\paragraph{The tail is partly a different good.}
+\MaxSpreadName{} is \MaxSpread$\times$ from \$$\FlashMinBlend{} to \$$\FlashMaxBlend{} blended per million tokens across \MaxSpreadN{} endpoints. The cheap end includes fp4 tags; the dear end includes ``ultrafast'' and ``fast'' tags. Holding quantization at fp8 and dropping speed-tier tags, the same model's spread is \FlashFpEightSpread$\times$ on \FlashFpEightN{} endpoints. That is still not one price. It is no longer a fifty-fold mystery.
+
+\paragraph{The median is not a speed-tier artifact.}
+Dropping speed-tier tags leaves \NRobust{} models with at least three remaining endpoints and a median spread of \MedSpreadRobust$\times$. Restricting further to fp8 (or float8) and no speed tag leaves \NFpEight{} models and median \MedSpreadFpEight$\times$. Whatever is generating typical $2\times$ gaps survives the tags the catalog gives us. Remaining candidates are untagged quantization, context, geography, reliability, search frictions, and true price discrimination. This snapshot does not tell them apart. That decomposition is idea~1.
+
+\paragraph{A named, older model is enough to see the pattern.}
+Llama~3.3~70B Instruct (\LlamaN{} paid endpoints) has blended spread \LlamaSpread$\times$. Input alone runs from \$$\LlamaPromptLo{} per million tokens at \LlamaPromptLoProv{} to \$$\LlamaPromptHi{} at \LlamaPromptHiProv. Those two names are in the catalog; anyone can re-pull them. This is the same qualitative fact Demirer et al.\ document with usage data---persistent heterogeneity, open serving looking cheap---without our claiming their elasticities.
+
+If open-weight serving were a commodity in the sense of the first welfare theorem, entry would push list prices toward the engineering marginal cost of a token, and remaining gaps would be quality. We do not observe cost, so we cannot run that test. We can say the serving layer does not look like a single-firm essential facility on this marketplace. If there is a natural monopoly in AI, the snapshot says look at chips, at cloud commit contracts, or at frontier closed weights---not at ``the token.''
+
+\section{A research agenda}
+\label{sec:agenda}
+
+Admissions committees and journals want one question, an identification strategy, and a paper that could exist in 25--35 pages. The snapshot is not that paper. These nine are. We order them by how fast a database or systems person can start, not by how much we like the theory.
+
+\paragraph{1. Same model, many sellers: is open-weight inference a commodity?}
+Why does an identical checkpoint vary \MedSpread$\times$ to \MaxSpread$\times$ across providers, and does entry push prices toward marginal cost? Method: price-dispersion decomposition on quantization, latency, uptime, and context~\cite{sorensen2000dispersion,baye2006dispersion}; Bresnahan--Reiss entry thresholds as providers appear on a model~\cite{bresnahan1991entry}. Data: the snapshot in this repository, plus a panel if OpenRouter is re-pulled on a schedule. This is the natural writing sample. Our table is the first figure.
+
+\paragraph{2. The language tax.}
+How much more do speakers of each language pay per unit of meaning, and is it de facto third-degree discrimination? Method: tokens per FLORES-200 sentence by tokenizer, times list prices, plotted against GDP per capita~\cite{petrov2023tokenizers,ahia2023languages}. Fastest to finish. Policy hook is obvious.
+
+\paragraph{3. A cost-of-service benchmark for inference.}
+What is the engineering marginal cost of a token, and what markups do providers charge over it? Method: an optimizer-style cost model---prefill versus decode, KV-cache footprint, batch size, hardware rental---then a Ramsey inverse-elasticity check of markups~\cite{ramsey1927taxation,bergemann2025tokens}. This is the input every utility argument needs and that few economists can build. It is also where a SQL cost-model background is a comparative advantage.
+
+\paragraph{4. Metering the unobservable.}
+What contract is optimal when the seller reports a quantity the buyer cannot verify? Method: principal--agent with unverifiable quantity~\cite{holmstrom1979moral,grossman1983unobservable}; compare per-token, per-visible-token, per-outcome, caps, and random audits~\cite{sun2025invisible,velasco2025audit}. Strongest theory option; sits next to Bergemann, Bonatti, and Smolin at ACM EC.
+
+\paragraph{5. Batch discounts as off-peak pricing.}
+Do batch and priority tiers follow Boiteux--Steiner peak-load pricing, and do latency and price move with time-of-day load~\cite{boiteux1960peak,steiner1957peak,zhu2026spot}? Method: theory plus hourly latency and throughput by provider. Untested because nobody has published the load series.
+
+\paragraph{6. Rate-of-return under 10$\times$ annual cost decline.}
+If tokens were regulated like electricity, how much would regulatory lag and GPU depreciation over- or under-price them~\cite{joskow2007regulation,gundlach2025progress}? Method: a dynamic regulation model and a counterfactual on historical price paths. The point is not to recommend a rate case. It is to show that the instrument does not match the depreciation schedule.
+
+\paragraph{7. From GPU-hours to tokens: basis risk in compute futures.}
+Can a GPU-hour index hedge a token buyer's costs given model-efficiency gains between the two units~\cite{silicondata2026,cme2026gpu}? Method: index construction and hedge ratios; event study if and when GPU1 futures trade. Until they do, this is a measurement paper on the historical basis.
+
+\paragraph{8. Switching costs in LLM APIs.}
+How sticky is demand after price cuts or new releases, and what locks users in---prompts, caches, fine-tunes~\cite{klemperer1995switching,korinek2025concentrating}? Method: difference-in-differences on token shares around price changes. Needs usage, not just list prices; OpenRouter researcher access or a firm panel.
+
+\paragraph{9. Universal basic compute versus cash.}
+When does an in-kind, resellable compute endowment beat cash, given fast depreciation and model choice~\cite{currie2008transfers,altman2024ubc}? Method: public-finance theory of in-kind transfers with a depreciating good and a secondary market. No new data required; easy to over-claim. Keep it as theory.
+
+\paragraph{What is still missing for all nine.}
+There is no public price-and-quantity panel beyond OpenRouter, which skews toward developers; negotiated enterprise and cloud-commit prices are unobserved. There is no official quality-adjusted price index for inference, of the kind BLS and BEA maintain for computers~\cite{triplett2004computers}. There is no public series of billed versus actually-run hidden reasoning tokens, and no measurement of batch versus priority load. Theory has not written monopoly pricing when the seller reports an unverifiable quantity, optimal regulation when cost falls an order of magnitude a year, or which layer of the stack is the essential facility once rents can move. Those are features of the field, not bugs in this draft.
+
+\section{Limitations}
+\label{sec:limits}
+
+The snapshot is one marketplace, one hour, list prices, no quantities. Endpoints with the same \texttt{model\_id} are not guaranteed to serve identical bits. Open-weight coding is a heuristic. Blended 3:1 is a convention, not a revealed input--output mix. We do not observe hardware, batch size, or energy, so we cannot convert a token into a kWh or a GPU-second. We do not estimate elasticities; Demirer et al.~\cite{demirer2025emerging} already did, on better data. Hidden-token and tokenizer papers are cited, not replicated. Nothing here is a policy recommendation to regulate, or not to regulate, any firm.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+The utility analogy is a serious argument about training-layer cost structure, and a weak argument about the thing buyers are billed for. A token is not a kilowatt-hour: it is not homogeneous, the meter is the seller's, and---on the one layer where we can see many sellers of the same weights---list prices already disagree by a factor of \MedSpread{} in the median and \MaxSpread{} in the tail. That tail shrinks when we hold quantization and speed tags fixed; the median does not. The honest next papers are a dispersion decomposition, a language-incidence calculation, an engineering cost-of-service model, and a contract theory of unverifiable tokens. This repository is set up so those papers can share a snapshot and a bibliography. The snapshot will be stale in a month. That is also the point: a good whose list prices move this fast is not waiting on a rate case.
+
+\begin{acks}
+Working paper. Comments to the authors. Data from OpenRouter's public API; errors are ours. No author was paid by an inference provider for this snapshot.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}
