@@ -9,6 +9,8 @@
 *.fdb_latexmk
 *.synctex.gz
 paper.pdf
+comment.cut
+dist/
 
 # Python
 __pycache__/

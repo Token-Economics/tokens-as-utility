@@ -2,7 +2,12 @@
 
 Working paper from [Token Economics](https://github.com/Token-Economics).
 
-**Paper:** [`paper.tex`](paper.tex) · ACM `sigconf` `nonacm` · November 2026 · `make paper` writes `tokens-as-utility.pdf`
+**Paper:** [tokens-as-utility.pdf](tokens-as-utility.pdf) · [arxiv.zip](arxiv.zip) · ACM `sigconf` `nonacm` · November 2026
+
+```bash
+make paper   # PDF
+make arxiv   # arxiv.zip (also rebuilds the PDF)
+```
 
 **Authors:** Parag Paul (RigAi / Token Economics), Saurabh Sarkar (Chicory AI / Token Economics)
 
