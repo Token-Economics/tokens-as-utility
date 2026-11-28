@@ -2,7 +2,7 @@
 
 Working paper from [Token Economics](https://github.com/Token-Economics).
 
-**Paper:** [tokens-as-utility.pdf](tokens-as-utility.pdf) · [arxiv.zip](arxiv.zip) · ACM `manuscript` `nonacm` · November 2026
+**Paper:** [tokens-as-utility.pdf](tokens-as-utility.pdf) · [arxiv.zip](arxiv.zip) · ACM `sigconf` `nonacm` · November 2026
 
 ```bash
 make paper   # PDF
