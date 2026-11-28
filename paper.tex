@@ -1,5 +1,5 @@
 \PassOptionsToPackage{expansion=false,protrusion=false,tracking=false,kerning=false,spacing=false}{microtype}
-\documentclass[sigconf,screen,nonacm]{acmart}
+\documentclass[manuscript,screen,nonacm]{acmart}
 
 \usepackage{booktabs}
 \usepackage{array}
@@ -27,8 +27,8 @@
 
 \AtBeginDocument{\microtypesetup{activate=false}}
 \AtBeginDocument{%
-  \setlength{\abovedisplayskip}{4pt plus 1pt minus 1pt}%
-  \setlength{\belowdisplayskip}{4pt plus 1pt minus 1pt}%
+  \setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}%
 }
 
 \title{Tokens as a Utility:\\
@@ -61,10 +61,10 @@ Price Dispersion, Metering, and Where the Kilowatt-Hour Analogy Breaks}
 \input{generated/stats.tex}
 
 \begin{abstract}
-Legal scholars and a small set of economists argue that frontier AI tends toward natural monopoly and could be regulated like a public utility. We take that claim at the unit of account. Utility rate-making needs a homogeneous, third-party-metered good whose cost declines slowly enough for a rate case to track. A token fails all three tests. Tokens are not comparable across models; each provider chooses its own tokenizer, so the meter is a choice variable; and list prices for the \emph{same} open-weight model already vary by multiples on a public marketplace. We document the last fact with a snapshot of OpenRouter pulled on \SnapHuman. Among \NOpenThree{} open-weight models with at least three paid endpoints, the median ratio of highest to lowest blended list price (three parts input, one part output) is \MedSpread$\times$. For \MaxSpreadName{} the raw spread is \MaxSpread$\times$ across \MaxSpreadN{} endpoints; holding quantization at fp8 and dropping speed-tier tags cuts that model's spread to \FlashFpEightSpread$\times$ (\FlashFpEightN{} endpoints). The median across models barely moves under those cuts (\MedSpreadFpEight$\times$ on \NFpEight{} models). Llama~3.3~70B input still runs from \$$\LlamaPromptLo{} per million tokens (\LlamaPromptLoProv) to \$$\LlamaPromptHi{} (\LlamaPromptHiProv). This is raw list-price dispersion, not a markup or a search-friction estimate: endpoints differ in quantization, context, and advertised speed, and OpenRouter skews toward developers. The measurement is still enough to show that ``one regulated price per token'' has no meaning until the unit is defined. We map the market-structure, pricing, and metering literatures, list the loopholes that break the utility analogy, and set out nine paper-sized questions---starting with a same-model IO decomposition that this snapshot does not attempt.
+Legal scholars and a small set of economists argue that frontier AI tends toward natural monopoly and could be regulated like a public utility. History is more specific than the slogan. Railroads, the telegraph and telephone, electric power, and long-haul fiber were built at private speed---often with public land, rights of way, or implicit guarantees---\emph{before} the state wrote tariffs, seized wartime control, created a public option, or watched a glut go through bankruptcy. In every case that later looked like a utility, a homogeneous, third-party-metered unit already existed: the ton-mile, the message-minute, the kilowatt-hour, the lit strand. A token fails those tests. Tokens are not comparable across models; each provider chooses its own tokenizer, so the meter is a choice variable; and list prices for the \emph{same} open-weight model already vary by multiples on a public marketplace. We document the last fact with a snapshot of OpenRouter pulled on \SnapHuman. Among \NOpenThree{} open-weight models with at least three paid endpoints, the median ratio of highest to lowest blended list price (three parts input, one part output) is \MedSpread$\times$. For \MaxSpreadName{} the raw spread is \MaxSpread$\times$ across \MaxSpreadN{} endpoints; holding quantization at fp8 and dropping speed-tier tags cuts that model's spread to \FlashFpEightSpread$\times$. The median barely moves (\MedSpreadFpEight$\times$). Llama~3.3~70B input still runs from \$$\LlamaPromptLo{} per million tokens (\LlamaPromptLoProv) to \$$\LlamaPromptHi{} (\LlamaPromptHiProv). Fiber in 1998--2002 is the closest modern parallel: private capital scaled a network in a few years, quality was not one number, and the state did not become the operator---bankruptcy and consolidation did. We map the market-structure, pricing, and metering literatures, reconstruct four infrastructure sequences, and set out nine paper-sized questions.
 \end{abstract}
 
-\keywords{AI inference, tokens, natural monopoly, public utility regulation, price dispersion, tokenization, OpenRouter, industrial organization}
+\keywords{AI inference, tokens, natural monopoly, public utility regulation, railroads, fiber optics, electricity, telecommunications, price dispersion, OpenRouter, industrial organization}
 
 \begin{document}
 
@@ -73,29 +73,138 @@ Legal scholars and a small set of economists argue that frontier AI tends toward
 \section{Introduction}
 \label{sec:intro}
 
-A public utility sells a homogeneous unit---a kilowatt-hour, a therm, a minute of switched telephone time---on a certified meter, at a posted tariff that a commission can audit against cost~\cite{kahn1970regulation,joskow2007regulation}. Several recent papers ask whether frontier AI belongs in that box. Vipra and Korinek argue that leading foundation models tend toward natural monopoly or oligopoly and may need utility-style rules on pricing, access, and disclosure~\cite{vipra2023concentration,korinek2025concentrating}. Narechania, and Narechania and Sitaraman, put the same cost structure in the railway and telephone tradition and prefer ex ante tools over case-by-case antitrust~\cite{narechania2022natural,narechania2024antimonopoly}. Goldstein and Salib reply that fast followers match the frontier cheaply and that network effects are weak~\cite{goldstein2025notmonopoly}. Public-option proposals and ``universal basic compute'' sit in the same family~\cite{publicai2024,vanderbilt2024public,altman2024ubc}.
+A public utility sells a homogeneous unit---a kilowatt-hour, a therm, a minute of switched telephone time---on a certified meter, at a posted tariff that a commission can audit against cost~\cite{kahn1970regulation,joskow2007regulation,priest1993origins}. Several recent papers ask whether frontier AI belongs in that box. Vipra and Korinek argue that leading foundation models tend toward natural monopoly or oligopoly and may need utility-style rules on pricing, access, and disclosure~\cite{vipra2023concentration,korinek2025concentrating}. Narechania, and Narechania and Sitaraman, put the same cost structure in the railway and telephone tradition and prefer ex ante tools over case-by-case antitrust~\cite{narechania2022natural,narechania2024antimonopoly}. Goldstein and Salib reply that fast followers match the frontier cheaply and that network effects are weak~\cite{goldstein2025notmonopoly}. Public-option proposals and ``universal basic compute'' sit in the same family~\cite{publicai2024,vanderbilt2024public,altman2024ubc}.
 
-The analogy is a claim about a \emph{good}. Electricity regulation does not start from ``compute'' or ``intelligence.'' It starts from a unit a meter can count. The unit the industry actually bills is the \emph{token}. Economists so far have one strong pricing-theory paper that takes the token as given~\cite{bergemann2025tokens} and one strong descriptive market paper that takes posted and transacted token prices as given~\cite{demirer2025emerging,demirer2026jep}. Almost nobody has asked whether the token is a unit that rate-making, commodity trading, or a public option could use.
+The slogan ``regulate it like a railroad'' skips the actual railroad. Private capital laid most of the American network, with federal land grants and state charters, in a few frantic decades~\cite{fishlow1965railroads,chandler1977visible,white2011railroaded}. Rate-making, the Interstate Commerce Commission, wartime nationalization, Amtrak, and later freight deregulation came \emph{after} the physical plant existed and \emph{after} a unit of account---the ton-mile---was something a clerk could count~\cite{hadley1885railroad,macavoy1965regulation,keeler1983railroads}. The same sequence, with local variation, is the story of the telegraph and the Bell System~\cite{john2010network,temin1987bell}, of electric holding companies then state commissions, TVA, and the Rural Electrification Administration~\cite{hughes1983networks,neufeld2016selling,hirsh1999power}, and of the 1990s long-haul fiber boom, which scaled privately, glutted the market, and went through bankruptcy without the state becoming the operator~\cite{crandall2005competition,goldstein2005meltdown,odlyzko2003broadband}. Internet backbone is the reverse sequence: a public research network, then commercialization~\cite{abbate1999inventing,greenstein2015internet}.
 
-This paper does three things. First, we read the legal and economic literature as a claim about market structure \emph{and} as a claim about a unit of account, and we separate those claims (\secref{sec:lit}). Second, we list the places the kilowatt-hour analogy breaks, each of which is a paper rather than a footnote (\secref{sec:breaks}). Third, we measure one of those breaks with public data: the same open-weight model, sold by many inference providers, at list prices that are not close to each other (\secref{sec:data}--\secref{sec:facts}).
+The analogy is therefore a claim about a \emph{good} and about a \emph{clock}. Electricity regulation does not start from ``energy'' or ``light.'' It starts from a unit a meter can count, after private (and sometimes municipal) firms have already built generating stations. The unit the AI industry actually bills is the \emph{token}. Economists so far have one strong pricing-theory paper that takes the token as given~\cite{bergemann2025tokens} and one strong descriptive market paper that takes posted and transacted token prices as given~\cite{demirer2025emerging,demirer2026jep}. Almost nobody has asked whether the token is a unit that rate-making, commodity trading, or a public option could use, or where we are on the historical clock---private overbuild, regulated monopoly, public option, or fiber-style glut.
+
+This paper does four things. First, it reconstructs the private-then-public sequence in four infrastructures and states what would have to be true for tokens to be in that sequence (\secref{sec:history}). Second, it reads the legal and economic AI literature as a claim about market structure \emph{and} as a claim about a unit of account, and it separates those claims (\secref{sec:lit}). Third, it lists the places the kilowatt-hour analogy breaks, each of which is a paper rather than a footnote (\secref{sec:breaks}). Fourth, it measures one of those breaks with public data: the same open-weight model, sold by many inference providers, at list prices that are not close to each other (\secref{sec:data}--\secref{sec:facts}).
 
 \paragraph{Claim in one line.}
-Open-weight inference already looks like a multi-seller market in a non-homogeneous unit. On \SnapHuman, \NOpenThree{} open-weight models have at least three paid OpenRouter endpoints; the median high-to-low blended list-price ratio is \MedSpread$\times$, and \NSpreadGeFive{} of those models exceed $5\times$. A single regulated price per token cannot be defined until someone says which model's token, which tokenizer, which quantization, and which service tier.
+Open-weight inference already looks like a multi-seller market in a non-homogeneous unit, which is the fiber-boom pattern, not the 1935 electricity pattern. On \SnapHuman, \NOpenThree{} open-weight models have at least three paid OpenRouter endpoints; the median high-to-low blended list-price ratio is \MedSpread$\times$, and \NSpreadGeFive{} of those models exceed $5\times$. A single regulated price per token cannot be defined until someone says which model's token, which tokenizer, which quantization, and which service tier. Historically, commissions wrote tariffs only after those questions had answers.
 
 \paragraph{Contributions.}
 \begin{enumerate}
-\item A compact map of what economists and legal scholars have actually written about AI as a commodity or utility, as opposed to what the op-ed literature asserts (\secref{sec:lit}).
-\item A checklist of where the utility analogy fails as rate-making, metering, and incidence---not as a metaphor (\secref{sec:breaks}).
+\item A working-paper history of railroads, telegraph and telephone, electric power, and long-haul fiber, written as a clock (private scale, unit of account, then the state) rather than as a metaphor dump (\secref{sec:history}).
+\item A compact map of what economists and legal scholars have actually written about AI as a commodity or utility (\secref{sec:lit}).
+\item A checklist of where the utility analogy fails as rate-making, metering, and incidence (\secref{sec:breaks}).
 \item A reproducible OpenRouter snapshot: per-provider list prices, a 3:1 blended unit, and robustness cuts that hold quantization and speed-tier tags fixed (\secref{sec:facts}). Every number in the text is a macro written by \texttt{experiments/analyze.py}.
-\item Nine paper ideas with a method, a data source, and a reason each is still open (\secref{sec:agenda}). The snapshot is the first table of idea~1, not the paper.
+\item Nine paper ideas with a method, a data source, and a reason each is still open (\secref{sec:agenda}).
 \end{enumerate}
 
-We do not estimate demand, recover markups, or take a position on whether frontier \emph{training} is a natural monopoly. Serving an open-weight checkpoint and training a closed frontier model are different layers of the stack. Confusing them is how the analogy gets over-applied.
+We do not estimate demand, recover markups, or take a position on whether frontier \emph{training} is a natural monopoly. Serving an open-weight checkpoint and training a closed frontier model are different layers of the stack. Confusing them is how the analogy gets over-applied. History's warning is the same: the layer that looks like a commodity (open-weight serving, dark fiber, freight cars on a track) is not always the layer where rents sit (patents, interconnection, chips, closed weights).
+
+\section{Private scale, then the state: four infrastructures}
+\label{sec:history}
+
+The policy literature on AI utilities cites railroads and telephones as if those industries were born regulated. They were not. The American sequence, with local variation in Britain, Germany, Japan, and Australia, is almost always: (i)~a private (or mixed) rush to lay plant, often with public land, rights of way, or implicit bailout expectations; (ii)~a fight over the unit of account and over discrimination; (iii)~only then a commission, a wartime seizure, a public option, or a bankruptcy court. Demsetz asked why regulate utilities at all if franchise bidding could award the market~\cite{demsetz1968why}; Williamson answered that incomplete contracts make the franchise unravel~\cite{williamson1976franchise}. Priest showed that the U.S.\ commission system is a historical settlement, not a theorem~\cite{priest1993origins}. McCraw's prophets of regulation---Adams on railroads, Brandeis, Landis, Kahn---were writing after the plant was in the ground~\cite{mcraw1984prophets}. Table~\ref{tab:clock} is the clock. The rest of the section fills it in.
+
+\begin{table*}[t]
+\caption{The private-then-public clock. ``Takeover'' is rare. More often: tariff regulation, a public option on one layer, temporary wartime control, or bankruptcy.}
+\label{tab:clock}
+\small
+\begin{tabular}{p{0.13\textwidth}p{0.20\textwidth}p{0.18\textwidth}p{0.20\textwidth}p{0.18\textwidth}}
+\toprule
+Episode & Who scaled it & Unit of account & What the state did, and when & Maps to tokens? \\
+\midrule
+U.S.\ railroads, 1830--1920 &
+Private firms, state charters, federal land grants~\cite{fishlow1965railroads,white2011railroaded} &
+Ton-mile, passenger-mile~\cite{hadley1885railroad} &
+Granger laws; \emph{Munn} (1877); ICC (1887); USRA wartime control (1917--20); Amtrak (1971) for passengers only~\cite{macavoy1965regulation,amtrak1970} &
+Training-layer cost structure, not serving. Unit was physical and third-party countable. \\
+Telegraph / Bell telephone, 1844--1984 &
+Private (Western Union, Bell), then a regulated monopoly~\cite{john2010network} &
+Message, then access line and message-minute~\cite{mueller1997universal} &
+Kingsbury Commitment (1913); Communications Act (1934); MFJ breakup (1984)~\cite{temin1987bell} &
+Interconnection and the meter, not ``one price for speech.'' \\
+Electric power, 1882--1936 &
+Private utilities and holding companies; some municipal plants~\cite{hughes1983networks,neufeld2016selling} &
+Kilowatt-hour, certified meter~\cite{joskow1983markets} &
+State commissions from 1907; PUHCA (1935); TVA (1933); REA (1936)~\cite{hirsh1999power,tva1933,rea1936} &
+Closest analog for \emph{power to the GPU}, not for the token. \\
+Long-haul fiber, 1996--2004 &
+Private CLECs and carriers after the Telecom Act~\cite{crandall2005competition,fcc1996act} &
+Lit Mbps, IRUs on dark fiber; quality not one number~\cite{odlyzko2003broadband} &
+Mostly bankruptcy and consolidation, not rate-making. Australia later built a public NBN~\cite{goldstein2005meltdown,nbn2011} &
+\textbf{Closest to open-weight inference:} many sellers of similar plant, glut, price collapse. \\
+Internet backbone, 1969--1995 &
+Public research network first~\cite{abbate1999inventing} &
+Packets; later billed transit and peering~\cite{greenstein2015internet} &
+NSFNET decommissioned; commercial ISPs take over (1995)~\cite{greenstein2015internet} &
+Reverse clock. Tokens are already commercial. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Railroads: land, overbuilding, then a commission}
+
+American railroad mileage was a private explosion. Fishlow's antebellum estimates and the later transcontinental wave put the country from a few thousand miles at mid-century to a network that, by the First World War, was the largest on earth~\cite{fishlow1965railroads,fogel1964railroads}. Fogel's social-saving calculation is a fight about \emph{how much} the railroad mattered relative to canals and wagons; it is not a fight about who poured the capital. Private promoters did, under state charters, with federal land grants after the Pacific Railway Act of 1862 and with a capital market in London and New York that Chandler treats as the birth of modern managerial enterprise~\cite{chandler1977visible}. White's history of the transcontinentals is a history of construction companies milking operating companies, of federal acres converted into paper, and of a network that was overbuilt relative to 1870s traffic~\cite{white2011railroaded}. That is the first lesson for AI: rapid private scale is compatible with waste, and waste is compatible with later claims of natural monopoly. The plant can be too large and still lumpy.
+
+The political fight was about discrimination, not about whether a locomotive should be a public enterprise. Short-haul/long-haul rate structures, rebates to Standard Oil, and pools among trunk lines produced the Granger statutes and Charles Francis Adams's writing on railroad legislation and Erie~\cite{adams1868railroads,adams1871erie,hadley1885railroad}. \emph{Munn v.\ Illinois} (1877) held that a grain elevator ``affected with a public interest'' could be price-regulated~\cite{munn1877}. \emph{Wabash} (1886) held that a state could not regulate interstate rates~\cite{wabash1886}. Congress filled the hole with the Interstate Commerce Act of 1887. MacAvoy and Hilton read the early ICC as weak, captured, or both; Kolko reads it as a cartel that railroads wanted~\cite{macavoy1965regulation,hilton1966ica,kolko1965railroads}. The economic content of the settlement is still the same: a posted tariff on a countable unit (the ton-mile), a ban on some forms of personal discrimination, and a commission. Hepburn (1906) and Mann--Elkins (1910) gave the ICC real rate power decades after the rails were down.
+
+Government ``takeover'' of railroads in the United States was the exception, and it was wartime. The United States Railroad Administration ran the roads from the end of 1917 to 1920 and handed them back. Passenger service is the one layer that later became a public firm: private passenger trains collapsed, and the Rail Passenger Service Act created Amtrak in 1971~\cite{amtrak1970,keeler1983railroads}. Freight went the other way. The Staggers Act of 1980 deregulated most rail freight rates after a century of commission control~\cite{staggers1980,keeler1983railroads}. Anyone who says ``the government took over the railroads'' is collapsing a century of private construction, fifty years of rate-making, a two-year war board, a passenger public option, and a freight deregulation into one sentence.
+
+What transfers to tokens? Two things, and not a third. First, the cost structure of a completed network---high sunk cost, low marginal cost of an extra ton-mile---is why Hadley and later Hotelling and Coase could even have a marginal-cost-pricing argument~\cite{hadley1885railroad,hotelling1938taxation,coase1946marginal}. Frontier training looks like that; open-weight serving, with dozens of sellers of the same checkpoint, looks less like it. Second, the unit came first. A ton-mile is a physical event. A token is a tokenizer setting. Third, the thing that does \emph{not} transfer is the idea that the state becomes the operator because the industry is important. In the U.S.\ railroad case it almost never did.
+
+\subsection{Telegraph and telephone: a private wire, then a regulated bottleneck}
+
+The telegraph was a private network almost immediately. Morse's 1844 Washington--Baltimore demonstration was a public experiment; Western Union and its rivals then covered the continent, with a famous stock mania that Odlyzko analogizes to later internet bubbles~\cite{standage1998victorian,john2010network,odlyzko2010bubble}. The unit was a message, later a word. Interconnection, not generation, was the bottleneck: a telegram that could not be handed to another company at a junction was a worse telegram. The telephone repeated the pattern under patent. Bell's 1876 patent, the fight with Western Union, and the building of local exchanges produced a private system whose ``universal service'' slogan, as Mueller shows, originally meant interconnection of the Bell companies with one another, not a rural subsidy~\cite{mueller1997universal}.
+
+The state entered as a bargain over interconnection and entry, not as an owner. The Kingsbury Commitment of 1913 was an antitrust consent: AT\&T would stop buying independents wholesale and would interconnect. The Communications Act of 1934 created the FCC and treated telephony as a common carrier. For fifty years the Bell System was the textbook regulated monopoly: rate-of-return on a rate base, separations between local and long distance, and a meter (the message-minute, the access line) that a third party could in principle audit~\cite{temin1987bell,crandall2000telecom}. The 1984 Modification of Final Judgment broke the local monopolies off from long distance. It was antitrust plus regulation, not nationalization. Hausman later argued that delayed introduction of new services under that regime had large welfare costs~\cite{hausman1997telecom}.
+
+The mapping to tokens is interconnection and the meter, not ``one price for language.'' A long-distance minute in 1970 was a homogeneous enough second of a circuit. A token in 2026 is a piece of a tokenizer, sometimes hidden, sometimes language-dependent~\cite{petrov2023tokenizers,sun2025invisible}. If there is a Bell System in AI, it is more likely to sit at the chip, the cloud commit, or the frontier closed model than at the open-weight endpoint---the layer that already has many sellers.
+
+\subsection{Electric power: Insull, the kWh, then commissions and a public option}
+
+Pearl Street Station opened in 1882 as a private firm. Hughes's history of electrification is a history of systems built by utilities and equipment vendors, fighting over DC versus AC, and only later wrapped in state law~\cite{hughes1983networks}. Insull in Chicago and the holding-company wave of the 1920s scaled generation and urban distribution privately. Municipal plants existed; they were not the default~\cite{neufeld2016selling,troesken1997gas}. Neufeld's account of the pre-1940 industry is explicit: private capital did the urban build-out, regulation followed political conflict over rates and over holding-company leverage, and rural America was the residual that the market did not serve~\cite{neufeld2016selling}.
+
+The unit that made rate-making possible was the kilowatt-hour on a meter the seller did not get to redefine each billing cycle. Peak-load theory---Boiteux, Steiner---is a theory of that unit~\cite{boiteux1960peak,steiner1957peak}. State commissions, starting in earnest with Wisconsin and New York in 1907, set rates of return. The New Deal added three federal instruments that are still the menu for ``public AI'': PUHCA (1935) broke up interstate holding companies~\cite{puhca1935}; TVA (1933) was a regional public generator and wholesaler~\cite{tva1933}; the Rural Electrification Administration (1936) was a subsidized cooperative program for the unserved tail~\cite{rea1936,hirsh1999power}. That is public option plus rural subsidy plus financial restructuring, on top of private urban plant, with a certified unit.
+
+Joskow and Schmalensee's later analysis of electricity deregulation is the reminder that even with a kWh, generation, transmission, and distribution are different layers, and only some of them are natural monopolies~\cite{joskow1983markets,joskow2007regulation}. Hirsh documents how that unbundling was fought~\cite{hirsh1999power}. For tokens the parallel is almost too clean: training, serving, chips, and power are different layers. Data-center electricity is already inside a rate case, and Martin and Peskoe argue that special contracts shift those costs onto ordinary ratepayers~\cite{martin2025ratepayers}. Pyltsov and Zeng want locational marginal prices for compute next to locational marginal prices for power~\cite{pyltsov2026lmp}. That is the kWh layer. It is not the token layer.
+
+\subsection{Fiber optics: the boom that government did not take over}
+
+The 1990s long-haul fiber build is the episode AI commentators underuse, because it is inconvenient for the utility slogan. The Telecommunications Act of 1996 opened local markets and produced a wave of competitive local exchange carriers and long-haul specialists---Level~3, Global Crossing, 360networks, Qwest, and the incumbents' own overbuilds~\cite{fcc1996act,crandall2005competition,goldstein2005meltdown}. Private capital laid millions of strand-miles in a few years. Odlyzko's contemporaneous writing is the economic record: demand for bits grew fast, capacity grew faster, much fiber stayed dark, and prices collapsed~\cite{odlyzko2003broadband,odlyzko2010bubble}. Quality was not one number. Lit capacity, latency, restoration, and the legal form of an indefeasible right of use (IRU) on unlit fiber are different goods. Crandall's post-mortem is competition and chaos, not a commission writing a tariff per megabit~\cite{crandall2005competition}. Goldstein's title is the mechanism: a meltdown~\cite{goldstein2005meltdown}. Global Crossing's 2002 bankruptcy is the representative event. The plant did not vanish. It changed hands.
+
+The state did not become the long-haul operator in the United States. It had written the 1996 Act, it ran spectrum auctions, and it watched Chapter~11. That is the opposite of TVA. Where governments later did build public fiber, they did it as a national broadband project aimed at access, not as a rescue of Level~3: Australia's National Broadband Network is the large example, a public (then mixed) wholesaler created in the late 2000s after a private-scale disappointment~\cite{nbn2011}. South Korea and Japan mixed industrial policy with private operators. U.S.\ municipal broadband is a local public option that incumbents spent decades pre-empting. None of this is ``the government took over fiber'' in the railroad-war-board sense.
+
+Why this is the closest analog to open-weight inference: a digital good with falling equipment costs, many sellers of similar plant, advertised quality that is not the billed unit, and a marketplace on which list prices disagree. Our OpenRouter snapshot in \secref{sec:facts} is a small, contemporary version of Odlyzko's unused-capacity charts. The honest inference is not ``therefore do nothing.'' It is that if the serving layer is in a 1999-fiber equilibrium, rate-of-return on a token is the wrong instrument, and the rents---if any---are one layer up, at closed models, at chips, or at cloud contracts, the way rents after the fiber glut sat in last-mile access and in the survivors' balance sheets rather than in dark strand-miles.
+
+\subsection{The reverse clock: internet backbone}
+
+ARPANET and NSFNET were public research networks. Commercialization in the early 1990s, the 1995 decommissioning of NSFNET backbone service, and the rise of commercial ISPs and peering is Greenstein's subject~\cite{abbate1999inventing,greenstein2015internet}. Packets were the unit; transit and peering became the prices. The state built first and then got out of the backbone, which is the reverse of railroads and power. Tokens are not in that world. The API market is already commercial. A NAIRR or a EuroHPC gigafactory~\cite{nsf2026nairr,eurohpc2026giga} is a public option on \emph{compute for researchers}, closer to REA or to NSFNET than to the ICC. Mixing those instruments with a rate case on commercial tokens is how the analogy becomes a pile of slogans.
+
+\subsection{When the state really did take over}
+
+The American cases above are easy to misread because ``utility'' in U.S.\ law usually means a private firm with a tariff, not a ministry. Elsewhere the verb is closer to the user's instinct. British railways were private in the nineteenth century---the Railway Mania of 1844--47 is the canonical bubble~\cite{odlyzko2010mania}---and were nationalized in 1948 under the Transport Act, then privatized again in the 1990s~\cite{gourvish1986british}. European posts, telegraphs, and telephones were typically PTT monopolies: state operators from the start or from an early consolidation, not ICC-style commissions sitting on private capital~\cite{noam2001interconnecting,john2010network}. Japan and Korea used industrial-policy ministries plus private or mixed operators to force fiber and broadband penetration. Australia's NBN is the large recent public wholesaler, created after private fiber and copper upgrades disappointed~\cite{nbn2011}.
+
+Even in the United States, municipalization was real in gas, water, and some electricity~\cite{troesken1997gas}. Troesken's result is not ``government always takes over''; it is that public ownership appeared where private franchise contracting failed and where local politics could bear the capital. Demsetz's franchise-bidding alternative~\cite{demsetz1968why} and Williamson's critique~\cite{williamson1976franchise} are the theory of that fork: if you cannot write a complete long-term contract for quality and price, you either regulate, municipalize, or live with hold-up.
+
+Two cautions follow for AI. First, citing ``railroads'' as a U.S.\ precedent for nationalization is a category error; citing British Rail is a real precedent, and it is a different political economy. Second, PTT-style public operation of inference would look like a national model API or a NAIRR for everyone, not like an ICC docket on cents per thousand tokens. The public-AI white papers already say that~\cite{publicai2024,vanderbilt2024public,nsf2026nairr}. They should not borrow the ICC's prestige while meaning the PTT's ownership.
+
+Canals and turnpikes are the older mixed model: state-chartered private companies, sometimes state-built (the Erie Canal), often bankrupt, with tolls as the unit. They are a reminder that ``private first'' does not mean ``unsubsidized.'' Railroad land grants, rural electrification loans, spectrum assignments, and today's chip subsidies sit in that line. Token markets already rest on subsidized power, subsidized research, and, in some countries, subsidized compute. The historical question is not whether the state is involved. It is which instrument---tariff, public option, subsidy, or bankruptcy---matches the layer.
+
+\subsection{What the clock implies}
+
+Four implications, which the rest of the paper uses.
+
+\paragraph{Implication 1.}
+Private, rapid, even wasteful scale is the normal prelude to utility law, not the alternative to it. Pointing at GPU clusters and model labs and saying ``too much private capital'' is consistent with 1869 railroads and 1999 fiber. It does not tell you whether the next step is an ICC, a TVA, a Chapter~11, or a Staggers Act.
+
+\paragraph{Implication 2.}
+The state wrote tariffs after a unit existed that someone other than the seller could count. Ton-miles, message-minutes, and kWh were fought over, but they were not proprietary tokenizers. Hidden reasoning tokens and language-dependent token counts~\cite{sun2025invisible,petrov2023tokenizers} put AI \emph{before} that settlement.
+
+\paragraph{Implication 3.}
+``Takeover'' is the wrong verb for the U.S.\ cases people actually cite. Rail freight was regulated, not nationalized, except in war. Bell was a regulated private monopoly, then broken up. Power mixed private utilities with a regional public generator and a rural cooperative program. Fiber was bankrupted. If the political demand is a public option, the honest precedent is TVA/REA or NSFNET, not the ICC.
+
+\paragraph{Implication 4.}
+Layers matter. Joskow's electricity unbundling~\cite{joskow1983markets} and the fiber glut both say: the competitive layer and the bottleneck layer move. Open-weight serving can look like dark fiber (many sellers, price dispersion) while training, chips, or power look like transmission. A policy that rate-makes the competitive layer and ignores the bottleneck repeats the 1996 Act's easier half.
 
 \section{What the literature actually says}
 \label{sec:lit}
 
-The field is young. The papers cluster in five drawers. We summarize each drawer only as far as it bears on the unit-of-account question.
+The field is young. The papers cluster in five drawers. We summarize each drawer only as far as it bears on the unit-of-account question and on where the historical clock in \secref{sec:history} would put us.
 
 \subsection{Market structure}
 
@@ -252,7 +361,11 @@ The snapshot is one marketplace, one hour, list prices, no quantities. Endpoints
 \section{Conclusion}
 \label{sec:conclusion}
 
-The utility analogy is a serious argument about training-layer cost structure, and a weak argument about the thing buyers are billed for. A token is not a kilowatt-hour: it is not homogeneous, the meter is the seller's, and---on the one layer where we can see many sellers of the same weights---list prices already disagree by a factor of \MedSpread{} in the median and \MaxSpread{} in the tail. That tail shrinks when we hold quantization and speed tags fixed; the median does not. The honest next papers are a dispersion decomposition, a language-incidence calculation, an engineering cost-of-service model, and a contract theory of unverifiable tokens. This repository is set up so those papers can share a snapshot and a bibliography. The snapshot will be stale in a month. That is also the point: a good whose list prices move this fast is not waiting on a rate case.
+The utility analogy is a serious argument about training-layer cost structure, and a weak argument about the thing buyers are billed for. History does not say ``the government always takes over networks that matter.'' It says private capital usually lays the plant first---railroads with land grants, Bell with a patent, Insull with holding companies, Level~3 with junk bonds---and that the state arrives later as a commission, a wartime board, a rural public option, or a bankruptcy judge. In the U.S.\ cases people actually mean when they say railroad or telephone, takeover is the rare verb. Fiber in 1999--2002 is the warning that rapid private scale can end in glut without anyone writing a tariff.
+
+A token is not a kilowatt-hour and not a ton-mile: it is not homogeneous, the meter is the seller's, and---on the one layer where we can see many sellers of the same weights---list prices already disagree by a factor of \MedSpread{} in the median and \MaxSpread{} in the tail. That tail shrinks when we hold quantization and speed tags fixed; the median does not. That pattern is closer to unlit fiber than to 1935 electricity. If there is a natural monopoly in this stack, the snapshot says look at chips, at cloud commits, or at frontier closed weights, the way post-glut rents sat in last-mile access rather than in dark strand-miles.
+
+The honest next papers are a dispersion decomposition, a language-incidence calculation, an engineering cost-of-service model, and a contract theory of unverifiable tokens. This repository is set up so those papers can share a snapshot and a bibliography. The snapshot will be stale in a month. That is also the point: a good whose list prices move this fast is not waiting on a rate case, and the historical clock has not yet reached the hour at which commissions wrote one.
 
 \begin{acks}
 Working paper. Comments to the authors. Data from OpenRouter's public API; errors are ours. No author was paid by an inference provider for this snapshot.

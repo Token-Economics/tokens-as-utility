@@ -2,7 +2,7 @@
 
 Working paper from [Token Economics](https://github.com/Token-Economics).
 
-**Paper:** [tokens-as-utility.pdf](tokens-as-utility.pdf) · [arxiv.zip](arxiv.zip) · ACM `sigconf` `nonacm` · November 2026
+**Paper:** [tokens-as-utility.pdf](tokens-as-utility.pdf) · [arxiv.zip](arxiv.zip) · ACM `manuscript` `nonacm` · November 2026
 
 ```bash
 make paper   # PDF
@@ -13,7 +13,7 @@ make arxiv   # arxiv.zip (also rebuilds the PDF)
 
 ## Claim in one line
 
-Open-weight inference already looks like a multi-seller market in a non-homogeneous unit: on a public OpenRouter snapshot, the median high-to-low blended list-price ratio for the same open-weight model is about 2.2× across 69 models with three or more paid endpoints, and a single regulated price per token cannot be defined until the unit (model, tokenizer, quantization, service tier) is fixed.
+Open-weight inference already looks like a multi-seller market in a non-homogeneous unit (the 1990s fiber pattern, not 1935 electricity): on a public OpenRouter snapshot, the median high-to-low blended list-price ratio for the same open-weight model is about 2.2× across 69 models with three or more paid endpoints. Railroads, Bell, and power were built privately first; commissions wrote tariffs only after a countable unit existed. A token is not yet that unit.
 
 ## What we measured
 
